@@ -1,0 +1,266 @@
+# registry/budget.yaml — per-target capacity and the cumulative search_bits ledger.
+# Source: PROPOSAL.md §6 "Evidence-budget ledger" ("registry/budget.yaml tracks cumulative search_bits per target,
+# so margins stay honest as hypotheses accumulate"), §2 rule 1 (capacity first), Phase 1 "Capacity", Phase 6
+# "Capacity reality", Phase 4-DualEC "Cost". Validate with registry/validate.py, which re-sums `spent` from
+# hypotheses.yaml and checks each target's capacity against the hypothesis rows.
+#
+# Per target: capacity_bits (entropy; written BEFORE any search), best_reachable_tier (from capacity alone:
+# < 80 bits cannot reach A; < ~20 bits is accounting-only), spent (a list of {rows, search_bits} entries, each the
+# log2-size of one pipeline's hypothesis space — these are NOT simply added: the honest cumulative figure is
+# log2(Σ 2^search_bits) over all pipelines that would have reported a hit on this target), cumulative_search_bits
+# (that log-sum, recomputed by validate.py), notes.
+#
+# Thresholds: A ≥ 64, B 32–64 (+ corroboration), C 16–32, noise < 16 (§2).
+
+version: 1
+tier_thresholds: {A: 64, B: 32, C: 16}
+
+targets:
+
+  # ── Phase 1 ──────────────────────────────────────────────────────────────────────────────────────────────
+  phase1-labels:
+    description: "10 published / 11 skipped among the 21 acceptable candidates (four multi-candidate prime runs)"
+    capacity_bits: 18.4                      # log2 C(21,10)
+    best_reachable_tier: accounting-only     # §2 rule 7; "Phase 1 cannot reach Tier A or B from the labels alone"
+    unit: rules                              # Phase 1 is accounted in rules, margin = 18.4 − log2(cumulative rules)
+    budget_rules_max: 256
+    margin_floor_at_budget: 10.4
+    spent:
+      - rows: [p1-f1-pilot, p1-f2-pilot, p1-f3-pilot, p1-f4-pilot, p1-f5-walks-pilot]
+        rules: 57
+        note: "F1–F5 as tabulated (8+26+9+8+6)"
+      - rows: []
+        rules: 7
+        note: "Appendix A says ≈64 rules spent; the 7 unitemized rules (FreeLIP state test counted among the Phase 1 probes; sub-rules) are charged here so the conservative count is 64"
+    cumulative_rules: 64
+    cumulative_search_bits: 6.0              # log2(64)
+    current_margin_if_separator: 12.4        # 18.4 − 6.0 — already below Tier C (16): labels alone cannot produce even a Tier C lead now
+    remaining_rules: 192
+    outside_the_rule_count:                  # on the books, not charged to the rule budget by the proposal — open accounting question (phase1_families.yaml)
+      - rows: [p1-mech-random-point-replay]
+        search_bits: 11.53
+        note: "2,952 mechanism-track parameterizations (Step 5); scored for a bit-exact second artefact, not for label fit"
+      - rows: []
+        search_bits: 7.2
+        note: "≈150 public pre-registered features (prior_art: agent-study-2026) — log2(150); not charged by the proposal"
+    notes: "Per-run capacities 5.8 + 3.3 + 1 + 2 = 12.1 bits: rules with per-run parameters are inadmissible. New evidence can only come from Step 2 (binary-run labels), Step 5 (a bit-exact second artefact: the base-point link is worth up to 192 bits per curve) or Step 6 (archive)."
+
+  # ── 160-bit seeds (Phase 0 regression targets; Phase 2a target B-163) ────────────────────────────────────
+  nist-prime-seeds-x10:
+    description: "ten X9.62/NIST prime-curve seeds, 160 bits each (settled; regression only)"
+    capacity_bits: 160
+    best_reachable_tier: A
+    spent:
+      - rows: [p0-lattice-state-recovery]
+        search_bits: 48
+        note: "one lattice slicing, whole 48-bit state space"
+    cumulative_search_bits: 48
+    published_result_accounting: "§2 worked example: 34 generator/slice pairs × 2^48 states × windows ≈ 2^58 hypotheses; margin ≈ 100 per seed; ten seeds share the procedure (Tier A many times over); srand48 rewind adds no parameters, its evidence ≈ 7 bits per seed (11-month window out of 136 years)"
+    notes: "Not a target (§1)."
+
+  b163-seed:
+    description: "B-163 seed 85E25BFE 5C86226C DB12016F 7553F9D0 E693A268 (genuine seed; origin unknown)"
+    capacity_bits: 160
+    best_reachable_tier: A
+    spent: []                                # public negatives (prior_art: b163-public-negatives) are charged only after re-verification here
+    cumulative_search_bits: 0
+    catalogue_sweep_projection:
+      with_64bit_lcgs:    {search_bits: 76.6, margin: 83.4}   # §6: "≈ 2^76.6 hypotheses (margin 83) with 64-bit-state LCGs included"
+      without_64bit_lcgs: {search_bits: 61.8, margin: 98.2}   # "≈ 2^61.8 (margin 98) without"
+    notes: "A full generator-catalogue sweep stays comfortably inside Tier A for a 160-bit target (§6)."
+
+  nist-binary-seeds-b233-b283-b409-b571:
+    description: "four published binary seeds, five 31-bit lrand48 words each after srand48(t/2) (settled; regression only; the halved clock is Phase 2c)"
+    capacity_bits: 155
+    best_reachable_tier: A
+    spent: []
+    cumulative_search_bits: 0
+    notes: "srand48 arguments 446413329, 446413432, 446413509, 446413564; doubled = 1998-04-17 15:24–15:32 UTC (Phase 2c)."
+
+  # ── Base points (Phase 2b) ───────────────────────────────────────────────────────────────────────────────
+  p224-base-point-x:
+    description: "x(G) of P-224 (p ≡ 1 mod 4: the draft's root algorithm is randomized — variable draw count)"
+    capacity_bits: 224
+    best_reachable_tier: A
+    spent:
+      - rows: [p2-freelip-state-xg-p224]
+        search_bits: 111
+        note: "FreeLIP 107-bit state space × 4 slicings × 4 siblings — pilot, controls at 60 trials (< 100): charged provisionally, status not-tested until re-run"
+    cumulative_search_bits: 111
+    notes: ""
+  p256-base-point-x:
+    description: "x(G) of P-256"
+    capacity_bits: 256
+    best_reachable_tier: A
+    spent:
+      - rows: [p2-freelip-state-xg-p256]
+        search_bits: 111
+        note: "as p224-base-point-x"
+    cumulative_search_bits: 111
+    notes: "A 1997-11-17 X9.62 draft already contains P-256 with its final base point (prior_art: agent-study-2026)."
+  p384-base-point-x:
+    description: "x(G) of P-384"
+    capacity_bits: 384
+    best_reachable_tier: A
+    spent:
+      - rows: [p2-freelip-state-xg-p384]
+        search_bits: 111
+        note: "as p224-base-point-x"
+    cumulative_search_bits: 111
+    notes: ""
+  p521-base-point-x:
+    description: "x(G) of P-521"
+    capacity_bits: 521
+    best_reachable_tier: A
+    spent:
+      - rows: [p2-freelip-state-xg-p521]
+        search_bits: 111
+        note: "as p224-base-point-x"
+    cumulative_search_bits: 111
+    notes: ""
+  nist-binary-base-points:
+    description: "base points of the NIST binary curves (h > 1: the random value is x(R) for one of the h division points of G, in polynomial or Gaussian basis)"
+    capacity_bits: 163
+    best_reachable_tier: A
+    spent: []
+    cumulative_search_bits: 0
+    notes: "capacity listed for the smallest (163-bit) field; per-curve capacity = field size. K-163 half-point structure: prior_art k163-halfpoint-observation."
+
+  # ── Phase 3 ──────────────────────────────────────────────────────────────────────────────────────────────
+  secp256k1-stored-string:
+    description: "the stored value behind x(G/2) of secp256k1 (3b78ce563f89a0ed…9c63, 166 bits); the 38-hex-digit k1-family core (152 bits)"
+    capacity_bits: 166
+    best_reachable_tier: A
+    spent:
+      - rows: [p3-k1-family-halfpoint-core]
+        search_bits: 2
+        note: "halving survey across 4 k1 curves"
+    cumulative_search_bits: 2
+    notes: "The G/2 observation is public and confirmed; the target is the stored strings and the last-digit rule."
+  secg-base-points-all:
+    description: "all SEC 2 base points (k1 and r1, 112–521 bits, prime and binary): preimages under [h] and small [k]"
+    capacity_bits: 112
+    best_reachable_tier: A
+    spent:
+      - rows: [p3-brainpool-sm2-halfpoint-survey]
+        search_bits: 4
+        note: "Brainpool + SM2 G/2 survey (not SECG, but the same pipeline)"
+    cumulative_search_bits: 4
+    notes: "capacity listed for the smallest field; per curve = field size."
+
+  # ── Phase 4-DualEC ───────────────────────────────────────────────────────────────────────────────────────
+  dualec-q-p256:
+    description: "Dual_EC_DRBG Q for P-256 (x(Q) 256 bits; scalar d or e = d⁻¹ 256 bits)"
+    capacity_bits: 256
+    best_reachable_tier: A
+    spent: []
+    cumulative_search_bits: 0
+    planned_seed_spaces: {freelip_small_integers: 20, unix_time_windows: 26, counters_32bit: 32}   # Phase 4-DualEC "Cost", in bits
+    notes: "Random-looking coordinates do not exonerate; only outcome 1 (random-point derivation of x(Q)) or outcome 2 (recoverable d) is informative. Rule 13: an outcome-2 d, e or seed is NEVER written to this registry."
+  dualec-q-p384:
+    description: "Dual_EC_DRBG Q for P-384"
+    capacity_bits: 384
+    best_reachable_tier: A
+    spent: []
+    cumulative_search_bits: 0
+    notes: "as dualec-q-p256"
+  dualec-q-p521:
+    description: "Dual_EC_DRBG Q for P-521"
+    capacity_bits: 521
+    best_reachable_tier: A
+    spent: []
+    cumulative_search_bits: 0
+    notes: "as dualec-q-p256"
+
+  # ── Phase 5 ──────────────────────────────────────────────────────────────────────────────────────────────
+  gost-cryptopro-c-xchb-256-field-prime-p:
+    description: "field prime p = 9B9F605F…022D759B of GOST CryptoPro-C / XchB"
+    capacity_bits: 256
+    best_reachable_tier: A
+    spent:
+      - rows: [p5-gost-cryptopro-c-prime-procedure-a]
+        search_bits: 4
+        note: "ESTIMATE; pilot breadth unrecorded"
+    cumulative_search_bits: 4
+    notes: "Claimed explained by Procedure A′ with (x0, c) = (3, 0x123): claimed-positive-unverified; nominal algebraic margin 188, reported as Tier C pending reproduction and corroboration."
+  frp256v1-parameters:
+    description: "FRP256v1 b (and G); the JORF notice carries no seed and no procedure"
+    capacity_bits: 256
+    best_reachable_tier: A
+    spent: []
+    cumulative_search_bits: 0
+    notes: "Exploratory post-hoc features registered (p5-frp256v1-exploratory-features), not charged."
+  sm2-recommended-curve-r:
+    description: "SM2 recommended curve: r = a³/b² mod p = 7282C84D…D5BEE4D7 (Annex D form; no SEED published)"
+    capacity_bits: 256
+    best_reachable_tier: A
+    spent: []
+    cumulative_search_bits: 0
+    notes: "Structured seeds only under SM3 and SHA-256; unstructured hash preimages are out of scope."
+  tc26-twisted-edwards-seeds:
+    description: "TC26 96-byte seeds (d = Streebog-512(seed) mod p verified)"
+    capacity_bits: 768
+    best_reachable_tier: A
+    spent: []
+    cumulative_search_bits: 0
+    notes: ""
+  rfc4357-x0-c-d-triples:
+    description: "the RFC 4357 (x0, c, d) triples for every CryptoPro 34.10-94 set — fourteen unexplained 32-bit-aligned values"
+    capacity_bits: 32
+    best_reachable_tier: accounting-only    # < 80 bits cannot reach A; individually near the accounting-only line
+    spent: []
+    cumulative_search_bits: 0
+    notes: "Cheap sibling sweep (Phase 5); margins add across the fourteen only if one rule with no per-value parameters explains them (§2 rule 2)."
+
+  # ── Phase 6 ──────────────────────────────────────────────────────────────────────────────────────────────
+  kuznyechik-streebog-sbox-pi:
+    description: "π as an 8-bit table (1684 bits) — but its free TKlog components total ≈78.5 bits"
+    capacity_bits: 1684
+    best_reachable_tier: n/a                 # explained by the published TKlog; only the residue is a target
+    components:                              # Phase 6 "Capacity reality"
+      field_p:          {capacity_bits: 4.0,  note: "canonical: smallest primitive polynomial"}
+      lambda:           {capacity_bits: 30.3, note: "output-affine freedom"}
+      kappa0:           {capacity_bits: 8.0,  note: "output-affine freedom"}
+      permutation_s:    {capacity_bits: 40.25, note: "log2 16!; sole determinant of differential uniformity / linearity (≈1 in 360 random s reaches (8, 56))", best_reachable_tier: accounting-only}
+      total:            {capacity_bits: 78.5}
+      best_case_single_stream_explanation_bits: "28–32 (Tier C at best)"
+    spent:
+      - rows: [p6-tklog-field-uniqueness]
+        search_bits: 11.9
+        note: "3840 (polynomial, generator) pairs — a uniqueness scan, charged to the field component"
+      - rows: [p6-pi-not-a-shuffle]
+        search_bits: null
+        note: "breadth unrecorded; cannot be charged until re-run"
+    cumulative_search_bits: 11.9
+    notes: "π can never reach Tier A under the evidence rule; deliverable = quantified residue per component (Gate 6)."
+  single-4bit-sbox:
+    description: "one 4-bit S-box (any set)"
+    capacity_bits: 44.25                     # log2 16!
+    best_reachable_tier: accounting-only     # a single-box match is noise; evidence unit ≥ 2 consecutive boxes from one stream
+    spent: []
+    cumulative_search_bits: 0
+    notes: ""
+  gost-28147-89-sbox-sets:
+    description: "a GOST 28147-89 S-box set (8 × 4-bit boxes)"
+    capacity_bits: 354                       # 8 × log2 16!
+    best_reachable_tier: A
+    spent:
+      - rows: [p6-gost-sbox-shuffle-scan]
+        search_bits: 42
+        note: "4 generators × 2^32 states × 4 procedures × ≈64 boxes — pilot, controls unrecorded: charged provisionally"
+    cumulative_search_bits: 42
+    notes: "Sets: CryptoPro-A, R 34.11-94 CryptoPro, Test ×2, CryptoPro-B/C/D, tc26 param-Z (statistics in p6-gost-sbox-set-statistics)."
+  eight-bit-sbox-table:
+    description: "any 8-bit S-box table (NESSIE Whirlpool-0 / Anubis-0 / Khazad-0, Skipjack F-table, Kalyna)"
+    capacity_bits: 1684
+    best_reachable_tier: A
+    spent: []
+    cumulative_search_bits: 0
+    notes: "Skipjack: bounded negative expected (prior_art: biryukov-perrin-skipjack)."
+
+  # ── Catalogue-sweep reference figures (§6) ───────────────────────────────────────────────────────────────
+catalogue_sweep_reference:
+  note: "Size of a full sweep of the generator catalogue against ONE 160-bit target; used to project margins before a sweep is registered (§6 'Evidence-budget ledger')"
+  with_64bit_state_lcgs:    {hypotheses_log2: 76.6, margin_on_160_bit_target: 83.4}
+  without_64bit_state_lcgs: {hypotheses_log2: 61.8, margin_on_160_bit_target: 98.2}
+  low_capacity_exceptions: "the Phase 1 labels (18.4 bits) and the S-box residues (≈50 bits) are not inside Tier A for any sweep, and the plan says so up front"

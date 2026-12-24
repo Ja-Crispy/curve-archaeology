@@ -1,0 +1,157 @@
+{
+ "_provenance": {
+  "parsed_utc": "2026-12-24T18:39:05Z",
+  "parser": "data/params/parse_sources.py",
+  "sources": {
+   "fips186-1994": {
+    "sha256": "1ee5bf0d397dbd519ea8a3e41c41b739addc7dc317ee3ec8018f16efd97aba22",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub186.pdf"
+   },
+   "fips186-1": {
+    "sha256": "b2701fb61cb7fd3e300cbe4a0c2b3c9b8464d695f37ceb6cebbe85cd62c396eb",
+    "url": "https://csrc.nist.gov/files/pubs/fips/186-1/final/docs/fips186-1.pdf"
+   }
+  }
+ },
+ "fips186-1994": {
+  "doc": "fips186-1994",
+  "page": 22,
+  "counter": 38,
+  "seed": {
+   "as_printed": "d5014e4b 60ef2ba8 b6211b40 62ba3224 e0427dbd",
+   "page": 22,
+   "hex": "0xd5014e4b60ef2ba8b6211b4062ba3224e0427dbd",
+   "ocr_corrected": false
+  },
+  "xkey": {
+   "as_printed": "bd029bbe 7f51960b cf9edb2b 61f06f0f eb5a38b6",
+   "page": 22,
+   "hex": "0xbd029bbe7f51960bcf9edb2b61f06f0feb5a38b6",
+   "ocr_corrected": false
+  },
+  "kkey": {
+   "as_printed": "687a66d9 0648f993 867el21f 4ddf9ddb 01205584",
+   "page": 22,
+   "hex": "0x687a66d90648f993867e121f4ddf9ddb01205584",
+   "ocr_corrected": true
+  },
+  "p": {
+   "as_printed": "d41Ia4a0 e393f6aa b0f08bl4 dl845866 5b3e4dbd ce254454 3fe365cf 6afl7ac8 71c86224 a9fe5f24 12db6e7d 9cc81f42 d02bbel3 7fc543f7 d88c58d7 263e9023",
+   "page": 23,
+   "hex": "0xd411a4a0e393f6aab0f08b14d18458665b3e4dbdce2544543fe365cf6af17ac871c86224a9fe5f2412db6e7d9cc81f42d02bbe137fc543f7d88c58d7263e9023",
+   "ocr_corrected": true
+  },
+  "q": {
+   "as_printed": "b20db0bl 01df0c66 24fcl392 ba55f77d 577481e5",
+   "page": 23,
+   "hex": "0xb20db0b101df0c6624fc1392ba55f77d577481e5",
+   "ocr_corrected": true
+  },
+  "g": {
+   "as_printed": "b3085510 021f9990 49a9e7cd 3872ce99 58186b50 07e7adaf 25248b58 43ecld3e a3dc4f71 020dadab bI782257 df89b717 8255cl04 47bd54b3 23bbecc4",
+   "page": 23,
+   "hex": "0xb3085510021f999049a9e7cd3872ce9958186b5007e7adaf25248b5843ec1d3ea3dc4f71020dadabb1782257df89b7178255c10447bd54b323bbecc4",
+   "ocr_corrected": true
+  },
+  "x": {
+   "as_printed": "6b2cd935 d0192d54 e2c942b5 74c80102 c8f8ef67",
+   "page": 23,
+   "hex": "0x6b2cd935d0192d54e2c942b574c80102c8f8ef67",
+   "ocr_corrected": false
+  },
+  "k": {
+   "as_printed": "79577ddc aafddc03 8b865bl9 f8eblada 8a2838c6",
+   "page": 23,
+   "hex": "0x79577ddcaafddc038b865b19f8eb1ada8a2838c6",
+   "ocr_corrected": true
+  },
+  "y": {
+   "as_printed": "b32fbec0 3175791d f08c3f86 Ic81df7d e7e0cba7 flc4f726 9bbl2d6c 37f655cb 628784fb 3ea4767c 742e66ed 878cbd2d 315754df 783ee662 e38b5984 e94d3725",
+   "page": 23,
+   "hex": "0xb32fbec03175791df08c3f861c81df7de7e0cba7f1c4f7269bb12d6c37f655cb628784fb3ea4767c742e66ed878cbd2d315754df783ee662e38b5984e94d3725",
+   "ocr_corrected": true
+  },
+  "r": {
+   "as_printed": "9b77f705 4c81531c 4e46a469 2fbfe0f7 7f7ebff2",
+   "page": 23,
+   "hex": "0x9b77f7054c81531c4e46a4692fbfe0f77f7ebff2",
+   "ocr_corrected": false
+  },
+  "s": null,
+  "t_for_x": "67452301 EFCDAB89 98BADCFE 10325476 C3D2E1F0",
+  "t_for_k": "EFCDAB89 98BADCFE 10325476 C3D2E1F0 67452301"
+ },
+ "fips186-1": {
+  "doc": "fips186-1",
+  "page": 21,
+  "counter": 105,
+  "seed": {
+   "as_printed": "d5014e4b 60ef2ba8 b6211b40 62ba3224 e0427dd3",
+   "page": 21,
+   "hex": "0xd5014e4b60ef2ba8b6211b4062ba3224e0427dd3",
+   "ocr_corrected": false
+  },
+  "xkey": {
+   "as_printed": "bd029bbe 7f51960b cf9edb2b 61f06f0f eb5a38b6",
+   "page": 21,
+   "hex": "0xbd029bbe7f51960bcf9edb2b61f06f0feb5a38b6",
+   "ocr_corrected": false
+  },
+  "kkey": {
+   "as_printed": "687a66d9 0648f993 867e121f 4ddf9ddb 01205584",
+   "page": 21,
+   "hex": "0x687a66d90648f993867e121f4ddf9ddb01205584",
+   "ocr_corrected": false
+  },
+  "p": {
+   "as_printed": "8df2a494 492276aa 3d25759b b06869cb eac0d83a fb8d0cf7 cbb8324f 0d7882e5 d0762fc5 b7210eaf c2e9adac 32ab7aac 49693dfb f83724c2 ec0736ee 31c80291",
+   "page": 21,
+   "hex": "0x8df2a494492276aa3d25759bb06869cbeac0d83afb8d0cf7cbb8324f0d7882e5d0762fc5b7210eafc2e9adac32ab7aac49693dfbf83724c2ec0736ee31c80291",
+   "ocr_corrected": false
+  },
+  "q": {
+   "as_printed": "c773218c 737ec8ee 993b4f2d ed30f48e dace915f",
+   "page": 22,
+   "hex": "0xc773218c737ec8ee993b4f2ded30f48edace915f",
+   "ocr_corrected": false
+  },
+  "g": {
+   "as_printed": "626d0278 39ea0a13 413163a5 5b4cb500 299d5522 956cefcb 3bff10f3 99ce2c2e 71cb9de5 fa24babf 58e5b795 21925c9c c42e9f6f 464b088c c572af53 e6d78802",
+   "page": 22,
+   "hex": "0x626d027839ea0a13413163a55b4cb500299d5522956cefcb3bff10f399ce2c2e71cb9de5fa24babf58e5b79521925c9cc42e9f6f464b088cc572af53e6d78802",
+   "ocr_corrected": false
+  },
+  "x": {
+   "as_printed": "2070b322 3dba372f de1c0ffc 7b2e3b49 8b260614",
+   "page": 22,
+   "hex": "0x2070b3223dba372fde1c0ffc7b2e3b498b260614",
+   "ocr_corrected": false
+  },
+  "k": {
+   "as_printed": "358dad57 1462710f 50e254cf 1a376b2b deaadfbf",
+   "page": 22,
+   "hex": "0x358dad571462710f50e254cf1a376b2bdeaadfbf",
+   "ocr_corrected": false
+  },
+  "y": {
+   "as_printed": "19131871 d75b1612 a819f29d 78d1b0d7 346f7aa7 7bb62a85 9bfd6c56 75da9d21 2d3a36ef 1672ef66 0b8c7c25 5cc0ec74 858fba33 f44c0669 9630a76b 030ee333",
+   "page": 22,
+   "hex": "0x19131871d75b1612a819f29d78d1b0d7346f7aa77bb62a859bfd6c5675da9d212d3a36ef1672ef660b8c7c255cc0ec74858fba33f44c06699630a76b030ee333",
+   "ocr_corrected": false
+  },
+  "r": {
+   "as_printed": "8bac1ab6 6410435c b7181f95 b16ab97c 92b341c0",
+   "page": 22,
+   "hex": "0x8bac1ab66410435cb7181f95b16ab97c92b341c0",
+   "ocr_corrected": false
+  },
+  "s": {
+   "as_printed": "41e2345f 1f56df24 58f426d1 55b4ba2d b6dcd8c8",
+   "page": 22,
+   "hex": "0x41e2345f1f56df2458f426d155b4ba2db6dcd8c8",
+   "ocr_corrected": false
+  },
+  "t_for_x": "67452301 EFCDAB89 98BADCFE 10325476 C3D2E1F0",
+  "t_for_k": "EFCDAB89 98BADCFE 10325476 C3D2E1F0 67452301"
+ }
+}

@@ -58,7 +58,7 @@ Worked example (the published result): one NIST prime seed, 160 bits; hypotheses
 
 ## 3. Agent operating rules
 
-These apply to every phase. `CLAUDE.md` in the repo root carries the same text.
+These apply to every phase. **`CLAUDE.md` in the repo root is the binding version**; it states each rule in fuller, operational wording (e.g. the two-vector requirement in rule 4, the registry status column in rule 2). This section is the rationale summary. Where the two differ in wording, `CLAUDE.md` governs.
 
 1. **No constants from memory.** Every curve parameter, seed, S-box and test vector is fetched from a primary source and stored in `data/params/*.json` with source URL, document section, SHA-256 of the fetched file and fetch date. Cross-check each value against a second independent source (OpenSSL explicit parameters, the std-curves database, PARI, a library test vector). A value that fails the cross-check blocks the phase.
 2. **Hypothesis registry.** Every hypothesis is a row in `registry/hypotheses.yaml` before it is run: target, generator, slicing, transforms, parameter ranges, `search_bits`, capacity, controls. After the run: `match_bits`, `margin`, tier, commit hash, wall time. Rows are never deleted. Nothing is tested off the books, including quick checks in a notebook.
@@ -385,7 +385,7 @@ The user decides what is published. The agent only prepares material and never c
 
 ## 6. Sequencing, gates, compute budget
 
-Phase 0 blocks everything. Phases 1, 2, 5 and 6 can then run in parallel; Phase 3 reuses the `G·k⁻¹` survey; Phase 4-DualEC reuses the Phase 2/3 scalar-mult and fingerprint tooling; Phase 5 reuses the Phase 1 feature extractor and the Phase 3 survey.
+Phase 0 blocks everything. Phases 1, 2, 5 and 6 can then run in parallel; Phase 3 reuses the `G·k⁻¹` survey; Phase 4-DualEC reuses the Phase 2/3 scalar-mult and fingerprint tooling. Phase 5's GOST sub-phase needs only Phase 0 (the generator library) and can start at once; its SM2/FRP256v1 work reuses the Phase 1 feature extractor and the Phase 3 survey when those exist, but is not blocked on their gates.
 
 | Phase | Depends on | Dominant cost | Budget (revised from the pilot) |
 | --- | --- | --- | --- |
@@ -394,7 +394,7 @@ Phase 0 blocks everything. Phases 1, 2, 5 and 6 can then run in parallel; Phase 
 | 2 | 0 | Lattice/seed sweeps; FreeLIP sweeps | Hours to 1 CPU-day |
 | 3 | 0, 2 (survey) | Scalar mults for small `k` across SEC 2 | Minutes; residue analysis dominates |
 | 4-DualEC | 0, 2/3 (tooling) | Scalar mults over the seed space | Hours to ≈ 1 CPU-day; **strict disclosure gate** |
-| 5 | 0, 1, 3 | Fingerprinting; feature extraction; `p−1` chains | Time-boxed to 2 weeks |
+| 5 | 0 (GOST sub-phase); 1, 3 for reused feature/survey code only | Fingerprinting; feature extraction; `p−1` chains | GOST reproduction in days; SM2/FRP256v1 inside a 2-week box |
 | 6 | 0 | Shuffle search over S-box sets | Time-boxed to 2 weeks |
 | 7 (write-up) | any gate passed | Writing | — |
 

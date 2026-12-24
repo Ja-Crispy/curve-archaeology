@@ -1,0 +1,111 @@
+{
+ "pari": {
+  "datadir": "/tmp/claude-0/s/503358631545/scratchpad/paridata/data",
+  "version": [
+   2,
+   15,
+   4
+  ],
+  "seadata": true,
+  "parisizemax": 2000000000
+ },
+ "published_orders": {
+  "prime192v1": {
+   "bits": 192,
+   "ellsea_early_abort_full_seconds": 1.101
+  },
+  "prime192v2": {
+   "bits": 192,
+   "ellsea_early_abort_full_seconds": 0.664
+  },
+  "prime192v3": {
+   "bits": 192,
+   "ellsea_early_abort_full_seconds": 1.534
+  },
+  "prime239v1": {
+   "bits": 239,
+   "ellsea_early_abort_full_seconds": 1.613
+  },
+  "prime239v2": {
+   "bits": 239,
+   "ellsea_early_abort_full_seconds": 2.133
+  },
+  "prime239v3": {
+   "bits": 239,
+   "ellsea_early_abort_full_seconds": 1.606
+  },
+  "prime256v1": {
+   "bits": 256,
+   "ellsea_early_abort_full_seconds": 1.913
+  },
+  "P-224": {
+   "bits": 224,
+   "ellsea_early_abort_full_seconds": 1.405
+  },
+  "P-384": {
+   "bits": 384,
+   "ellsea_early_abort_full_seconds": 18.327
+  },
+  "P-521": {
+   "bits": 521,
+   "ellsea_early_abort_full_seconds": 82.542
+  }
+ },
+ "early_abort_planted": {
+  "abort_seconds": 0.0004,
+  "full_seconds": 0.688
+ },
+ "features_P-256": {
+  "trace": "89188191154553853111372247798585809583",
+  "embedding_degree": null,
+  "elkies_atkin": {
+   "2": -1,
+   "3": 0,
+   "5": 0,
+   "7": -1,
+   "11": 1,
+   "13": 1,
+   "17": 1,
+   "19": -1,
+   "23": 1
+  },
+  "safe_prime": {
+   "(n-1)/2": false,
+   "(p-1)/2": false,
+   "(p+1)/2": false
+  },
+  "p-1_largest_prime_bits": 160
+ },
+ "timing": {
+  "192": {
+   "early_abort_avg_s": 0.0568,
+   "early_abort_max_s": 0.4316,
+   "full_count_s": 0.712
+  },
+  "224": {
+   "early_abort_avg_s": 0.1683,
+   "early_abort_max_s": 1.3402,
+   "full_count_s": 1.429
+  },
+  "239": {
+   "early_abort_avg_s": 0.0036,
+   "early_abort_max_s": 0.025,
+   "full_count_s": 2.725
+  },
+  "256": {
+   "early_abort_avg_s": 0.013,
+   "early_abort_max_s": 0.0999,
+   "full_count_s": 1.469
+  },
+  "384": {
+   "early_abort_avg_s": 0.0013,
+   "early_abort_max_s": 0.004,
+   "full_count_s": 14.619
+  },
+  "521": {
+   "early_abort_avg_s": 0.0039,
+   "early_abort_max_s": 0.0188,
+   "full_count_s": 66.591
+  }
+ }
+}

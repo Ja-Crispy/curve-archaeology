@@ -1,0 +1,137 @@
+# registry/phase1_families.yaml — pre-registered Phase 1 rule families and label-capacity accounting.
+# Source: PROPOSAL.md Phase 1 ("Capacity" paragraph; Step 3 table; Step 4; Appendix A). Validate with registry/validate.py.
+#
+# Fields per family: id, name, description, rules (count the proposal assigns), status, lead (if any), source.
+# `status` ∈ {pilot-negative (run in the lost sandbox; must be re-run in-repo), open, dead (dropped from the budget)}.
+#
+# CLAUDE.md rule 10 / PROPOSAL Step 3: "Write each family to registry/phase1_families.yaml with its rule count
+# before running it. Stop when the budget is spent." Anything outside these families is `exploratory`.
+
+version: 1
+
+capacity:
+  labels: "10 published / 11 skipped among the 21 acceptable candidates of the four multi-candidate prime runs"
+  capacity_bits: 18.4                 # log2 C(21,10) = 18.43 (recomputed 2026-12-24: 18.428)
+  best_reachable_tier: accounting-only # < 20 bits (§2 rule 7); Phase 1 cannot reach A or B from labels alone
+  margin_formula: "margin = 18.4 − log2(N), N = cumulative rules evaluated so far across ALL families (Step 4)"
+  budget_rules_max: 256               # confirmatory budget: N ≤ 256 ⇒ margin ≥ 10.4 bits (still below Tier C = 16)
+  margin_floor_at_budget: 10.4
+  per_run_capacity_bits:              # rules with per-run parameters are inadmissible (12.1 bits before paying for them)
+    prime239: 5.8                     # log2 C(8,3)
+    prime192: 3.3                     # log2 C(5,3)
+    p256: 1.0                         # log2 C(2,1)
+    p224: 2.0                         # log2 C(4,1)
+    total: 12.1
+  rule_counting:                      # PROPOSAL Phase 1 "Capacity" bullets
+    continuous_feature: 2             # only the split at the 10/11 boundary can match, either direction
+    k_class_feature: "2^(k−1) − 1"
+    two_feature_boolean_over_F: "10·F(F−1)/2 — admissible only for F ≤ 7"
+  dead_features:                      # carry zero information on any prime-order candidate; dropped from the budget (Step 3 note)
+    - "MOV condition (k ≤ 1023): never fires"
+    - "anomalous check: never fires"
+    - "root convention on P-224 (p ≡ 1 mod 4): the two roots give isomorphic curves"
+  discriminating_labels_for_length_rule: "prime239 candidates 1562, 2491, 2682 (skipped) and 2320 (published, prime239v2) are the only ones with t < 0 and n > p; a proposed rule must not merely re-state the length rule — check it against these four (Step 1)"
+  baseline: "independent keep-probability q per acceptable candidate with quota stopping; report each rule's likelihood ratio against it; data consistent with q = 1/2 (10 of 21; skips before quota 1,3,0,0 / 5,2 vs expectations 1 and 3) (Step 4; 'What the data already says')"
+
+families:
+- id: F1
+  name: "Era-computable auxiliary factorizations"
+  description: "is n−1, n+1, the twist order or t²−4p fully factored by bounded effort (rho, small ECM)"
+  rules: 8
+  status: pilot-negative
+  hypothesis_rows: [p1-f1-pilot]
+  source: "PROPOSAL Phase 1 Step 3 table"
+- id: F2
+  name: "Residues of n and t modulo 3, 4, 8"
+  description: "residues of n and t modulo 3, 4, 8"
+  rules: 26
+  status: pilot-negative
+  lead: "L1: all published have t mod 8 ∈ {5, 7}; 4 skipped also do (row p1-lead-l1-t-mod-8, exploratory, Tier C)"
+  hypothesis_rows: [p1-f2-pilot, p1-lead-l1-t-mod-8]
+  source: "PROPOSAL Phase 1 Step 3 table"
+- id: F3
+  name: "Quadratic characters and root conventions"
+  description: "quadratic characters of x³−3x+b at x = ±1, ±2, ±3; root conventions of b"
+  rules: 9
+  status: pilot-negative
+  hypothesis_rows: [p1-f3-pilot]
+  source: "PROPOSAL Phase 1 Step 3 table"
+- id: F4
+  name: "Elkies/Atkin type of ℓ ≤ 23"
+  description: "computed from the trace (ℓ is Elkies iff t²−4p is a square mod ℓ), not from SEA internals"
+  rules: 8
+  status: pilot-negative
+  lead: "L2: ℓ = 11 — Kronecker(D/11) = −1 for 6/10 published vs 1/11 skipped (row p1-lead-l2-kronecker-11, exploratory, Tier C)"
+  hypothesis_rows: [p1-f4-pilot, p1-lead-l2-kronecker-11]
+  source: "PROPOSAL Phase 1 Step 3 table"
+- id: F5
+  name: "RNG-consumption walks"
+  description: "after event E the program swallows m more 20-byte blocks, E ∈ {b exists, b missing}, m ≤ 3"
+  rules: 6
+  status: pilot-negative
+  hypothesis_rows: [p1-f5-walks-pilot]
+  source: "PROPOSAL Phase 1 Step 3 table"
+- id: F6
+  name: "SEA cost proxies"
+  description: "least L with ∏ Elkies ℓ ≤ L exceeding 4√p; number of Atkin primes below it; size of the match-and-sort set"
+  rules: 6
+  status: open
+  hypothesis_rows: []
+  source: "PROPOSAL Phase 1 Step 3 table"
+- id: F7
+  name: "2-power and 3-power torsion structure used by 1990s SEA code"
+  description: "t mod 16, t mod 9, splitting type of the 4- and 8-division polynomials, isogeny-volcano depth at 2 and 3"
+  rules: 16
+  status: open
+  hypothesis_rows: []
+  source: "PROPOSAL Phase 1 Step 3 table"
+- id: F8
+  name: "Chunked parallel search"
+  description: "W workers on blocks of L candidates, L ∈ {500, 1000, 2000, 2500, 3000, 5000}, W ∈ {2, 3, 4, 8, 16}, either 'each worker stops at its first hit' or 'first k hits by offset'; one (L, rule) for all runs"
+  rules: 60
+  status: open
+  needs: "the candidates beyond the last published index (census to max(8000, 1.2 × last published))"
+  hypothesis_rows: []
+  source: "PROPOSAL Phase 1 Step 3 table"
+- id: F9
+  name: "Properties of the seed or of SHA-1 output"
+  description: "byte and sign patterns of the seed, top and bottom bits of c"
+  rules: 16
+  status: open
+  hypothesis_rows: []
+  source: "PROPOSAL Phase 1 Step 3 table"
+- id: F10
+  name: "Second-pass checks of an X9.62-era validator"
+  description: "base-point search succeeding within j tries for the FreeLIP recipe with seed 20000+; cofactor and order re-verification with a single random x"
+  rules: 12
+  status: open
+  hypothesis_rows: []
+  source: "PROPOSAL Phase 1 Step 3 table"
+
+reserve:
+  rules: 89
+  purpose: "hypotheses raised by the mechanism and archive tracks (Steps 5, 6)"
+  source: "PROPOSAL Phase 1 Step 3 ('Reserve: 89 rules')"
+
+accounting:
+  family_table_total: 167            # F1..F10
+  reserve: 89
+  budget_check: 256                  # 167 + 89 — validate.py asserts this
+  spent_pilot_family_rules: 57       # F1..F5 as tabulated
+  spent_pilot_proposal_says: 64      # Appendix A: "≈ 64 rules"; the 7-rule difference is attributed to the FreeLIP state test on the later base points (listed among the Phase 1 probes in Appendix A, registered under Phase 2 rows p2-freelip-state-xg-*) and sub-rules not itemized in the table. Use 64 as the conservative count.
+  spent_bits_conservative: 6.0       # log2(64)
+  remaining_rules_at_64_spent: 192
+  margin_if_a_separator_appeared_now: 12.4   # 18.4 − log2(64): below Tier C (16) — i.e. no Phase 1 label rule can be reported above 'logged noise' from labels alone, as the proposal says
+  baseline_adopted: "DiSSECT's 22 traits (Sedláček et al.) as the pre-computed baseline for F1–F4/F7; its X9.62 simulation (5M seeds/size) as the null distribution (Step 3 note)"
+  prime_structure_group: "factor chains of p−1 and p+1, safe-prime test, residues mod 3/4/8/24, trailing-bit runs — constant per NIST run (p fixed), frozen here for uniformity and carried into Phase 5 (Step 3 note)"
+  open_question_for_lead: "Whether (a) the ~150 public pre-registered features (prior_art: agent-study-2026) and (b) the 2,952 mechanism-track parameterizations (row p1-mech-random-point-replay) count against the N ≤ 256 label budget. The proposal counts neither ('the pilot has already spent about 64'); §2 says to count every hypothesis 'across all phases, pilots included'. If both count, the label budget is exhausted before Phase 1 starts and only Step 2 (new binary-run labels) and Step 5 (bit-exact second artefact) can add evidence."
+
+# LEAD RULING (2026-12-24) on the open accounting question recorded above:
+#   (1) The 2,952 random-point-replay parameterizations were this project's own pilot and DO count;
+#       they are charged on the mechanism track (row p1-mechanism-random-point-replay), not against
+#       the N <= 256 pre-registered label-rule budget, which is reserved for families F1-F10.
+#   (2) The ~150 publicly tested deterministic features (prior_art.yaml) were not this pipeline and do
+#       NOT consume the pre-registered budget. They DO bar any post-hoc feature claim: a feature already
+#       tested publicly on these 21 labels cannot be re-registered as new, which is why Phase 1 is
+#       mechanism-first (PROPOSAL Phase 1 Step 3, Step 5). Any such feature is imported with its public
+#       outcome and status claimed-negative-unverified.

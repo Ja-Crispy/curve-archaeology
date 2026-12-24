@@ -1,0 +1,202 @@
+# registry/prior_art.yaml — public work imported to the registry (CLAUDE.md rule 2: "Third-party results are
+# imported with a status column (claimed-negative-unverified → reproduced/refuted) and a re-verification sample";
+# rule 12: prior-art sweep at the start of each phase and before each gate report).
+#
+# Source: PROPOSAL.md Appendix D ("Public work as of 2026-11-10 (import to the registry; verify before reuse)")
+# plus the public claims the phase texts cite. Nothing here has been re-verified in this repository yet.
+# Validate with registry/validate.py.
+#
+# Fields: id, reference (as the proposal names it; url where the proposal gives one, else null — to be located in
+# the Phase 0 prior-art sweep and recorded with fetch date and sha256), date, phases (which phases it bears on),
+# covers (what it claims/does), status, reverify (true = part of the rule-2 re-verification sample), reverify_sample
+# (what exactly will be re-run here, and where), notes.
+#
+# status ∈ {claimed-negative-unverified, claimed-positive-unverified, primary-source, method, reproduced, refuted}
+
+version: 1
+as_of: "2026-11-10 (PROPOSAL Rev. 2 review); next sweep due at Phase 0 start (rule 12)"
+
+entries:
+
+- id: anthropic-post-2026
+  reference: "Anthropic, 'ecdsa-curve-origins' research post, 2026-10-16"
+  url: "https://www.anthropic.com/research/ecdsa-curve-origins"
+  date: "2026-10-16"
+  phases: [0, 1]
+  covers: "The ten NIST/X9.62 prime-curve seeds are consecutive 20-byte blocks of (int)(drand48()*256) after srand48(t) for ten Unix timestamps 1997-05-15 … 1998-04-03; B-233/283/409/571 seeds are five 31-bit lrand48() words after srand48(t/2); P-192 and five X9.62 example base points come from FreeLIP zrandom seeded with small integers. Table excluding rho, transfer, anomalous, CM discriminant size and twist security as the filter."
+  status: claimed-positive-unverified
+  reverify: true
+  reverify_sample: "Phase 0 regression: all ten prime seeds, four binary seeds, six base points from independently written code (hypotheses: p0-nist-seed-regression); one srand48 state from 20 bytes by lattice (p0-lattice-state-recovery)."
+  notes: "Reproduced in the lost pilot (Appendix A). Settled; not a target (§1)."
+
+- id: valsorda-2026
+  reference: "Valsorda, 'seeds-solved' write-up + Go reimplementation (seeds.go); bounty claimed"
+  url: "https://words.filippo.io/seeds-solved/"
+  date: "2026-10-16"
+  phases: [0, 1]
+  covers: "The undocumented length rule bitlen(n) ≤ bitlen(p); 'roughly twice as many valid seeds as published'; the filter unexplained; regular RNG-consumption gaps excluded."
+  status: claimed-positive-unverified
+  reverify: true
+  reverify_sample: "Phase 1 Step 1: the frozen census must reproduce Valsorda's acceptable-candidate list for all six runs ('Any disagreement with Valsorda's list is a finding'). Pilot agreed on every run (hypotheses: p1-census-pilot)."
+  notes: "The length rule is confirmed absent from the X9.62 1998-09-20 draft and FIPS 186-2 App. 6 (Appendix B)."
+
+- id: agent-study-2026
+  reference: "A large agent-driven study (public repos, 2026-10-16 → 2026-10-31)"
+  url: null
+  date: "2026-10-16/31"
+  phases: [0, 1, 2]
+  covers: "Full census (21,753 blocks, 11,042 point-counted, 21 accepted); ~150 pre-registered features and several process models for the filter — all negative; period-software replays (FreeLIP 1.0, early NTL, ECPP, LiDIA); B-163 and base-point searches (T1–T14) negative; a recovered 1997-11-17 X9.62 draft containing P-256 with its final base point."
+  status: claimed-negative-unverified
+  reverify: true
+  reverify_sample: "(a) census cross-check via Phase 1 Step 1 (independent computation regardless); (b) a sample of the B-163 negatives T1–T14 re-run with the repo's verified gens/ (the drand48-family, lrand48 and FreeLIP-limb tests first — cheapest, generators available); (c) fetch, hash and pin the 1997-11-17 draft (Phase 0 'Add the 1997-11-17 … drafts'); (d) do NOT re-run the ~150 features individually — cite, and see the open accounting question in phase1_families.yaml."
+  notes: "URL not recorded in PROPOSAL; locate in the Phase 0 sweep. Its 21 accepted = the pilot's 21 (three independent computations agree, Appendix A)."
+
+- id: b163-public-negatives
+  reference: "Public negatives on the B-163 seed (reported in the Phase 2a text; part of agent-study-2026)"
+  url: null
+  date: "2026-10"
+  phases: [2]
+  covers: "B-163 is not five 31-bit lrand48 words (top bits of its five 32-bit words are 1,0,1,0,1 where the four published binary seeds are all 0); drand48 family (all shifts/windows), FreeLIP limbs, and glibc/BSD/SysV/MSVC rand/random seeded with the 1997–98 timestamps and their halves: all negative."
+  status: claimed-negative-unverified
+  reverify: true
+  reverify_sample: "Re-run the lrand48/drand48/FreeLIP-limb subset with verified gens/ and rule-8 controls before Phase 2a widens the search (Phase 2a 'Record the known negatives before searching'); the top-bit observation is a one-line check."
+  notes: "Recorded as spent search_bits once re-run; until then they are not relied on."
+
+- id: secg-generator-writeup-2026
+  reference: "A SECG-generator write-up (October 2026)"
+  url: null
+  date: "2026-10"
+  phases: [0, 2, 3]
+  covers: "25 of 69 standard SECG/X9.62 curves (18 newly observed) share a 'stored value → bump last hex digit until valid → × cofactor (even where h = 1)' structure for their base points; the stored value is a short number or reused string, sometimes the base point of an earlier curve; the stored strings and the last-digit rule remain unexplained. Also: RC2 PITABLE solved (Fisher–Yates on digits of π; RFC 2268, 828 π-digits, 21 discards each)."
+  status: claimed-positive-unverified
+  reverify: true
+  reverify_sample: "Phase 3 bullet 1: reproduce the census with independent code for every SEC 2 curve (preimages of G under [h] and small [k], torsion translates included), confirm or refute each of the 25 claims, report exact bit lengths. Pilot reproduced the k1-family core (hypotheses: p3-k1-family-halfpoint-core). RC2/MD2 tables: Phase 0 shuffle-tooling regression."
+  notes: "Phase 3 is 'largely scooped' by this; the G/2 observation is not to be relitigated (Gate 3)."
+
+- id: independent-port-order-cache
+  reference: "An independent port with a committed 11,042-line order cache"
+  url: null
+  date: "2026-10"
+  phases: [1]
+  covers: "Point orders for the census candidates."
+  status: claimed-positive-unverified
+  reverify: false
+  reverify_sample: "Used only as a cross-check of the repo's own SEA counts (Phase 1 Step 1 computes every order independently anyway)."
+  notes: ""
+
+- id: dissect-2022
+  reference: "Sedláček et al., DiSSECT, AFRICACRYPT 2022"
+  url: null
+  date: "2022"
+  phases: [1, 5]
+  covers: "Standard-vs-simulated trait study (22 traits; X9.62 simulation 5M seeds/size) across NIST/SECG/Brainpool/GOST/SM2/ANSSI: no separating trait. Curve DB = J08nY/std-curves. Negative on the 45 skipped CryptoPro-A b values. Does NOT cover PRNG/seed provenance or p−1 internal structure."
+  status: claimed-negative-unverified
+  reverify: false
+  reverify_sample: "Adopted as the pre-computed baseline for F1–F4/F7 and as the Phase 1 null distribution; cited, not re-run (Phase 1 Step 3 note; Phase 5 'Shared tooling')."
+  notes: "Second parameter source alongside std-curves."
+
+- id: bada55-2015
+  reference: "BADA55 (2015)"
+  url: null
+  date: "2015"
+  phases: [0, 5]
+  covers: "None of the sub-512-bit Brainpool curves follow their own documented procedure; 'freedom in bits' accounting (adopted as the evidence unit, Appendix C)."
+  status: claimed-positive-unverified
+  reverify: true
+  reverify_sample: "Brainpool as a Phase 0 regression target (Appendix D: 'Use Brainpool as a Phase 0 regression target, not a discovery phase'): re-run the documented Brainpool procedure and confirm which curves it does / does not reproduce."
+  notes: ""
+
+- id: k163-halfpoint-observation
+  reference: "Public observation on the K-163 half-point (Phase 2b text)"
+  url: null
+  date: "2026-10"
+  phases: [2, 3]
+  covers: "K-163: 2R = G has x(R) = 23E21D60 19E1211F 6BD47EC1 80256E97 — only 126 of 163 bits (≈37 leading zero bits, chance ≈ 2⁻³⁶); the binary analogue of the secp256k1 structure; evidence the K-curve points came through Certicom."
+  status: claimed-positive-unverified
+  reverify: true
+  reverify_sample: "One halving on the pinned K-163 G (cheap); fold into the Phase 3 census."
+  notes: ""
+
+- id: freelip-zprobprime-seven-draws-lead
+  reference: "Public lead on FreeLIP draw accounting (Phase 2b text)"
+  url: null
+  date: "2026-10"
+  phases: [2]
+  covers: "FreeLIP zprobprime/zprime on p or n consumes exactly the seven discarded single-limb draws seen on the May-1997 curves (a call-level model of the base-point recipe)."
+  status: claimed-positive-unverified
+  reverify: true
+  reverify_sample: "Phase 2b: test the call-level model against the six known base points and whether it predicts the four later points."
+  notes: ""
+
+- id: hash-length-formula-draft-difference
+  reference: "Competing public claim on the X9.62 hash-length formula (Phase 0 text)"
+  url: null
+  date: "2026-10"
+  phases: [0]
+  covers: "The 1997 and 1998 X9.62 drafts differ in the s = ⌊(l−1)/160⌋ / W₀ formula; one variant reproduces all 21 b values, the other only some."
+  status: claimed-positive-unverified
+  reverify: true
+  reverify_sample: "Phase 0: implement both variants in x962/ and record which the published curves use."
+  notes: ""
+
+- id: tklog-biryukov-perrin-udovenko-2016-perrin-2019
+  reference: "Biryukov–Perrin–Udovenko (2016); Perrin (2019)"
+  url: null
+  date: "2016; 2019"
+  phases: [0, 6]
+  covers: "The Kuznyechik/Streebog S-box π is a highly structured TKlog (field 0x11D, Λ, κ, permutation s)."
+  status: claimed-positive-unverified
+  reverify: true
+  reverify_sample: "Phase 0 shuffle-tooling regression: reproduce π from the published TKlog parameters (hypotheses: p6-tklog-pi-reproduction) and the 3840-pair uniqueness scan (p6-tklog-field-uniqueness)."
+  notes: "Pilot reproduced both."
+
+- id: biryukov-perrin-skipjack
+  reference: "Biryukov–Perrin on the Skipjack F-table (Phase 6b text)"
+  url: null
+  date: null
+  phases: [6]
+  covers: "The Skipjack F-table is not a plain uniform shuffle (2⁻⁵⁴)."
+  status: claimed-negative-unverified
+  reverify: false
+  reverify_sample: "Fingerprints only; a bounded negative is the expected result (Phase 6b)."
+  notes: ""
+
+- id: bonnetain-perrin-tian-anomaly
+  reference: "Bonnetain–Perrin–Tian S-box 'anomaly' measure"
+  url: null
+  date: null
+  phases: [6]
+  covers: "Adopted as the unit for S-box residue accounting (Appendix C item 2)."
+  status: method
+  reverify: false
+  reverify_sample: null
+  notes: ""
+
+- id: dualec-primary-sources
+  reference: "2004 Johnson → Kelsey email (released 2014); Shumow–Ferguson (2007); Bernstein–Lange–Niederhagen"
+  url: null
+  date: "2004/2014; 2007"
+  phases: [4-dualec]
+  covers: "Dual_EC_DRBG: Q is the public key d·P for a secret scalar d; the verifiable 'canonical-G' construction was rejected in standardization. Q's provenance has never been investigated by PRNG archaeology."
+  status: primary-source
+  reverify: false
+  reverify_sample: "Document facts, not computations. Pin P and Q from SP 800-90A Appendix A.1 into data/params/ before Phase 4-DualEC."
+  notes: "Rule 13 disclosure gate applies to any outcome-2 result."
+
+blocked_sources:
+  note: "Blocked or not reached in the Rev. 2 review; retry in Phase 0 (PROPOSAL Appendix D last paragraph; agent brief). Record each retry's outcome in research/registry.md or the fetching agent's notes."
+  list:
+    - host: eprint.iacr.org
+      why: "Cloudflare; blocks scripted fetches"
+    - host: "iacr archive"
+      why: "Cloudflare"
+    - host: web.archive.org
+      why: "blocks scripted fetches"
+    - host: "Reddit / X / Mastodon full-text"
+      why: "not reachable"
+    - host: "IETF mail archive"
+      why: "not reached"
+    - host: legifrance.gouv.fr
+      why: "blocks scripted fetches (JORF n°0241 for FRP256v1)"
+    - host: tc26.ru
+      why: "blocks scripted fetches (curl)"

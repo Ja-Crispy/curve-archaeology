@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+*.o
+*.so
+a.out
+# large/ephemeral downloads are pinned by hash in data/params, not stored
+data/raw/
+.paridata/
