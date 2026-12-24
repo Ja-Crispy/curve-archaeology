@@ -1028,7 +1028,7 @@ hypotheses:
     prime-order candidate (dead features confirmed). Length-rule discriminators (t<0, n>p, same bit length) among labelled
     candidates: prime239 1562, 2491, 2682 (skipped), 2320 (published) only. Published b = principal root for the nine p ==
     3 mod 4 curves, negative of the Tonelli-Shanks root for P-224. Frozen: data/candidates/MANIFEST.json (sha256 per file).'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 3832
 - id: p1-sea-benchmarks
   kind: observation
@@ -1061,7 +1061,7 @@ hypotheses:
     s. Census total 6,731 CPU-s SEA, 3,832 s wall, 2 workers on a shared 4-core box (load 3-5; absolute numbers 10-30% pessimistic).
     Projected 10,000 candidates per size: 4.3/8.4/10.0/14.5/72.0/305.8 CPU-min, 415 CPU-min total (~13 min on 32 cores). Consistent
     with Appendix A (0.04-3.7 CPU-h by size there, 0.07-5.1 here). phases/p1/benchmarks.json.'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 3832
 - id: p1-early-abort-audit
   kind: regression
@@ -1090,7 +1090,7 @@ hypotheses:
   result: '231 aborted candidates (60/50/50/50/15/6 per run, fixed-seed sample) recounted with ellcard: 0 false aborts; every
     recounted order composite with smallest prime factor <= 79. Reproduces Appendix A (0 false aborts on 240). phases/p1/audit.jsonl,
     audit.json.'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 485
 - id: p1-binary-count-path
   kind: regression
@@ -1125,7 +1125,7 @@ hypotheses:
     129 of them (129/129); all 11 random curves with N/2 prime certified PARI-independently (unique multiple of n in the Hasse
     interval + N*P = O, 2P != O for random P). Certificate rejects N+4 for B-233. PARI''s embedded doc: characteristic 2 uses
     Mestre''s (AGM) algorithm [FS].'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 120
 - id: p1-binary-run-census
   kind: observation
@@ -1169,7 +1169,7 @@ hypotheses:
     0 acceptable-but-skipped candidates; b = 0 never; MOV never fired; twist quarter-order never prime. All four published
     candidates: SEED, NB b, PB b, order 2n reproduced; PARI-independent certificate passed. Expected half-prime counts in
     range under 2/ln(2^(m-1)): 2.3 / 0.4 / 0.5 / 0.4.'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 32
 - id: p1-binary-first-acceptable
   kind: observation
@@ -1200,7 +1200,7 @@ hypotheses:
     outcome) = 2^-4 against 1 under no filter: a likelihood ratio of 16 for ''no coin-flip filter on the binary runs'' (independent
     of candidate density). A deterministic rule that accepts all four published binary curves is not disfavoured by this;
     the binary labels constrain such a rule only by requiring it to accept these four (features recorded in results.jsonl).'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 0
 - id: p5-gost-cryptopro-c-prime-procedure-a-repro
   kind: hypothesis
@@ -1252,7 +1252,7 @@ hypotheses:
     0.'
   confirmation_test: 'none outstanding for the reproduction itself. For the x0 = 3 choice: test whether x0 = 2''s prime admits
     a prime-order curve with a = p−3 and b ≤ 32858 (would make x0 = 3 ''first usable''; SEA sweep, not run).'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 30
   lead_ruling: 'LEAD RULING 2026-12-24: Tier B. Rule 5 one-target cap applies (no other GOST-2001/2012 prime has a chain).
     The §2 Tier-B corroboration requirement is met by the blind recovery of the published (x0,c) of all eight RFC 4357 GOST
@@ -1294,7 +1294,7 @@ hypotheses:
   result: '8/8: the blind pipeline (factor → chain → algebraic recovery) returns exactly the published (x0, c) for the seven
     CryptoPro sets (11–136 s each). Test set: blind factoring of the 512-bit p−1 timed out at 120 s (N0 is a 108×134-bit product;
     ECM-limited), recovery run on the chain from the published seed returns (0x5ec9, 0x7341) = published.'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 360
 - id: p5-gost-chain-survey-siblings
   kind: hypothesis
@@ -1336,7 +1336,7 @@ hypotheses:
     random-looking; p−1 fully factored: 2,2,9,11,18,30,62,72,84,101,126 — no 255-bit factor; cannot be t = 512 output since
     p < 2⁵¹¹). 2012-512-A (2⁵¹²−569): factorint timed out at 180 s → undecided (structured prime). XchA/XchB/2012-256-A/2012-512-C
     are the same primes as A/C/A/512-A.'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 900
 - id: p5-gost-cryptopro-c-x0-selection
   kind: observation
@@ -1367,7 +1367,7 @@ hypotheses:
     8'' (x0 = 2 gives 7 mod 8) x0 = 3 is rank 1 of 16 430 — formed after seeing the target and not a GOST requirement: exploratory,
     logged only.'
   confirmation_test: prime-order-curve admissibility of x0 = 2's prime with a = p−3, b ≤ 32858 (not run; SEA)
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 755
 - id: p5-gost-cryptopro-c-c-selection
   kind: observation
@@ -1394,5 +1394,5 @@ hypotheses:
   tier: n/a
   result: 'c = 0x123 = 291 is rank 136 of 32 696 (p ≡ 3 mod 4) and rank 65 of 16 390 (p ≡ 3 mod 8): not first under any ordering
     tried. The increment remains a free ≈ 9-bit choice (a typical test constant).'
-  commit: PENDING-WAVE2
+  commit: 8f0a762
   wall_time_s: 724
