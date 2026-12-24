@@ -1,0 +1,81 @@
+# Rows for registry/hypotheses.yaml from phases/p1/binary (Phase 1 Step 2).  NOT applied to registry/ by the
+# builder agent; the lead appends them.  Schema: registry/SCHEMA.md.  Commit: the code was run on top of
+# ebe2102 (Wave 1); `commit` below is to be filled with the commit that includes phases/p1/binary/.
+
+- id: p1-binary-count-path
+  kind: regression
+  phase: 1
+  target: [nist-binary-curves-b163-b571, nist-binary-curves-k163-k571]
+  target_capacity_bits: 0
+  best_reachable_tier: n/a
+  generator: none
+  generator_verified: true
+  slicing: "n/a (point counting over GF(2^m))"
+  transforms: []
+  parameter_ranges: "PARI 2.15.4 ellcard over ffgen(Mod(1,2)*f), f = the NIST field polynomial; a, b from data/params/nist_binary.json"
+  search_bits: 0
+  search_bits_basis: "regression of a tool against published orders; nothing searched"
+  era: "n/a"
+  tags: []
+  controls: {planted_trials: 10, planted_recovered: 10, null_trials: 1100, null_hits: 0}
+  source: "phases/p1/binary/gf2m_count.py, controls.py, test_binary.py; PROPOSAL Phase 1 Step 2"
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "ellcard reproduces h*n for all ten NIST binary curves (0.001-0.15 s each). 1000 random b at m=233 and 100 at m=571: order in Hasse interval, = 2 mod 4, N*P = O by PARI's group law (1100/1100) and by pure-Python x962.ec arithmetic on 129 of them (129/129); all 11 random curves with N/2 prime certified PARI-independently (unique multiple of n in the Hasse interval + N*P = O, 2P != O for random P). Certificate rejects N+4 for B-233. PARI's embedded doc: characteristic 2 uses Mestre's (AGM) algorithm [FS]."
+  commit: null
+  wall_time_s: 120
+
+- id: p1-binary-run-census
+  kind: observation
+  phase: 1
+  target: [nist-binary-seed-b233, nist-binary-seed-b283, nist-binary-seed-b409, nist-binary-seed-b571]
+  target_capacity_bits: 0
+  best_reachable_tier: accounting-only
+  generator: rand48.srand48+lrand48
+  generator_verified: true
+  slicing: "five consecutive 31-bit lrand48() words per candidate after srand48(t/2); SEED -> b in the type-T Gaussian normal basis (FIPS 186-2 App. 6.6) -> polynomial basis (App. 6.9); a = 1"
+  transforms: ["t/2 (binary seeds)"]
+  parameter_ranges: "srand48 arguments 446413329, 446413432, 446413509, 446413564; candidate index 1..ceil(1.2 x published index) = 186 / 39 / 72 / 88 (main), 1..1000 (extended, informational)"
+  search_bits: 0
+  search_bits_basis: "census of the published reading, not a hypothesis; the published seeds are regression-reproduced at their indices"
+  era: "Unix libc rand48, 1998-04-17 (PROPOSAL §1; halved clock, Phase 2c)"
+  tags: []
+  controls: {planted_trials: 4, planted_recovered: 4, null_trials: 1100, null_hits: 0}
+  source: "phases/p1/binary/enumerate.py -> results.jsonl (sha256 0c1d1a37fa2c31fdd8339badb2eb50db808025f3fbf0c93ab267b9b11f4979e0), results_summary.json; PROPOSAL Phase 1 Step 2"
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "Criteria applied: b != 0; N = 2n with n prime (h = 2, the minimum since Tr(a)=1 forces N = 2 mod 4); MOV B = 20 (embedding degree reported to 1023); not anomalous; n > 2^160, n > 4 sqrt(q). Length analogue recorded only (no non-vacuous binary form; published curves have t < 0 for B-233/B-409 and t > 0 for B-283/B-571). Result: in every run the published candidate is the first and only acceptable candidate to 1.2 x its index: B-233 {155}, B-283 {32}, B-409 {60}, B-571 {73}; 0 acceptable-but-skipped candidates; b = 0 never; MOV never fired; twist quarter-order never prime. All four published candidates: SEED, NB b, PB b, order 2n reproduced; PARI-independent certificate passed. Expected half-prime counts in range under 2/ln(2^(m-1)): 2.3 / 0.4 / 0.5 / 0.4."
+  commit: null
+  wall_time_s: 32
+
+- id: p1-binary-first-acceptable
+  kind: observation
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: "label statistic"
+  transforms: []
+  parameter_ranges: "the four binary runs of p1-binary-run-census"
+  search_bits: 0
+  search_bits_basis: "pre-stated in PROPOSAL Phase 1 Step 2 before the census was run; one fixed statistic, no choice"
+  era: "n/a"
+  tags: []
+  controls: null
+  source: "PROPOSAL Phase 1 Step 2: 'if all four published binary candidates are the first acceptable ones, a 1/2 filter is disfavoured there at 2^-4'; phases/p1/binary/results_summary.json all_published_first_acceptable = true"
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "4/4 published binary candidates are the first acceptable candidate of their run. The binary runs add no skipped labels to Phase 1 (four positive labels, zero negative). Under a filter that independently rejects each acceptable candidate with probability 1/2 (the prime-run rate: 10 kept of 21), P(first acceptable is the one kept) = 1/2 per run, so P(this outcome) = 2^-4 against 1 under no filter: a likelihood ratio of 16 for 'no coin-flip filter on the binary runs' (independent of candidate density). A deterministic rule that accepts all four published binary curves is not disfavoured by this; the binary labels constrain such a rule only by requiring it to accept these four (features recorded in results.jsonl)."
+  commit: null
+  wall_time_s: 0

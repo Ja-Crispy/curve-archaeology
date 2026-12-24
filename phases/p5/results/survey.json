@@ -1,0 +1,756 @@
+[
+ {
+  "names": [
+   "id-GostR3410-2001-TestParamSet"
+  ],
+  "p": "0x8000000000000000000000000000000000000000000000000000000000000431",
+  "bits": 256,
+  "structured": "2^255 + 1073",
+  "tests": [
+   {
+    "width": 32,
+    "levels": [
+     256,
+     128,
+     64,
+     32
+    ],
+    "fixed_prime": "0x8000000b",
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      4,
+      2
+     ],
+     [
+      "0x3",
+      3,
+      2
+     ],
+     [
+      "0x5",
+      1,
+      3
+     ],
+     [
+      "0x1229",
+      1,
+      13
+     ],
+     [
+      "0x1801306dd85e9d3f6ecf295c6136b",
+      1,
+      113
+     ],
+     [
+      "0x8e8a9e5663042e84b03843ea6ae6d7",
+      1,
+      120
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 57.2
+   },
+   {
+    "width": 16,
+    "levels": [
+     256,
+     128,
+     64,
+     32,
+     16
+    ],
+    "fixed_prime": "0x8003",
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      4,
+      2
+     ],
+     [
+      "0x3",
+      3,
+      2
+     ],
+     [
+      "0x5",
+      1,
+      3
+     ],
+     [
+      "0x1229",
+      1,
+      13
+     ],
+     [
+      "0x1801306dd85e9d3f6ecf295c6136b",
+      1,
+      113
+     ],
+     [
+      "0x8e8a9e5663042e84b03843ea6ae6d7",
+      1,
+      120
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 53.5
+   }
+  ]
+ },
+ {
+  "names": [
+   "id-GostR3410-2001-CryptoPro-A-ParamSet",
+   "id-GostR3410-2001-CryptoPro-XchA-ParamSet",
+   "id-tc26-gost-3410-2012-256-paramSetA"
+  ],
+  "p": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffd97",
+  "bits": 256,
+  "structured": "2^256 - 617",
+  "tests": [
+   {
+    "width": 32,
+    "levels": [
+     256,
+     128,
+     64,
+     32
+    ],
+    "fixed_prime": "0x8000000b",
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x7",
+      1,
+      3
+     ],
+     [
+      "0x2b",
+      1,
+      6
+     ],
+     [
+      "0x2395",
+      1,
+      14
+     ],
+     [
+      "0x1467c630cb",
+      1,
+      37
+     ],
+     [
+      "0xea350d71981186a5",
+      1,
+      64
+     ],
+     [
+      "0x29f495464a305599c33d12daaf1c7e81bd",
+      1,
+      134
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 4.1
+   },
+   {
+    "width": 16,
+    "levels": [
+     256,
+     128,
+     64,
+     32,
+     16
+    ],
+    "fixed_prime": "0x8003",
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x7",
+      1,
+      3
+     ],
+     [
+      "0x2b",
+      1,
+      6
+     ],
+     [
+      "0x2395",
+      1,
+      14
+     ],
+     [
+      "0x1467c630cb",
+      1,
+      37
+     ],
+     [
+      "0xea350d71981186a5",
+      1,
+      64
+     ],
+     [
+      "0x29f495464a305599c33d12daaf1c7e81bd",
+      1,
+      134
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 3.4
+   }
+  ]
+ },
+ {
+  "names": [
+   "id-GostR3410-2001-CryptoPro-B-ParamSet"
+  ],
+  "p": "0x8000000000000000000000000000000000000000000000000000000000000c99",
+  "bits": 256,
+  "structured": "2^255 + 3225",
+  "tests": [
+   {
+    "width": 32,
+    "levels": [
+     256,
+     128,
+     64,
+     32
+    ],
+    "fixed_prime": "0x8000000b",
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      3,
+      2
+     ],
+     [
+      "0xb",
+      1,
+      4
+     ],
+     [
+      "0x8405",
+      1,
+      16
+     ],
+     [
+      "0x25bbc2e5",
+      1,
+      30
+     ],
+     [
+      "0x9a30c060fc241f",
+      1,
+      56
+     ],
+     [
+      "0x225a85db7b3c14da5",
+      1,
+      66
+     ],
+     [
+      "0xecc0641b7ac717fb54693",
+      1,
+      84
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.3
+   },
+   {
+    "width": 16,
+    "levels": [
+     256,
+     128,
+     64,
+     32,
+     16
+    ],
+    "fixed_prime": "0x8003",
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      3,
+      2
+     ],
+     [
+      "0xb",
+      1,
+      4
+     ],
+     [
+      "0x8405",
+      1,
+      16
+     ],
+     [
+      "0x25bbc2e5",
+      1,
+      30
+     ],
+     [
+      "0x9a30c060fc241f",
+      1,
+      56
+     ],
+     [
+      "0x225a85db7b3c14da5",
+      1,
+      66
+     ],
+     [
+      "0xecc0641b7ac717fb54693",
+      1,
+      84
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.3
+   }
+  ]
+ },
+ {
+  "names": [
+   "id-GostR3410-2001-CryptoPro-C-ParamSet",
+   "id-GostR3410-2001-CryptoPro-XchB-ParamSet"
+  ],
+  "p": "0x9b9f605f5a858107ab1ec85e6b41c8aacf846e86789051d37998f7b9022d759b",
+  "bits": 256,
+  "structured": null,
+  "tests": [
+   {
+    "width": 32,
+    "levels": [
+     256,
+     128,
+     64,
+     32
+    ],
+    "fixed_prime": "0x8000000b",
+    "chain": [
+     "0x9b9f605f5a858107ab1ec85e6b41c8aacf846e86789051d37998f7b9022d759b",
+     "0xd7d63bab0617fec577e2932e3df9eff5",
+     "0x88be0938c054c9df",
+     "0x8000000b"
+    ],
+    "note": "chain complete",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x11",
+      1,
+      5
+     ],
+     [
+      "0x25",
+      1,
+      6
+     ],
+     [
+      "0x71",
+      1,
+      7
+     ],
+     [
+      "0x3bd05",
+      1,
+      18
+     ],
+     [
+      "0x16c34b3932214f31defbad41",
+      1,
+      93
+     ],
+     [
+      "0xd7d63bab0617fec577e2932e3df9eff5",
+      1,
+      128
+     ]
+    ],
+    "recovered": [
+     {
+      "x0": "0x3",
+      "c": "0x123",
+      "k": {
+       "2": 46,
+       "1": 62,
+       "0": 76
+      }
+     }
+    ],
+    "wall_s": 31.2
+   },
+   {
+    "width": 16,
+    "levels": [
+     256,
+     128,
+     64,
+     32,
+     16
+    ],
+    "fixed_prime": "0x8003",
+    "chain": null,
+    "note": "level 3: 0x8003 does not divide p_3 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x11",
+      1,
+      5
+     ],
+     [
+      "0x25",
+      1,
+      6
+     ],
+     [
+      "0x71",
+      1,
+      7
+     ],
+     [
+      "0x3bd05",
+      1,
+      18
+     ],
+     [
+      "0x16c34b3932214f31defbad41",
+      1,
+      93
+     ],
+     [
+      "0xd7d63bab0617fec577e2932e3df9eff5",
+      1,
+      128
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 23.1
+   }
+  ]
+ },
+ {
+  "names": [
+   "id-tc26-gost-3410-12-512-paramSetA",
+   "id-tc26-gost-3410-2012-512-paramSetC"
+  ],
+  "p": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdc7",
+  "bits": 512,
+  "structured": "2^512 - 569",
+  "tests": [
+   {
+    "width": 32,
+    "levels": [
+     512,
+     256,
+     128,
+     64,
+     32
+    ],
+    "fixed_prime": "0x8000000b",
+    "chain": null,
+    "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+    "p_minus_1_factors": null,
+    "recovered": null,
+    "wall_s": 180.0
+   },
+   {
+    "width": 16,
+    "levels": [
+     512,
+     256,
+     128,
+     64,
+     32,
+     16
+    ],
+    "fixed_prime": "0x8003",
+    "chain": null,
+    "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+    "p_minus_1_factors": null,
+    "recovered": null,
+    "wall_s": 180.0
+   }
+  ]
+ },
+ {
+  "names": [
+   "id-tc26-gost-3410-12-512-paramSetB"
+  ],
+  "p": "0x8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006f",
+  "bits": 512,
+  "structured": "2^511 + 111",
+  "tests": [
+   {
+    "width": 32,
+    "levels": [
+     512,
+     256,
+     128,
+     64,
+     32
+    ],
+    "fixed_prime": "0x8000000b",
+    "chain": null,
+    "note": "level 0: no 256-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x7",
+      1,
+      3
+     ],
+     [
+      "0x11",
+      1,
+      5
+     ],
+     [
+      "0x24d9",
+      1,
+      14
+     ],
+     [
+      "0x3bc8a3488306e1ed623b4b9516f4d8cd07ca2c508c7c9753a186e860e8d9feb8b5161686add222eab861b74ad28f1989daae6506e3e98ba733eed1753a9",
+      1,
+      490
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.3
+   },
+   {
+    "width": 16,
+    "levels": [
+     512,
+     256,
+     128,
+     64,
+     32,
+     16
+    ],
+    "fixed_prime": "0x8003",
+    "chain": null,
+    "note": "level 0: no 256-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x7",
+      1,
+      3
+     ],
+     [
+      "0x11",
+      1,
+      5
+     ],
+     [
+      "0x24d9",
+      1,
+      14
+     ],
+     [
+      "0x3bc8a3488306e1ed623b4b9516f4d8cd07ca2c508c7c9753a186e860e8d9feb8b5161686add222eab861b74ad28f1989daae6506e3e98ba733eed1753a9",
+      1,
+      490
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.3
+   }
+  ]
+ },
+ {
+  "names": [
+   "id-tc26-gost-3410-2012-512-paramSetTest"
+  ],
+  "p": "0x4531acd1fe0023c7550d267b6b2fee80922b14b2ffb90f04d4eb7c09b5d2d15df1d852741af4704a0458047e80e4546d35b8336fac224dd81664bbf528be6373",
+  "bits": 511,
+  "structured": null,
+  "tests": [
+   {
+    "width": 32,
+    "levels": [
+     511,
+     255,
+     127,
+     63,
+     31
+    ],
+    "fixed_prime": "0x8000000b",
+    "chain": null,
+    "note": "level 0: no 255-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x3",
+      1,
+      2
+     ],
+     [
+      "0x199",
+      1,
+      9
+     ],
+     [
+      "0x419",
+      1,
+      11
+     ],
+     [
+      "0x24001",
+      1,
+      18
+     ],
+     [
+      "0x2a88a1a3",
+      1,
+      30
+     ],
+     [
+      "0x3f3279f4081f4ad7",
+      1,
+      62
+     ],
+     [
+      "0x874be230177c2e14a5",
+      1,
+      72
+     ],
+     [
+      "0xa3a864f284a8c9b73b623",
+      1,
+      84
+     ],
+     [
+      "0x169a21ebc537a83795e6a8873f",
+      1,
+      101
+     ],
+     [
+      "0x27fe5d1fd9c86408437ae82b39034337",
+      1,
+      126
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 177.7
+   },
+   {
+    "width": 16,
+    "levels": [
+     511,
+     255,
+     127,
+     63,
+     31,
+     15
+    ],
+    "fixed_prime": "0x8003",
+    "chain": null,
+    "note": "level 0: no 255-bit prime factor of p_0 - 1",
+    "p_minus_1_factors": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x3",
+      1,
+      2
+     ],
+     [
+      "0x199",
+      1,
+      9
+     ],
+     [
+      "0x419",
+      1,
+      11
+     ],
+     [
+      "0x24001",
+      1,
+      18
+     ],
+     [
+      "0x2a88a1a3",
+      1,
+      30
+     ],
+     [
+      "0x3f3279f4081f4ad7",
+      1,
+      62
+     ],
+     [
+      "0x874be230177c2e14a5",
+      1,
+      72
+     ],
+     [
+      "0xa3a864f284a8c9b73b623",
+      1,
+      84
+     ],
+     [
+      "0x169a21ebc537a83795e6a8873f",
+      1,
+      101
+     ],
+     [
+      "0x27fe5d1fd9c86408437ae82b39034337",
+      1,
+      126
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 161.7
+   }
+  ]
+ }
+]

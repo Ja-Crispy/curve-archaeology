@@ -11,3 +11,5 @@ a.out
 # large/ephemeral downloads are pinned by hash in data/params, not stored
 data/raw/
 .paridata/
+phases/p1/binary/results_extended.jsonl
+phases/p5/results/sweep_*.json
