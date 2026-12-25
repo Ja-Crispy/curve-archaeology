@@ -1,0 +1,150 @@
+# phases/p2/basepoints/preregistration.yaml
+# Phase 2b (base points) — PRE-REGISTRATION for the two tasks of the `ysign` builder. Written BEFORE
+# evaluate.py / sweep.py were run (CLAUDE.md rule 2). The file's SHA-256 at registration time is recorded in
+# research/ysign.md and in results.json; evaluate.py refuses to score if the hash differs from the stored one.
+# Every rule and every sweep hypothesis below is evaluated exactly once. Rows are never edited after the fact;
+# anything added later goes into a supplement file with its own hash.
+#
+# Frozen inputs
+#   curve parameters: data/params/prime_curves_openssl.json (OpenSSL 3.0.13 explicit params) cross-checked by
+#     data/params/crosscheck.json against FIPS 186-2/-4, NISTReCur, SEC 2, std-curves, X9.62 draft (gx/gy of the
+#     NIST curves agree across >= 8 sources). For the six X9.62 example curves the draft publishes G only in
+#     compressed form (02/03 prefix); evaluate.py decompresses the draft's compressed G and requires it to equal the
+#     OpenSSL (gx, gy) before any y-sign rule is scored (rule 1: two independent sources for every y).
+#   generator: gens/core/freelip.py ZRandom (lip.c sha256 46dc2047…206d; two vectors in gens/test_vectors.py:
+#     the six base points at NBITS 26 and the compiled lip.c runtime at NBITS 62).
+#   FreeLIP seeds (from gens/test_vectors.py, confirmed by the Gate-0 reproduction):
+#     prime192v1 20000, prime192v2 20512, prime192v3 20517, prime239v1 20420, prime239v2 20507, prime239v3 20509
+#   stream layout (research/solvers.md §5, research/mechanism.md M1c): zrstarts(seed); 7 single-limb draws
+#     consumed by one 7-round primality call; then zrandomb(p) candidates of L = limbs(p)+1 limbs (NBITS 26,
+#     most-significant limb first, reduced mod p), each rejected candidate consuming exactly L limbs, until
+#     x^3 - 3x + b is a quadratic residue.
+#   lip.c facts used: zsqrtmod(a, p) for p = 3 mod 4 returns a^((p+1)/4) mod p (no sign choice); for p = 1 mod 4
+#     it is Tonelli-Shanks with the smallest prime non-residue (deterministic). zrandom(b) advances the state once
+#     per call whatever b is (rejection probability < 2^-81).
+#   X9.62 draft 1998-09-20 (sha256 6cb44495…9da7) D.1.4 Algorithms 1 and 3, D.1.3 Lucas chain, D.3.1, A.3.1.
+
+version: 1
+registered_utc: "2026-12-25T08:05:00Z"
+git_head_at_registration: "929b0f0"
+builder: ysign
+
+# =====================================================================================================
+# TASK A — the y-coordinate rule for the six explained points
+# =====================================================================================================
+task_a:
+  target: "sign bit s_i = [published Gy == canonical root alpha^((p+1)/4) mod p], alpha = Gx^3 - 3 Gx + b, for the six X9.62 FreeLIP points"
+  target_capacity_bits: 6
+  best_reachable_tier: accounting-only      # PROPOSAL §2 rule 7: < ~20 bits is accounting-only
+  consistency_targets: "the same bit for P-256, P-384, P-521 (p = 3 mod 4): 3 further bits, only for rules that do not need a FreeLIP stream; P-224 (p = 1 mod 8) reported as [published Gy == FreeLIP zsqrtmod root] (observation, 1 bit)"
+  survival_threshold: "6/6 exact; partial counts are tabulated and never called rules"
+  scoring: "match_bits = 6 for a 6/6 rule (+3 if it also predicts P-256/384/521); search_bits = log2(number of rules below) = log2(61) = 5.93; margin = match_bits - search_bits (<= 3.07): every outcome is `noise` under §2 and the row is accounting-only"
+  stream_positions_fixed_before_comparison:
+    draw_index: "1-based index of zrandom calls after zrstarts(seed); draws 1..7 are the primality discards; candidate t (t = 0,1,...) occupies draws 8 + tL .. 7 + (t+1)L; c = index of the accepted candidate; j_x = 7 + (c+1)L is the last limb of x; 'next draw' = draw j_x + 1"
+    state_bit: "low bit of the zseed state after that draw (= zrandom(2) result); limb top bit = bit NBITS-1 of zrandom(RADIX) = bit 25 of the state"
+  rules:
+    deterministic:                                 # no stream bits; also applicable to P-256/384/521
+      - {id: D1, pred: "y = alpha^((p+1)/4) mod p (= FreeLIP zsqrtmod = D.1.4 Alg 1 = Tonelli-Shanks for any non-residue when p = 3 mod 4)"}
+      - {id: D2, pred: "y = p - alpha^((p+1)/4) (the other sign; e.g. the order check n*(-R) = O used the negative)"}
+      - {id: D3, pred: "y = min(r, p - r) (the smaller root)"}
+      - {id: D4, pred: "y = max(r, p - r)"}
+      - {id: D5, pred: "y = the even root"}
+      - {id: D6, pred: "y = the odd root"}
+      - {id: D7, pred: "y = V_{(p+1)/2}/2 from D.1.4 Algorithm 3 (Lucas, D.1.3 chain) with the first P in 1,2,3,... for which step 4 outputs (deterministic Lucas; applies Algorithm 3 regardless of p mod 4)"}
+    stream_lucas:                                  # Algorithm 3 with P drawn from the FreeLIP stream after x
+      - {id: D8, pred: "Algorithm 3 with P = zrandomb(p) (L limbs, top-first, mod p) drawn after x; repeat step 2 with a fresh zrandomb(p) until step 4 outputs (fails = mismatch)"}
+      - {id: D9, pred: "Algorithm 3 with P = zrandom(RADIX) (one limb) drawn after x; repeat with the next limb until step 4 outputs"}
+    bit_keyed:
+      features:
+        - {id: f1,  bit: "low bit of the state at draw j_x + 1 (zrandom(2) right after x)"}
+        - {id: f2,  bit: "bit 25 of the state at draw j_x + 1 (top bit of the next limb)"}
+        - {id: f3,  bit: "low bit of the state at draw 1"}
+        - {id: f4,  bit: "bit 25 of the state at draw 1"}
+        - {id: f5,  bit: "low bit of the state at draw 7 (the last discard)"}
+        - {id: f6,  bit: "bit 25 of the state at draw 7"}
+        - {id: f7,  bit: "x & 1 (the accepted x)", tags: [exploratory]}
+        - {id: f8,  bit: "x_raw & 1 (the unreduced limb concatenation)", tags: [exploratory]}
+        - {id: f9,  bit: "k & 1, k = x_raw div p", tags: [exploratory]}
+        - {id: f10, bit: "seed & 1 (the pilot lead, PROPOSAL Phase 2b)", tags: [exploratory]}
+        - {id: f11, bit: "c & 1 (number of rejected candidates)", tags: [exploratory]}
+        - {id: f12, bit: "low bit of the state at draw 8 (the first draw after the primality calls, before x)"}
+        - {id: f13, bit: "bit 25 of the state at draw 8"}
+      mappings:
+        - {id: m1, pred: "y is the canonical root iff bit == 0"}
+        - {id: m2, pred: "y is the canonical root iff bit == 1"}
+        - {id: m3, pred: "y is odd iff bit == 1 (y parity := bit)"}
+        - {id: m4, pred: "y is odd iff bit == 0"}
+      count: 52
+  rule_count: 61
+  search_bits: 5.93
+  consistency_rules: "D1-D7 and the f7-keyed mappings (x parity) can be evaluated on P-256/384/521 (no stream needed); D8, D9 and f1-f6, f8-f13 cannot (no FreeLIP stream is known for those points)"
+  controls:
+    planted: "for each of the 61 rules, replace the six target bits by the rule's own prediction and require the scorer to report that rule at 6/6 (61/61 expected; a code-path check — the rules are deterministic functions)"
+    null: "1000 uniformly random 6-bit sign vectors; report the fraction for which at least one of the 61 rules scores 6/6 and the distribution of the best score (the chance level the 6/6 threshold has to be read against)"
+  era: "FreeLIP 1.1 (SINGLE_MUL, NBITS 26) on a 1997 workstation; X9.62 draft D.1.4 / D.3.1 as drafted 1997-98"
+  evaluate: "phases/p2/basepoints/evaluate.py ysign  -> results.json['task_a']"
+
+# =====================================================================================================
+# TASK B — seeded FreeLIP sweep for the four unexplained NIST base points (P-224/256/384/521)
+# =====================================================================================================
+task_b:
+  targets: "Gx of P-224, P-256, P-384, P-521 (data/params/nist_prime.json fips186-2, cross-checked >= 9 sources)"
+  target_capacity_bits: {P-224: 224, P-256: 256, P-384: 384, P-521: 521}
+  best_reachable_tier: A
+  generator: "freelip.zrandom, zrstarts(seed) (= zrstart(seed) for seed < 2^107), NBITS in {26, 30, 62}"
+  seeds:
+    main: "s in [0, 2^20)   (1,048,576; includes 20000..21000, PIDs < 32768, YYMMDD/MMDDYY/DDMMYY dates, small integers)"
+    structured_extra:
+      dates: "YYYYMMDD, MMDDYYYY, DDMMYYYY for every calendar day 1997-01-01 .. 1999-12-31 (3 x 1095 = 3,285)"
+      timestamps: "the ten srand48 arguments of the seed program (prime runs 863711343, 863966734, 871002724, 871696354, 872952608, 891607927; binary runs 446413329, 446413432, 446413509, 446413564 — read from solvers/tests.py EXPECTED and phases/p1/binary/results_extended_summary.json, not retyped) under t, floor(t/2), 2t, each +-3600 s (10 x 3 x 7201 = 216,030)"
+    default_stream: "the unseeded stream zrstarts(7157891), scanned to N = 2^22 draws (separate hypothesis H-B3)"
+    total_main_plus_extra: 1267891
+    log2: 20.27
+  hypotheses:
+    - id: H-B1
+      name: structured call-model sweep (primary)
+      model: >
+        zrstarts(s); D single-limb discards, D in {0, 7, 14, 50, 57, 100} (0/1/2 seven-round primality calls on p
+        and/or n; the zprobprime(n,50) variant alone or with one 7-round call; two 50-round calls); then
+        x = zrandomb(p) candidates (L = limbs(p)+1 limbs at NBITS, most-significant first, reduced mod p), each
+        rejected candidate consuming exactly L limbs, until alpha = x^3 - 3x + b is a quadratic residue (or 0).
+        P-224 (p = 1 mod 8) two sub-models: (a) deterministic root (FreeLIP zsqrtmod / any Tonelli-Shanks):
+        accept at the first residue; (b) X9.62 D.1.4 Algorithm 3: for each candidate with alpha a residue, draw
+        P = zrandomb(p) (L limbs) repeatedly until step 4 outputs; a non-residue alpha is detected at the first P
+        with U != +-1 (so it consumes L limbs of P per attempt as well) — modelled exactly by simulation.
+      hit: "the accepted x equals the published Gx (full width); the accepted-candidate position must be D + tL with every earlier block consistent with the model (checked by simulation from draw D+1)"
+      hypothesis_count: "1,267,891 seeds x 6 discards x 3 NBITS x (3 curves + 2 P-224 sub-models) = 2^20.27 x 90"
+      search_bits: 26.76
+      era: "FreeLIP 1.1 builds: SINGLE_MUL (26), default (30), ALPHA (62); 1997-08 .. 1998-04 workstation; same program as the six May-1997 points"
+    - id: H-B2
+      name: position-free limb scan (exploratory superset of H-B1)
+      model: >
+        for every seed in `main` + `structured_extra`, NBITS in {26, 30, 62}, L in {limbs(p), limbs(p)+1}, limb order
+        in {top-first, bottom-first}: does any window of L consecutive limbs within the first N = 512 draws satisfy
+        (limb concatenation) mod p == Gx? Covers any discard count 0..N-L, any number of rejected candidates, any
+        variable draw consumption (Lucas P draws, single-limb P draws, non-residue searches) and the 'no extra limb'
+        layout.
+      hit: "exact Gx"
+      hypothesis_count: "2^20.27 seeds x 3 NBITS x 4 layouts x 4 targets x ~500 positions"
+      search_bits: 34.8
+      tags: [exploratory]
+    - id: H-B3
+      name: default (unseeded) stream
+      model: "zrstarts(7157891) never re-seeded; the position-free scan of H-B2 over the first 2^22 draws; structured sub-reading: position = D + tL"
+      hypothesis_count: "1 seed x 2^22 positions x 3 NBITS x 4 layouts x 4 targets"
+      search_bits: 27.6
+      tags: [exploratory]
+  reporting_threshold: "exact equality of the reduced window with Gx; nothing partial is reported as a hit (anchor-stage survivor counts are logged for the control arithmetic only)"
+  method_note: >
+    The scan is exact and lossless for the models above: for each (p, NBITS, L) the limbs of x_raw = Gx + k p
+    (0 <= k < K = ceil(2^(NBITS L)/p)) that do not depend on k are precomputed as bit-fields known up to one
+    carry/borrow (research/solvers.md §5 'known bits'); a window is a candidate iff its widest known field matches
+    (set intersection over the stream), and candidates are then verified by full reduction. For (P-256, NBITS 62,
+    L = 6) no limb is k-independent and every window is reduced directly. A planted-recovery control proves the
+    scan loses nothing.
+  controls:
+    known_six: "the six X9.62 points (seeds 20000, 20512, 20517, 20420, 20507, 20509) run through the same pipeline at NBITS 26 must be reported under H-B1 with D = 7 at their known candidate indices: 6/6 required"
+    planted: ">= 120 targets generated by the H-B1 process at uniformly random (seed in main, NBITS, D, curve among the four, P-224 sub-model); required recovery >= 99 % under H-B1 (and H-B2)"
+    null: "1000 uniformly random x in [0, p) (250 per curve) scanned together with the real targets under H-B2 (every position, every layout); required: 0 hits"
+  checkpointing: "seeds processed in chunks of 2^14 by two worker processes; each chunk's survivors and hits appended to sweep_chunks/*.json; a run resumes by skipping finished chunks"
+  evaluate: "phases/p2/basepoints/evaluate.py sweep --worker i --workers 2 ; evaluate.py controls ; evaluate.py report -> results.json['task_b']"
