@@ -1,0 +1,8 @@
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":65661922,"position":111,"target":"plantedS1b_43","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":65702584,"position":356,"target":"plantedS1b_60","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":66782200,"position":519,"target":"plantedS1b_62","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":67216845,"position":511,"target":"plantedS1b_20","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":67945162,"position":445,"target":"plantedS1b_60","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":68312424,"position":1003,"target":"plantedS1b_71","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":70169542,"position":153,"target":"plantedS1b_43","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1b","classes":1,"seed_lo":65540492,"seed_hi":70399939,"seeds":4859447,"positions":1024,"windows":13980,"targets":1105}

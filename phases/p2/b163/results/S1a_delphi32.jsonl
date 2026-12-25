@@ -1,0 +1,13 @@
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":2156,"position":53440,"target":"plantedS1a_24","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":14013,"position":40747,"target":"plantedS1a_89","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":16136,"position":62408,"target":"plantedS1a_89","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":19965,"position":36127,"target":"plantedS1a_24","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":24435,"position":55681,"target":"plantedS1a_89","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":25283,"position":60422,"target":"plantedS1a_70","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":33477,"position":40347,"target":"plantedS1a_7","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":35083,"position":63332,"target":"plantedS1a_15","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":41634,"position":42062,"target":"plantedS1a_24","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":46029,"position":59376,"target":"plantedS1a_70","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":47241,"position":5394,"target":"plantedS1a_15","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"delphi32","tag":"FS","seed":55411,"position":16502,"target":"plantedS1a_70","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

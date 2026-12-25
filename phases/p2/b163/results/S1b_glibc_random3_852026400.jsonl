@@ -1,0 +1,2 @@
+{"stage":"S1b","gen":"glibc_random3","tag":"FP","seed":884275596,"position":536,"target":"plantedS1b_50","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1b","classes":1,"seed_lo":852026400,"seed_hi":915199200,"seeds":63172800,"positions":1024,"windows":13980,"targets":1105}

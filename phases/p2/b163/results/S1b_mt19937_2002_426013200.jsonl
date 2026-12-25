@@ -1,0 +1,2 @@
+{"stage":"S1b","gen":"mt19937_2002","tag":"FP-implausible","seed":454285664,"position":561,"target":"plantedS1b_72","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1b","classes":1,"seed_lo":426013200,"seed_hi":457599600,"seeds":31586400,"positions":1024,"windows":13980,"targets":1105}

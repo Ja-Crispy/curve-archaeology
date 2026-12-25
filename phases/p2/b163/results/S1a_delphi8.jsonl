@@ -1,0 +1,4 @@
+{"stage":"S1a","gen":"delphi8","tag":"FS","seed":8685,"position":27375,"target":"plantedS1a_26","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"stage":"S1a","gen":"delphi8","tag":"FS","seed":24864,"position":27818,"target":"plantedS1a_60","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"stage":"S1a","gen":"delphi8","tag":"FS","seed":27115,"position":16301,"target":"plantedS1a_26","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}
