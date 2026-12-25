@@ -135,3 +135,12 @@ accounting:
 #       tested publicly on these 21 labels cannot be re-registered as new, which is why Phase 1 is
 #       mechanism-first (PROPOSAL Phase 1 Step 3, Step 5). Any such feature is imported with its public
 #       outcome and status claimed-negative-unverified.
+
+# LEAD RULING (2026-12-25) on the families-track budget question (research/families.md §8):
+#   Charge conservatively. The F2 "unitemised 6" and the 7-rule FreeLIP-state overhead ARE charged.
+#   Ledger after Steps 3-4: 174 pre-registered + 2 exploratory + 6 + 7 = 189 of 256 charged; 67 remain
+#   (below the proposal's 89-rule reserve; the reserve is reduced, not breached). Outcome: no rule of
+#   F1-F10 separates the 21 labels; pilot leads L1 (t mod 8) and L2 (Kronecker(D/11)) reproduce exactly
+#   and are FALSIFIED by the binary-run constraint (all four published binary curves have t mod 8 = 3;
+#   (D/11) = +1 for B-409 and B-571). The data are consistent with an independent keep-probability
+#   q ~ 1/2 (q_hat = 10/21, LR vs 1/2 = 1.02). Remaining label budget is reserved for the mechanism track.
