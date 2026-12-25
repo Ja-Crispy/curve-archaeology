@@ -1424,7 +1424,7 @@ hypotheses:
     null_trials: 1000
     null_hits: 0
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1457,7 +1457,7 @@ hypotheses:
   tags: *id002
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1492,7 +1492,7 @@ hypotheses:
   tags: *id002
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1522,7 +1522,7 @@ hypotheses:
   tags: *id002
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1554,7 +1554,7 @@ hypotheses:
   tags: *id002
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1586,7 +1586,7 @@ hypotheses:
   tags: *id002
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1620,7 +1620,7 @@ hypotheses:
   tags: *id002
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1652,7 +1652,7 @@ hypotheses:
   tags: *id002
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1688,7 +1688,7 @@ hypotheses:
   tags: *id002
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1720,7 +1720,7 @@ hypotheses:
   tags: *id002
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1755,7 +1755,7 @@ hypotheses:
   - exploratory
   controls: *id003
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
@@ -1785,7 +1785,7 @@ hypotheses:
   - label-rule
   controls: null
   provenance: repo
-  commit: PENDING-FAM
+  commit: b807262
   match_bits: null
   margin: null
   tier: n/a
