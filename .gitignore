@@ -13,3 +13,4 @@ data/raw/
 .paridata/
 phases/p1/binary/results_extended.jsonl
 phases/p5/results/sweep_*.json
+/phases/p5/siblings/results/stageF.jsonl
