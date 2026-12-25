@@ -1800,3 +1800,373 @@ hypotheses:
     all four); (D/11) = −1 for B-233/B-283 but +1 for B-409/B-571 (L2 would have skipped two). As universal rules both are
     falsified; as prime-field-only rules they remain the 17/21 and 16/21 partials of the pilot, below any reportable margin.'
   wall_time_s: 1
+- id: p1-mech-m1-prime-only-steps
+  kind: observation
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom (MR bases only)
+  generator_verified: true
+  slicing: M1a D.1.4 square root; M1b A.2.2 near-primality; M1c Miller-Rabin with FreeLIP zcomposite/zmcomposite random bases
+    (lip.c port); M1d sign of t
+  transforms: []
+  parameter_ranges: none fitted; M1d is the one continuous feature sign(t) (2 rules)
+  search_bits: 1
+  search_bits_basis: M1a-c analytic (0); M1d 2 rules
+  era: X9.62 D.1.4 / A.2.2 / A.2.1 as drafted; FreeLIP 1.1 zprobprime, 1997
+  tags: []
+  controls: null
+  source: phases/p1/mechanism/preregistration.yaml M1a-M1d; results.json; lip.c sha256 46dc2047…206d (FreeLIP 1.1)
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'M1a: D.1.4 Alg. 1 is deterministic for the five p = 3 mod 4 runs (18/21 labels); only P-224 (3 skipped, 1 published)
+    has the randomised Lucas branch — cannot reproduce (i). M1b: all 21 n pass A.2.2 with h = 1. M1c: FreeLIP''s strong-pseudoprime
+    test never rejects a prime (0 false composites in 21 x 1000 random-base rounds; composites detected); it consumes exactly
+    T draws on a prime — zprobprime(n,7), zprime(n,7,0), zprime(n,8,2) each 7 draws, matching the 7 discarded draws before
+    the first zrandomb(p) in the six base-point seeds; zprobprime(n,50) would consume 50. MR is a draw consumer, not a filter.
+    M1d: published t>0:9 / t<0:1, skipped 8/3 — sign of t does not separate (prime239v2 has t<0); binary published curves
+    two of each sign.'
+  commit: PENDING-MECH
+  wall_time_s: 60
+- id: p1-mech-m2a-freelip-structured-seeds
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: 'A.3.1 with ONE random x per candidate reaching the point step: D_pre single draws (MR bases), then x = zrandomb(p)
+    (len(p)+1 limbs, NBITS 26) mod p; kept iff x^3-3x+b is a QR or 0; binary analogue x = zrandomb(2^m), kept iff Tr(x + a
+    + b x^-2) = 0 (D.1.6)'
+  transforms: []
+  parameter_ranges: seed in {unseeded 7157891, zrstarts(t), zrstarts(t//2), 0, 1, 20000} x D_pre in {0,7,50} x scope in {viable-only,
+    all prime-order incl. the 17 length-excluded}
+  search_bits: 5.17
+  search_bits_basis: log2 36
+  era: FreeLIP 1.1 SINGLE_MUL build (NBITS 26 forced by the six base points), one process per run, 1997-98
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: 'phases/p1/mechanism/preregistration.yaml M2a; results.json (planted control shared with M2b: same pipeline, 100/100)'
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 0 of 36 hypotheses reproduce the 21 labels; best agreement 14/21; null 0/1000 at 21/21 and 25/25. No second artefact
+    exists for this model (the x drawn in the generation run was never published; the six base points are a separate pass
+    with explicit seeds 20000..20517).
+  commit: PENDING-MECH
+  wall_time_s: 53
+- id: p1-mech-m2b-freelip-seed-sweep
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: as p1-mech-m2a-freelip-structured-seeds
+  transforms: []
+  parameter_ranges: zrstarts(s), s = 0..65535 x D_pre {0,7,50} x scope {viable, allprime}
+  search_bits: 18.58
+  search_bits_basis: log2(65536 x 3 x 2) = log2 393216
+  era: as M2a; seed-as-small-integer reading of the base-point seeds
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 200
+  source: phases/p1/mechanism/preregistration.yaml M2b; results.json
+  provenance: repo
+  status: not-tested
+  match_bits: null
+  margin: null
+  tier: noise
+  result: '393,216 hypotheses; exactly one reproduces the 21 labels (s = 11031, D_pre 7, viable scope; chance expectation
+    0.19) and it passes only 2/4 binary runs, so 0 hits at the declared 25/25 threshold. Null control as predicted in the
+    pre-registration: 200 chance hits at 21/21 over 1000 random 10-of-21 patterns (expected 187.5) and 15 at 25/25 (expected
+    11.7) — the sweep is wider than the label capacity and cannot be a test (rule 8); it stands as the enumerated negative
+    space. Agreement histogram peaks at 10-11/21; max 21 once, 20 five times.'
+  commit: PENDING-MECH
+  wall_time_s: 126
+- id: p1-mech-m2c-second-rand48-stream
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: rand48.srand48+drand48/lrand48
+  generator_verified: true
+  slicing: x = ceil(bits/8) bytes of (int)(drand48()*256) big-endian mod p, or ceil(bits/31) lrand48() words; binary low m
+    bits; one x per candidate; kept iff a point exists
+  transforms:
+  - t + delta
+  - t//2 + delta (halved clock)
+  parameter_ranges: delta in -300..300 x {clock, halved} x {bytes, words} x scope {viable, allprime} = 4808
+  search_bits: 12.23
+  search_bits_basis: log2 4808
+  era: a C program seeding a second srand48 from the same clock, 1997-98
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: preregistration.yaml M2c; results.json; results_supplement.json (25/25 null); controls.json
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '0 hits at 21/21 (best 18/21) and at the declared 25/25. Null: 0/1000 at 25/25; at 21/21 the null gives 2 chance
+    hits (expected 2.3), so the 21/21 threshold alone would be ''not tested'' at this breadth. The ''65536-period reseeding''
+    reading (srand48(t) re-issued before each check, so x is the stream head for every candidate) is M2d x_source stream_head:
+    8/21.'
+  commit: PENDING-MECH
+  wall_time_s: 3
+- id: p1-mech-m2d-deterministic-x
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: x in {SEED, c, b, SHA-1(SEED), stream head} mod p; binary x in {seed, b_pb, b_nb}
+  transforms: []
+  parameter_ranges: 5 fixed sources
+  search_bits: 2.32
+  search_bits_basis: log2 5
+  era: a validator reusing seed-derived values as the test point, 1997-98
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: preregistration.yaml M2d; results.json; controls.json
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'agreement seed 11, c 9, b 10, sha1 10, stream head 8 of 21; binary: x = seed 3/4, x = b_pb 2/4, x = b_nb 2/4. Negative.'
+  commit: PENDING-MECH
+  wall_time_s: 1
+- id: p1-mech-m3-sea-cost-features
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'features from t and q only (D = t^2 - 4q; ell Elkies iff Kronecker(D, ell) >= 0): L_E = least L with 2 prod(Elkies
+    ell <= L) > 4 sqrt q; L_S the same over all odd primes; A = #Atkin <= L_S; M = sum over Atkin ell <= L_S of log2 #{t''
+    mod ell with the same Frobenius order in PGL2(F_ell)} (exact match-and-sort size)'
+  transforms: []
+  parameter_ranges: three continuous features, threshold at the 10/11 boundary in either direction
+  family: F6
+  rules: 6
+  search_bits: 2.58
+  search_bits_basis: log2 6
+  era: Elkies-only or match-and-sort SEA (Lercier-Morain 1995, Mueller 1995, LiDIA ECO), 1995-98
+  tags:
+  - label-rule
+  controls: null
+  source: preregistration.yaml M3a, M3b; results.json M3-sea-failure-modes
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'No threshold separates. L_E published 239,191,191,167,191,173,401,191,389,257 vs skipped 179,149,167,157,149,149,157,211,139,179,233
+    (best 17/21); A best 16/21; M published 27.5-81.3 bits vs skipped 16.8-47.4 (best 18/21). In every feature the PUBLISHED
+    curves are the harder ones to count — the same direction as pilot lead L2 (ell = 11 Atkin among published) and not what
+    an abort-on-hard mechanism predicts. Binary curves: L_E 179/197/269/457, M 30/39/60/102 bits (informational). Controls:
+    deterministic label rule (no planted/null applicable); contingency reported in full.'
+  commit: PENDING-MECH
+  wall_time_s: 5
+- id: p1-mech-m3c-f4-reproduction
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'Elkies/Atkin type of ell in {3,5,7,11,13,17,19,23} from the trace (Kronecker(t^2-4p, ell)); rule: kept iff Atkin
+    (and the reverse)'
+  transforms: []
+  parameter_ranges: 8 primes x 2 directions
+  family: F4
+  rules: 16
+  search_bits: 4
+  search_bits_basis: log2 16 (the pilot charged 8; conservative count here)
+  era: any SEA implementation 1995-98 (eigenvalue sign error at one ell)
+  tags:
+  - label-rule
+  controls: null
+  source: preregistration.yaml M3c; results.json M3c
+  provenance: repo
+  status: reproduced
+  supersedes: p1-f4-pilot
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'No ell separates; best 16/21 at ell = 11 with published Elkies 4 / Atkin 6 and skipped Elkies 10 / Atkin 1 — exactly
+    the pilot''s L2 numbers (Kronecker(D/11) = -1 for 6/10 published vs 1/11 skipped), so p1-f4-pilot and p1-lead-l2-kronecker-11
+    are reproduced in-repo. Binary types at each ell recorded (e.g. ell = 11: B-233 Atkin, B-283 Atkin, B-409 Elkies, B-571
+    Elkies).'
+  commit: PENDING-MECH
+  wall_time_s: 2
+- id: p1-mech-m3e-lidia-eco-abort
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'LiDIA eco_prime::compute_group_order stopping rule transcribed from the fetched source: 2-part modulus 2^k exact;
+    odd primes ell <= L_avail in order, Elkies exact, Atkin candidate sets; stop when M3 x (Atkin moduli needed) >= 4 sqrt
+    q with < 9,000,000 combinations; fail if primes run out'
+  transforms: []
+  parameter_ranges: L_avail in {101,151,197,251,293} x k in {1,2,3,4} x cap 9e6
+  search_bits: 4.32
+  search_bits_basis: log2 20
+  era: LiDIA ECO (Mueller/Maurer; fetched tree dated 1994-2001; the 1997 modular-polynomial table size unknown)
+  tags:
+  - exploratory
+  - label-rule
+  controls: null
+  source: preregistration_supplement.yaml M3e; results_supplement.json; LiDIA tarball sha256 3c3322a3…1876 (mkoeppe/LiDIA
+    master, fetched 2026-12-25)
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '0 of 20 parameter choices reproduce the labels (best 10/21). With the fetched table (ell <= 293, cap 9e6) every
+    candidate at <= 384 bits counts and the rule REJECTS the published P-521 candidate 1136 (and B-571): whatever counted
+    P-521 in 1997 had a larger prime table or a looser cap. Smaller tables (101, 151) reject many published curves. Formed
+    after reading the source, not the labels; tagged exploratory.'
+  commit: PENDING-MECH
+  wall_time_s: 70
+- id: p1-mech-m4-parallel-jobs
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: K workers scan index sets (interleaved i mod K, or contiguous blocks of L round-robin); worker rule stop/continue;
+    main program publishes the first Q reports by index or by scan time; consistent iff the published set is predicted for
+    all six prime runs
+  transforms: []
+  parameter_ranges: 'K 1..16; L in {100,200,250,500,1000,1500,2000,2500,3000,4000,5000,8000}; 2 assignments; 2 worker rules;
+    2 selections = 832 models (pre-registration said 1,600: arithmetic slip; charged at 1,600)'
+  family: F8
+  rules: 60
+  search_bits: 10.64
+  search_bits_basis: log2 1600 (actual enumeration 832 = 9.7 bits); contains F8's 60 rules (W in {2,3,4,8,16}, L in {500..5000})
+    — charge F8 once
+  era: K workstation jobs over disjoint index ranges with a quota stop, 1997-98
+  tags:
+  - label-rule
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 11
+  source: preregistration.yaml M4; results.json M4-parallel-jobs
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '0 of 832 models consistent with all six runs; the F8 subset: 0 of 60. prime239 alone excludes every model (its
+    first acceptable candidate, 36, is always the first report under any assignment and selection yet was skipped); prime192
+    leaves 28, P-256 118, P-224 22, P-521/P-384 all 832. Binary check vacuous (one acceptable per run). Null: 11 of 1000 random
+    label assignments admit some model, so the test discriminates.'
+  commit: PENDING-MECH
+  wall_time_s: 2
+- id: p1-mech-m3d-period-software
+  kind: provenance
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: n/a
+  transforms: []
+  parameter_ranges: n/a
+  search_bits: 0
+  search_bits_basis: documentary
+  era: 1995-98 point-counting software
+  tags: []
+  controls: null
+  source: research/mechanism.md §M3d
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Obtainable: LiDIA with ECO (mkoeppe/LiDIA master tarball sha256 3c3322a3…1876, 2001-06 tree; 61 modular-polynomial
+    files to ell = 293; MAX_NOF_TRACES 9e6; EC_domain_parameters_P1363 early-abort generator). Not obtainable: ECPP V3.4.1
+    (page reachable, no download), Lercier''s F_2^n code (connection reset), PARI OLD (connection reset; no SEA in 1.39 anyway),
+    SIMATH (404); NTL/KASH only current versions. X9.62 A.3.2 Note 5 cites Lercier [24] and Lercier-Morain [25] for random-curve
+    generation; binary counts by a different program remain the natural explanation of (ii). LiDIA not built (time box).'
+  commit: PENDING-MECH
+  wall_time_s: null
+- id: p1-mech-m5-m6-editorial-and-numbering
+  kind: observation
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: M5 editorial choice (untestable here); M6 numbering key of prime192v1-3 / prime239v1-3 among {stream index, n,
+    b, SEED, c, t, |t|}
+  transforms: []
+  parameter_ranges: 7 keys x 2 directions x 2 runs
+  search_bits: 2.81
+  search_bits_basis: log2 7
+  era: X9.62 editor, 1997-98
+  tags: []
+  controls: null
+  source: preregistration.yaml M5, M6; results.json M6
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'M6: prime239 is numbered by stream index (2185 < 2320 < 3048; also by decreasing b); prime192 (139, 6013, 5228)
+    is numbered by increasing SEED value only; no key orders both runs (chance of some key fitting a 3-item run is high: ~1/3
+    per key). M5: untestable from the data; deciding evidence is Step 6 — an X9.62 or P1363 draft or X9F1 minute listing more
+    than ten curves from these streams, or the 1997-11-17 draft''s curve list (Appendix D).'
+  commit: PENDING-MECH
+  wall_time_s: 1

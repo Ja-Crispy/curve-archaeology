@@ -144,3 +144,13 @@ accounting:
 #   and are FALSIFIED by the binary-run constraint (all four published binary curves have t mod 8 = 3;
 #   (D/11) = +1 for B-409 and B-571). The data are consistent with an independent keep-probability
 #   q ~ 1/2 (q_hat = 10/21, LR vs 1/2 = 1.02). Remaining label budget is reserved for the mechanism track.
+
+# LEAD NOTE (2026-12-25), mechanism track (phases/p1/mechanism, research/mechanism.md): 15 pre-registered
+#   mechanisms + 1 exploratory, all negative with passing controls; search_bits on the track ~18.6 (dominated by
+#   the declared M2b seed enumeration, which produced exactly the chance rate of 21/21 fits its null predicted).
+#   F4 reproduced in-repo; F6 and F8 charged once (already in the families ledger, not double-counted).
+#   Confirmed sub-finding: FreeLIP zprobprime(n,7)/zprime(n,7,0)/zprime(n,8,2) consume exactly 7 zrandom draws,
+#   matching the 7 discarded draws of the six May-1997 base-point seeds. Process models (M4): every one of 832
+#   is killed by the prime239 run alone (its first acceptable candidate, 36, is always the first report yet was
+#   skipped). Conclusion: no mechanism reachable from the published numbers reproduces the split with a second
+#   artefact; Phase 1 now rests on the archive track (Step 6).
