@@ -22,7 +22,7 @@ hypotheses:
   - rand48.srand48+drand48
   - rand48.srand48+lrand48
   - freelip.zrandom
-  generator_verified: false
+  generator_verified: true
   slicing: 'prime seeds: consecutive 20-byte blocks of (int)(drand48()*256) after srand48(t); binary seeds: five 31-bit lrand48()
     words after srand48(t/2); base points: FreeLIP zrandom seeded with small integers'
   transforms:
@@ -46,6 +46,7 @@ hypotheses:
     points. To be kept as the Phase 0 regression test (seeds/, gens/, x962/).'
   commit: null
   wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p0-lattice-state-recovery
   kind: regression
   phase: 0
@@ -53,7 +54,7 @@ hypotheses:
   target_capacity_bits: 160
   best_reachable_tier: n/a
   generator: rand48.drand48
-  generator_verified: false
+  generator_verified: true
   slicing: 20 bytes = 20 consecutive truncated LCG outputs (top 8 bits of each 48-bit state)
   transforms:
   - rewind to srand48 seeding form (low 16 bits 0x330E)
@@ -80,6 +81,7 @@ hypotheses:
     state is not evidence by itself. Validates solvers/lcg_lattice.py when re-run.'
   commit: null
   wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p0-b163-seed-is-genuine
   kind: provenance
   phase: 0
@@ -262,7 +264,7 @@ hypotheses:
   target_capacity_bits: 18.4
   best_reachable_tier: accounting-only
   generator: rand48.drand48
-  generator_verified: false
+  generator_verified: true
   slicing: the seed stream of 20-byte blocks; after event E the program swallows m more 20-byte blocks
   transforms: []
   parameter_ranges: 'F5: E ∈ {b exists, b missing} × m ∈ {1, 2, 3} — six RNG-consumption walk models (the six rules of the
@@ -285,6 +287,7 @@ hypotheses:
   result: 'Pilot: negative for all six walks. Regular RNG-consumption gaps were already excluded by Valsorda (prior_art: valsorda-2026).'
   commit: null
   wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p1-lead-l1-t-mod-8
   kind: hypothesis
   phase: 1
@@ -392,7 +395,7 @@ hypotheses:
   target_capacity_bits: 18.4
   best_reachable_tier: accounting-only
   generator: rand48.drand48
-  generator_verified: false
+  generator_verified: true
   slicing: seed stream enumerated per run to index 8000 where feasible; early-abort SEA, full count on survivors
   transforms: []
   parameter_ranges: six prime runs (srand48 arguments 863711343, 863966734, 871002724, 871696354, 872952608, 891607927)
@@ -419,6 +422,7 @@ hypotheses:
     < 0 and n > p.'
   commit: null
   wall_time_s: 1860
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p2-freelip-state-xg-p224
   kind: hypothesis
   phase: 2
@@ -426,7 +430,7 @@ hypotheses:
   target_capacity_bits: 224
   best_reachable_tier: A
   generator: freelip.zrandom
-  generator_verified: false
+  generator_verified: true
   slicing: 26-bit limbs; x = (limbs) mod p; L ∈ {⌈bits/26⌉, ⌈bits/26⌉+1}; both limb orders
   transforms: []
   parameter_ranges: 'whole 107-bit zrandom state space (state-complete CVP: Babai on an LLL-reduced basis, middle limbs known
@@ -453,6 +457,7 @@ hypotheses:
     only; not other radices (30-, 62-bit limbs), the y-draw, G = k·R, or truncation instead of reduction.'
   commit: null
   wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p2-freelip-state-xg-p256
   kind: hypothesis
   phase: 2
@@ -460,7 +465,7 @@ hypotheses:
   target_capacity_bits: 256
   best_reachable_tier: A
   generator: freelip.zrandom
-  generator_verified: false
+  generator_verified: true
   slicing: as p2-freelip-state-xg-p224
   transforms: []
   parameter_ranges: as p2-freelip-state-xg-p224
@@ -483,6 +488,7 @@ hypotheses:
   result: 'as p2-freelip-state-xg-p224: no state found; controls 60/60 (insufficient trials), 0/1000+ null.'
   commit: null
   wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p2-freelip-state-xg-p384
   kind: hypothesis
   phase: 2
@@ -490,7 +496,7 @@ hypotheses:
   target_capacity_bits: 384
   best_reachable_tier: A
   generator: freelip.zrandom
-  generator_verified: false
+  generator_verified: true
   slicing: as p2-freelip-state-xg-p224
   transforms: []
   parameter_ranges: as p2-freelip-state-xg-p224
@@ -513,6 +519,7 @@ hypotheses:
   result: as p2-freelip-state-xg-p224.
   commit: null
   wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p2-freelip-state-xg-p521
   kind: hypothesis
   phase: 2
@@ -520,7 +527,7 @@ hypotheses:
   target_capacity_bits: 521
   best_reachable_tier: A
   generator: freelip.zrandom
-  generator_verified: false
+  generator_verified: true
   slicing: as p2-freelip-state-xg-p224
   transforms: []
   parameter_ranges: as p2-freelip-state-xg-p224
@@ -543,6 +550,7 @@ hypotheses:
   result: as p2-freelip-state-xg-p224.
   commit: null
   wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p2-freelip-ysign-lead
   kind: observation
   phase: 2
@@ -554,7 +562,7 @@ hypotheses:
   target_capacity_bits: 9
   best_reachable_tier: accounting-only
   generator: freelip.zrandom
-  generator_verified: false
+  generator_verified: true
   slicing: y-sign of the published base point vs the canonical root α^((p+1)/4)
   transforms: []
   parameter_ranges: 'rule: published y is the canonical root iff the FreeLIP seed is even'
@@ -578,6 +586,7 @@ hypotheses:
     bits; this row only registers the observation.'
   commit: null
   wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p3-k1-family-halfpoint-core
   kind: hypothesis
   phase: 3
@@ -653,7 +662,7 @@ hypotheses:
   target_capacity_bits: 256
   best_reachable_tier: A
   generator: gost9410-94.procedure-a-prime.lcg32
-  generator_verified: false
+  generator_verified: true
   slicing: GOST R 34.10-94 Procedure A′ prime generator driven by the 32-bit LCG x ← 97781173·x + c mod 2³²; output p built
     through the 32 → 64 → 128 → 256-bit prime chain
   transforms: []
@@ -692,6 +701,7 @@ hypotheses:
     and the other CryptoPro field primes as siblings (Phase 5 bullets).
   commit: null
   wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
 - id: p5-frp256v1-notice-fingerprint
   kind: provenance
   phase: 5
