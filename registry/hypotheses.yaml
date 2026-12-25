@@ -2170,3 +2170,332 @@ hypotheses:
     than ten curves from these streams, or the 1997-11-17 draft''s curve list (Appendix D).'
   commit: 00f5dd8
   wall_time_s: 1
+- id: p5-gost2-rfc4357-x0c-d-small-seed-sweep
+  kind: hypothesis
+  phase: 5
+  target:
+  - gost-94-rfc4357-cryptopro-x0c-pairs
+  - gost-94-rfc4357-cryptopro-x0c-stream14
+  - gost-94-rfc4357-cryptopro-x0-stream
+  - gost-94-rfc4357-cryptopro-c-stream
+  - gost-94-rfc4357-cryptopro-d-values
+  - gost-2001-test-curve-b
+  - gost-cryptopro-b-256-b
+  - gost-tc26-2012-512-a-b
+  - gost-tc26-2012-512-b-b
+  - gost-tc26-2012-256-a-b
+  - gost-tc26-2012-512-c-b
+  target_capacity_bits: 64
+  best_reachable_tier: B
+  generator:
+  - rand48.lrand48
+  - rand48.mrand48
+  - rand48.drand48-byte
+  - java.util.Random.next32
+  - rand.ansi_c
+  - rand.bsd43
+  - rand.msvc
+  - rand.borland
+  - rand.borland_lrand
+  - delphi.Random
+  - lcg.vax
+  - lcg.minstd0
+  - lcg.minstd
+  - lcg.randu
+  - pari23.rand31
+  - lcg.borosh13
+  - gost9410-94.lcg16
+  - gost9410-94.lcg32
+  - mt19937.2002
+  - mt19937.1998
+  - mt19937.1999
+  - cpython.random
+  - bsd_random.type3-glibc2
+  - bsd_random.type3-bsd
+  generator_verified: true
+  slicing: 'stage S of preregistration.yaml: seeds 0..65535 × positions 0..65535 per class; rolling 64-bit window of consecutive
+    fields (2×32 / 4×16 / 8×8 bits) looked up in a hash table of every 64-bit window of every target at every byte offset,
+    both field endiannesses, both word orders; a hit is extended over the rest of the target'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: seed ∈ [0, 2^16), position ∈ [0, 2^16), 28 stream classes, 5420 (target, layout, offset) windows over
+    the 22 real targets; GOST LCG increments fixed to {0x123, 1, 0}
+  search_bits: 49.2
+  search_bits_basis: log2(28 classes) + 16 (seeds) + 16 (positions) + log2(5420 windows) = 4.8 + 32 + 12.4
+  era: 'CryptoPro 2001–2005 (RFC 4357 Jan 2006): Windows/Borland/Delphi, Unix libc, MT19937, PARI ≤ 2.3; RANDU/Borosh tagged
+    implausible'
+  tags:
+  - implausible-members
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/siblings/sweep.py run-S; results/stageS_part{1,2}.jsonl; results.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: 0 hits on any real target at the 64-bit-window threshold (expected false hits ≈ 2^(49.2−64) = 2^-15). All 100 planted
+    (class, seed, position, layout) windows found by the identical loop; 0 of 1000 random 8-byte windows hit. Wall 631 s +
+    894 s (2 processes, shared 4-core host).
+  commit: 929b0f0
+  wall_time_s: 1525
+- id: p5-gost2-rfc4357-x0c-d-default-streams
+  kind: hypothesis
+  phase: 5
+  target:
+  - gost-94-rfc4357-cryptopro-x0c-pairs
+  - gost-94-rfc4357-cryptopro-x0c-stream14
+  - gost-94-rfc4357-cryptopro-x0-stream
+  - gost-94-rfc4357-cryptopro-c-stream
+  - gost-94-rfc4357-cryptopro-d-values
+  - gost-2001-test-curve-b
+  - gost-cryptopro-b-256-b
+  - gost-tc26-2012-512-a-b
+  - gost-tc26-2012-512-b-b
+  - gost-tc26-2012-256-a-b
+  - gost-tc26-2012-512-c-b
+  target_capacity_bits: 64
+  best_reachable_tier: B
+  generator: rand48 unseeded SysV 0x1234ABCD330E and glibc 0 (lrand48/mrand48/byte); rand() rows at 1; delphi.Random at 0
+    (32/16/8-bit); vax/minstd0/minstd/randu/pari23/borosh at 1; mt19937 4357 (1998, 1999) and 5489 (2002); random() srandom(1)
+    glibc2 and bsd
+  generator_verified: true
+  slicing: 'stage D: each documented unseeded stream walked to position 2^24; same window table as stage S'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: 25 streams × 2^24 positions × 5420 windows
+  search_bits: 41.0
+  search_bits_basis: log2(25) + 24 + log2(5420) = 4.6 + 24 + 12.4
+  era: as above (the 'forgot to seed' class)
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/siblings/sweep.py run-D; results/stageD.jsonl
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: 0 real-target hits; 100/100 planted default-stream windows (positions < 2^16, built from the Python ports) found;
+    0/1000 null. 2 s.
+  commit: 929b0f0
+  wall_time_s: 2
+- id: p5-gost2-rfc4357-x0c-d-window-consistency
+  kind: hypothesis
+  phase: 5
+  target:
+  - gost-94-rfc4357-cryptopro-x0c-stream14
+  - gost-94-rfc4357-cryptopro-x0-stream
+  - gost-94-rfc4357-cryptopro-c-stream
+  - gost-94-rfc4357-cryptopro-d-values
+  - gost-2001-test-curve-b
+  - gost-cryptopro-b-256-b
+  - gost-tc26-2012-512-a-b
+  - gost-tc26-2012-512-b-b
+  - gost-tc26-2012-256-a-b
+  - gost-tc26-2012-512-c-b
+  target_capacity_bits: 224
+  best_reachable_tier: A
+  generator: rand48.lrand48; rand48.mrand48; rand48.drand48-byte; rand.ansi_c; rand.bsd43; rand.msvc; rand.borland; rand.borland_lrand;
+    delphi.Random (32/16/8); lcg.vax; lcg.minstd0; lcg.minstd; lcg.randu; pari23.rand31; lcg.borosh13; gost9410-94.lcg16 (c
+    = 0x123 and any c); gost9410-94.lcg32 (c in {0x123, 1, 0} and any c)
+  generator_verified: true
+  slicing: 'stage F: any state. For every byte offset, field width 8/16/32, endianness and word order: the hidden state bits
+    of the first field are recovered (sorted-table solver ≤ 24 hidden bits in C; lattice via solvers/fingerprint.py for the
+    40-hidden-bit drand48 byte window; algebraic c = w1 − a·w0 for the GOST LCGs) and every later field must be the next output.
+    Threshold: ≥ 64 target bits beyond the first field; pairs (64 bits) cannot reach it and are not scanned here.'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: 'whole state space of each generator (≤ 2^48); 38 516 (generator, layout, offset) tests over the 14 targets
+    ≥ 12 bytes (C); 1012 lattice tests (byte window, 10-byte lattice at every byte start, both orders); GOST any-c: 3856 word-sequence
+    starts'
+  search_bits: 63.2
+  search_bits_basis: '48-bit rows: 48 + log2(38 516) = 63.2; 32-bit rows: 32 + 15.2 = 47.2; drand48 byte lattice: 48 + log2(1012
+    byte-aligned starts × 2 orders) = 58.0; GOST any-c: 32 + log2(3856) = 43.9'
+  era: as above
+  tags: []
+  controls:
+    planted_trials: 2000
+    planted_recovered: 2000
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/siblings/sweep.py run-F / run-py; results/stageF.jsonl; results/py_stage.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: '0 hits on any real target at the threshold for all 20 C window classes (38 516 tests), for the drand48 byte lattice
+    path (0 hits; controls planted 100/100, null 0/1000) and for the GOST any-increment test (0 hits; controls planted 100/100,
+    null 0/1000). Planted: 100 per C class (2000 targets of 56 bytes, random state, random layout and byte offset) — 2000
+    recovered; null 1000 random 56-byte strings — 0 hits.'
+  commit: 929b0f0
+  wall_time_s: 836
+- id: p5-gost2-rfc4357-x0c-chain-continuation
+  kind: hypothesis
+  phase: 5
+  target: gost-94-rfc4357-cryptopro-x0c-pairs
+  target_capacity_bits: 32
+  best_reachable_tier: C
+  generator: gost9410-94.procedure-b-prime.lcg32
+  generator_verified: true
+  slicing: 'is a set''s x0 or c the 32-bit LCG state left after generating another CryptoPro set (final y0 of Procedure B′,
+    regenerated bit-exactly: p and q of all seven sets reproduced), or the first LCG output of another set''s (x0, c)?'
+  transforms: []
+  parameter_ranges: 7 sets × 2 candidate states vs the 14 published words
+  search_bits: 7.6
+  search_bits_basis: log2(7 × 2 × 14)
+  era: 'CryptoPro 2001–2005: one tool generating the sets in sequence'
+  tags: []
+  controls:
+    planted_trials: null
+    planted_recovered: null
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/siblings/sweep.py run-py (chain_continuation); results/py_stage.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: 'No equality: none of the seven final Procedure-B′ LCG states (0xabc1caa1, 0x77cf316f, 0x91915a28, 0x4b4c1aa9, 0x04737520,
+    0xf547bbf0, 0x48cb266c) nor the seven first LCG outputs equals any published x0 or c of another set (exact 32-bit equality
+    test; a hit would have been a Tier C lead with margin 24.4). Also recorded: the seven sets'' final LCG states and first
+    outputs (py_stage.json).'
+  commit: 929b0f0
+  wall_time_s: 60
+- id: p5-gost2-cryptopro-a-b166-selection
+  kind: observation
+  phase: 5
+  target: gost-cryptopro-a-256
+  target_capacity_bits: 8
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'ordering O1: smallest b ≥ 1 with prime group order for p = 2^256 − 617, a = p − 3 (early-abort SEA, PARI ellsea(E,
+    1), every b in 1..166)'
+  transforms: []
+  parameter_ranges: b ∈ [1, 166]
+  search_bits: 0
+  search_bits_basis: one pre-declared ordering (DiSSECT's), re-verified
+  era: CryptoPro 2001
+  tags: []
+  controls: null
+  source: phases/p5/siblings/sea_b166.py; results/sea_b166_part{1,2}.json; prior_art dissect-2022
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'b = 166 is rank 1 of 1: the only b in [1, 166] with prime order (155 aborted on a small factor, 9 composite full
+    orders, 1 singular (b = 2 gives 4a³+27b² ≡ 0), 1 prime). DiSSECT''s ''smallest b with prime order'' reproduced; residual
+    entropy of the choice: 0 bits under O1. 20 s wall (2 processes).'
+  commit: 929b0f0
+  wall_time_s: 20
+- id: p5-gost2-cryptopro-c-b32858-selection
+  kind: observation
+  phase: 5
+  target: gost-cryptopro-c-xchb-256-field-prime-p
+  target_capacity_bits: 15
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'ordering O1: smallest b with prime group order for the CryptoPro-C prime, a = p − 3 (early-abort SEA over b =
+    1..32858; the confirmation test named in preregistration.yaml); O2: hex/ASCII/date readings of 0x805A'
+  transforms: []
+  parameter_ranges: b ∈ [1, 32858]
+  search_bits: 1
+  search_bits_basis: log2(2 orderings)
+  era: CryptoPro 2001–2005
+  tags: []
+  controls: null
+  source: phases/p5/siblings/sea_b32858.py; results/sea_b32858_part{1,2}.json; prior_art dissect-2022
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'b = 32858 is rank 80 of 80 under O1: the early-abort SEA over b = 1..32858 (31 170 aborted on a small factor, 1
+    607 composite full orders, 1 singular, 80 prime orders) finds exactly 79 smaller b with prime group order (first: 649,
+    759, 824, 827, 862, 871, 2532, …; last below: 31592) and the order at b = 32858 equals the published q. DiSSECT''s ''80th
+    admissible b'' reproduced; the choice is NOT canonical under O1 (≈ 6.3 bits of residual choice among the 80) and has no
+    hex/ASCII/date reading (O2). Confirmation test of preregistration.yaml executed.'
+  commit: 929b0f0
+  wall_time_s: 2305
+- id: p5-gost2-structured-choice-accounting
+  kind: observation
+  phase: 5
+  target:
+  - gost-cryptopro-c-xchb-256-field-prime-p
+  - gost-cryptopro-a-256
+  - gost-512-paramseta-G
+  target_capacity_bits: 10
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: pre-declared orderings (preregistration.yaml T3_accounting) for c = 0x123, x0 = 3, p = 2^256 − 617, x = 3 (512-A
+    base point)
+  transforms: []
+  parameter_ranges: 'c: 6 orderings; x0: 3; p: 2; x: 2'
+  search_bits: 2.6
+  search_bits_basis: log2(6) for c; log2(3), log2(2), log2(2) for the others
+  era: CryptoPro 2001–2005; TC26 2012
+  tags:
+  - exploratory-members
+  controls: null
+  source: phases/p5/siblings/sweep.py run-py (t3); results/py_stage.json; phases/p5/results/sweep_{x0,c}.json
+  provenance: repo
+  status: positive
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'c = 0x123: rank 1 under none of 6 orderings (mod-4: 136 of 32696; mod-8: 65 of 16390; hex-run 0x1,0x12,0x123,…:
+    3 of 6; integers: 291; not ASCII; date ambiguous) — the 9-bit choice is unexplained. x0 = 3: rank 2 of 32766 (mod 4),
+    rank 2 under ''smallest ≥ 2''. p = 2^256 − 617: 5th prime below 2^256 (3rd with p ≡ 3 mod 4). x = 3 for 512-paramSetA:
+    rank 2 of 2 under both orderings (x = 1 has a square RHS and a point of order q: ''x = 1 is valid'' confirmed by PARI
+    ellmul). b = 166 and b = 32858: see the two dedicated rows (rank 1 of 1; rank 80 of 80).'
+  commit: 929b0f0
+  wall_time_s: 30
+- id: p5-gost2-tc26-edwards-seeds-fingerprint
+  kind: hypothesis
+  phase: 5
+  target: tc26-twisted-edwards-seeds
+  target_capacity_bits: 768
+  best_reachable_tier: A
+  generator: as p5-gost2-rfc4357-x0c-d-small-seed-sweep / -default-streams / -window-consistency
+  generator_verified: true
+  slicing: the two 96-byte seeds as targets of stages S, D and F (preregistration.yaml T2)
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: as the three rows above
+  search_bits: null
+  search_bits_basis: not run
+  era: TC26 2012–2018
+  tags: []
+  controls: null
+  source: phases/p5/siblings/README.md 'T2'
+  provenance: repo
+  status: registered
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'NOT RUN: the seeds are not in the repository (gost_ec_params.json / research/gost.md carry none) and the primary
+    sources (mathnet.ru paper, tc26.ru R 1323565.1.024-2019) are unreachable from this environment (2026-12-25; also tried
+    ctcrypt.ru, ru.wikipedia, Semantic Scholar, GitHub code search). The pipeline runs them unchanged once a seed file with
+    provenance is added.'
+  commit: 929b0f0
+  wall_time_s: null
