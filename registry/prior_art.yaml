@@ -61,11 +61,12 @@ entries:
   covers: 'B-163 is not five 31-bit lrand48 words (top bits of its five 32-bit words are 1,0,1,0,1 where the four published
     binary seeds are all 0); drand48 family (all shifts/windows), FreeLIP limbs, and glibc/BSD/SysV/MSVC rand/random seeded
     with the 1997–98 timestamps and their halves: all negative.'
-  status: claimed-negative-unverified
+  status: reproduced
   reverify: true
   reverify_sample: Re-run the lrand48/drand48/FreeLIP-limb subset with verified gens/ and rule-8 controls before Phase 2a
     widens the search (Phase 2a 'Record the known negatives before searching'); the top-bit observation is a one-line check.
   notes: Recorded as spent search_bits once re-run; until then they are not relied on.
+  reproduced_by: phases/p2/b163 @ 3b56358 (superset sweep, controls per stage)
 - id: secg-generator-writeup-2026
   reference: A SECG-generator write-up (October 2026)
   url: null
