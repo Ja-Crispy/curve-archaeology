@@ -1,0 +1,130 @@
+{
+ "run": "prime239",
+ "srand48": 863711343,
+ "when_utc": "1997-05-15 15:49:03",
+ "p": "0x7fffffffffffffffffffffff7fffffffffff8000000000007fffffffffff",
+ "p_bits": 239,
+ "p_mod_4": 3,
+ "max_index": 8000,
+ "last_published_index": 3048,
+ "published": {
+  "2185": "prime239v1",
+  "2320": "prime239v2",
+  "3048": "prime239v3"
+ },
+ "published_check": {
+  "prime239v1": {
+   "index": 2185,
+   "seed_matches": true,
+   "b_matches_principal_root": true,
+   "b_matches_other_root": false,
+   "n_matches": true,
+   "viable": true
+  },
+  "prime239v2": {
+   "index": 2320,
+   "seed_matches": true,
+   "b_matches_principal_root": true,
+   "b_matches_other_root": false,
+   "n_matches": true,
+   "viable": true
+  },
+  "prime239v3": {
+   "index": 3048,
+   "seed_matches": true,
+   "b_matches_principal_root": true,
+   "b_matches_other_root": false,
+   "n_matches": true,
+   "viable": true
+  }
+ },
+ "counts": {
+  "candidates": 8000,
+  "b_exists": 4065,
+  "no_b": 3935,
+  "aborted": 3828,
+  "full_counts": 237,
+  "prime_order": 12,
+  "viable": 12,
+  "prime_excluded_by_length_only": 0,
+  "mov_degree_le_1023_among_prime": 0,
+  "anomalous_among_full": 0,
+  "other_root_prime_among_full": 5,
+  "both_roots_prime": 0
+ },
+ "viable_to_last_published": [
+  36,
+  1562,
+  2185,
+  2320,
+  2491,
+  2682,
+  2863,
+  3048
+ ],
+ "viable_after_last_published": [
+  3391,
+  5986,
+  6500,
+  7004
+ ],
+ "prime_excluded_by_length_only": [],
+ "prime_excluded_by_length_only_after_last_published": [],
+ "prime_order_all": [
+  36,
+  1562,
+  2185,
+  2320,
+  2491,
+  2682,
+  2863,
+  3048,
+  3391,
+  5986,
+  6500,
+  7004
+ ],
+ "length_rule_discriminators": [
+  1562,
+  2320,
+  2491,
+  2682,
+  3391,
+  6500,
+  7004
+ ],
+ "timing": {
+  "sea_cpu_s_per_candidate_with_b": {
+   "n": 4065,
+   "avg": 0.1181,
+   "median": 0.0005,
+   "max": 3.5488,
+   "sum": 480.1
+  },
+  "sea_cpu_s_per_candidate_all": 0.06001,
+  "early_abort_only_cpu_s": {
+   "n": 3828,
+   "avg": 0.0146,
+   "median": 0.0005,
+   "max": 2.0377,
+   "sum": 55.89
+  },
+  "full_count_cpu_s": {
+   "n": 237,
+   "avg": 1.7899,
+   "median": 1.6458,
+   "max": 3.5488,
+   "sum": 424.2
+  },
+  "isprime_cpu_s": {
+   "n": 237,
+   "avg": 0.0036,
+   "median": 0.0006,
+   "max": 0.0607,
+   "sum": 0.85
+  },
+  "total_sea_cpu_s": 480.1,
+  "projected_10000_candidates_cpu_s": 600.1
+ },
+ "generated_utc": "2026-12-24T21:06:28Z"
+}

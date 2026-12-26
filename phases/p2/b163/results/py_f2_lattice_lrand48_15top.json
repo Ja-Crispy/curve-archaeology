@@ -1,0 +1,14 @@
+{
+ "hits": [],
+ "tests_real": 1620,
+ "state_bits": 48,
+ "search_bits": 58.661778097771986,
+ "threshold_bits": 64,
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0
+ },
+ "wall_s": 5.3
+}

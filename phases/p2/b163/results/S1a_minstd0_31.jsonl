@@ -1,0 +1,7 @@
+{"stage":"S1a","gen":"minstd0_31","tag":"FP","seed":4550,"position":48281,"target":"plantedS1a_40","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"minstd0_31","tag":"FP","seed":13465,"position":18623,"target":"plantedS1a_41","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"minstd0_31","tag":"FP","seed":22564,"position":15984,"target":"plantedS1a_41","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"minstd0_31","tag":"FP","seed":32681,"position":57630,"target":"plantedS1a_40","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"minstd0_31","tag":"FP","seed":36114,"position":52908,"target":"plantedS1a_40","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"minstd0_31","tag":"FP","seed":55831,"position":40593,"target":"plantedS1a_40","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

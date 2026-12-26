@@ -1,0 +1,4 @@
+{"stage":"S1a","gen":"gmp2_glue_bsd3","tag":"FP","seed":11353,"position":25982,"target":"plantedS1a_32","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"gmp2_glue_bsd3","tag":"FP","seed":19583,"position":37923,"target":"plantedS1a_95","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"gmp2_glue_bsd3","tag":"FP","seed":30203,"position":41881,"target":"plantedS1a_36","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

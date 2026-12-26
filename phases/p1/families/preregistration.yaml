@@ -1,0 +1,2196 @@
+version: 1
+written_utc: '2026-12-25T05:44:46Z'
+author: families agent (Phase 1 Steps 3–4)
+git_head_at_writing: 783917f03ef4eea350fb1498b65d8ca431c1b856
+frozen_census:
+  manifest: data/candidates/MANIFEST.json
+  manifest_sha256: 4d7b5c8ce33db4b5ec8714054230bc5902d57d38785c04f6136fa1732e47a00b
+labels: 'the 21 viable candidates ≤ last published index of the four multi-candidate prime runs (run_<run>.json: viable_to_last_published; published = census field `published` non-null); 10 published /
+  11 skipped; NOT joined to features before evaluate.py runs'
+unlabelled_controls: viable candidates after the last published index (21), prime-order candidates excluded only by the length rule before (17) and after (3) the last published index; features computed,
+  never scored
+capacity_bits: 18.4
+budget_rules_max: 256
+rule_counting:
+  continuous: '2 rules (published-low: value ≤ 10th smallest; published-high: value ≥ 10th largest; ties included; the table is reported whatever the split)'
+  k_class: 2^(k−1) − 1 rules, one per non-trivial subset up to complement, each listed
+  binary: 1 rule (predicate and its complement)
+  set_valued: 1 rule per parameterisation (F5 walks, F8 block models)
+evaluation_protocol: 'evaluate.py joins labels exactly once and evaluates every rule listed here exactly once, reporting the full 2×2 table (predicted published/skipped × actual). A 21/21 separator has
+  margin = 18.4 − log2(N_total) with N_total = all rules charged below (pilot included); tier per PROPOSAL §2. Mandatory checks on any separator: (a) its values on prime239 1562, 2491, 2682 (skipped) and
+  2320 (published) and whether it coincides with trace sign / n ≤ p; (b) a rule expressible on binary curves must accept B-233/283/409/571 (phases/p1/binary/results.jsonl; zero skips there). Anything formed
+  after seeing labels goes under `exploratory` in results.json, charged, never promoted.'
+accounting:
+  per_family:
+    F1: 8
+    F2: 26
+    F3: 9
+    F4: 8
+    F5: 6
+    pilot-overhead: 7
+    F6: 6
+    F7: 16
+    F8: 60
+    F9: 16
+    F10: 12
+  pilot_charged: 64
+  new_charged: 110
+  total_charged: 174
+  log2_total: 7.443
+  margin_if_21_of_21: 10.96
+  tier_if_21_of_21: below the Tier C threshold (16) by PROPOSAL §2; PROPOSAL Phase 1 calls such a rule 'a Tier C lead unless a mechanism supplies further bits' — reported as a lead for confirmation, never
+    as an explanation
+  remaining_of_256: 82
+features_module: phases/p1/families/features.py (feature names as used in the predicates)
+rules:
+- id: F1-lpf-n_minus_1-low
+  family: F1
+  kind: continuous-low
+  feature: lpf_bits_n_minus_1
+  predicate: 'f[''lpf_bits_n_minus_1''] <= THETA_LOW(''lpf_bits_n_minus_1'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 era-computable auxiliary factorizations (rho, small ECM)
+  description: bit length of the largest prime factor of n−1 under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm); +inf (= 100000) when a composite cofactor remains
+  expressible_on_binary: true
+- id: F1-lpf-n_minus_1-high
+  family: F1
+  kind: continuous-high
+  feature: lpf_bits_n_minus_1
+  predicate: 'f[''lpf_bits_n_minus_1''] >= THETA_HIGH(''lpf_bits_n_minus_1'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 era-computable auxiliary factorizations (rho, small ECM)
+  description: bit length of the largest prime factor of n−1 under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm); +inf (= 100000) when a composite cofactor remains
+  expressible_on_binary: true
+- id: F1-lpf-n_plus_1-low
+  family: F1
+  kind: continuous-low
+  feature: lpf_bits_n_plus_1
+  predicate: 'f[''lpf_bits_n_plus_1''] <= THETA_LOW(''lpf_bits_n_plus_1'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 era-computable auxiliary factorizations (rho, small ECM)
+  description: bit length of the largest prime factor of n+1 under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm); +inf (= 100000) when a composite cofactor remains
+  expressible_on_binary: true
+- id: F1-lpf-n_plus_1-high
+  family: F1
+  kind: continuous-high
+  feature: lpf_bits_n_plus_1
+  predicate: 'f[''lpf_bits_n_plus_1''] >= THETA_HIGH(''lpf_bits_n_plus_1'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 era-computable auxiliary factorizations (rho, small ECM)
+  description: bit length of the largest prime factor of n+1 under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm); +inf (= 100000) when a composite cofactor remains
+  expressible_on_binary: true
+- id: F1-lpf-twist-low
+  family: F1
+  kind: continuous-low
+  feature: lpf_bits_twist
+  predicate: 'f[''lpf_bits_twist''] <= THETA_LOW(''lpf_bits_twist'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 era-computable auxiliary factorizations (rho, small ECM)
+  description: bit length of the largest prime factor of twist order 2p+2−n under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm); +inf (= 100000) when a composite cofactor remains
+  expressible_on_binary: true
+- id: F1-lpf-twist-high
+  family: F1
+  kind: continuous-high
+  feature: lpf_bits_twist
+  predicate: 'f[''lpf_bits_twist''] >= THETA_HIGH(''lpf_bits_twist'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 era-computable auxiliary factorizations (rho, small ECM)
+  description: bit length of the largest prime factor of twist order 2p+2−n under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm); +inf (= 100000) when a composite cofactor remains
+  expressible_on_binary: true
+- id: F1-lpf-absD-low
+  family: F1
+  kind: continuous-low
+  feature: lpf_bits_absD
+  predicate: 'f[''lpf_bits_absD''] <= THETA_LOW(''lpf_bits_absD'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 era-computable auxiliary factorizations (rho, small ECM)
+  description: bit length of the largest prime factor of |t²−4p| under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm); +inf (= 100000) when a composite cofactor remains
+  expressible_on_binary: true
+- id: F1-lpf-absD-high
+  family: F1
+  kind: continuous-high
+  feature: lpf_bits_absD
+  predicate: 'f[''lpf_bits_absD''] >= THETA_HIGH(''lpf_bits_absD'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 era-computable auxiliary factorizations (rho, small ECM)
+  description: bit length of the largest prime factor of |t²−4p| under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm); +inf (= 100000) when a composite cofactor remains
+  expressible_on_binary: true
+- id: F2-n-mod-3-s1
+  family: F2
+  kind: 2-class subset
+  feature: n_mod_3
+  subset:
+  - 1
+  predicate: 'f[''n_mod_3''] in [1]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: n mod 3 (n prime > 3 ⇒ {1,2})
+  expressible_on_binary: true
+- id: F2-n-mod-4-s1
+  family: F2
+  kind: 2-class subset
+  feature: n_mod_4
+  subset:
+  - 1
+  predicate: 'f[''n_mod_4''] in [1]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: n mod 4 (n odd ⇒ {1,3})
+  expressible_on_binary: false
+- id: F2-n-mod-8-s1
+  family: F2
+  kind: 4-class subset
+  feature: n_mod_8
+  subset:
+  - 1
+  predicate: 'f[''n_mod_8''] in [1]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: n mod 8
+  expressible_on_binary: false
+- id: F2-n-mod-8-s2
+  family: F2
+  kind: 4-class subset
+  feature: n_mod_8
+  subset:
+  - 1
+  - 3
+  predicate: 'f[''n_mod_8''] in [1, 3]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: n mod 8
+  expressible_on_binary: false
+- id: F2-n-mod-8-s3
+  family: F2
+  kind: 4-class subset
+  feature: n_mod_8
+  subset:
+  - 1
+  - 5
+  predicate: 'f[''n_mod_8''] in [1, 5]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: n mod 8
+  expressible_on_binary: false
+- id: F2-n-mod-8-s4
+  family: F2
+  kind: 4-class subset
+  feature: n_mod_8
+  subset:
+  - 1
+  - 7
+  predicate: 'f[''n_mod_8''] in [1, 7]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: n mod 8
+  expressible_on_binary: false
+- id: F2-n-mod-8-s5
+  family: F2
+  kind: 4-class subset
+  feature: n_mod_8
+  subset:
+  - 1
+  - 3
+  - 5
+  predicate: 'f[''n_mod_8''] in [1, 3, 5]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: n mod 8
+  expressible_on_binary: false
+- id: F2-n-mod-8-s6
+  family: F2
+  kind: 4-class subset
+  feature: n_mod_8
+  subset:
+  - 1
+  - 3
+  - 7
+  predicate: 'f[''n_mod_8''] in [1, 3, 7]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: n mod 8
+  expressible_on_binary: false
+- id: F2-n-mod-8-s7
+  family: F2
+  kind: 4-class subset
+  feature: n_mod_8
+  subset:
+  - 1
+  - 5
+  - 7
+  predicate: 'f[''n_mod_8''] in [1, 5, 7]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: n mod 8
+  expressible_on_binary: false
+- id: F2-t-mod-3-s1
+  family: F2
+  kind: 3-class subset
+  feature: t_mod_3
+  subset:
+  - 0
+  predicate: 'f[''t_mod_3''] in [0]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 3
+  expressible_on_binary: true
+- id: F2-t-mod-3-s2
+  family: F2
+  kind: 3-class subset
+  feature: t_mod_3
+  subset:
+  - 0
+  - 1
+  predicate: 'f[''t_mod_3''] in [0, 1]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 3
+  expressible_on_binary: true
+- id: F2-t-mod-3-s3
+  family: F2
+  kind: 3-class subset
+  feature: t_mod_3
+  subset:
+  - 0
+  - 2
+  predicate: 'f[''t_mod_3''] in [0, 2]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 3
+  expressible_on_binary: true
+- id: F2-t-mod-4-s1
+  family: F2
+  kind: 2-class subset
+  feature: t_mod_4
+  subset:
+  - 1
+  predicate: 'f[''t_mod_4''] in [1]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 4 (t odd ⇒ {1,3})
+  expressible_on_binary: true
+- id: F2-t-mod-8-s1
+  family: F2
+  kind: 4-class subset
+  feature: t_mod_8
+  subset:
+  - 1
+  predicate: 'f[''t_mod_8''] in [1]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 8
+  expressible_on_binary: true
+- id: F2-t-mod-8-s2
+  family: F2
+  kind: 4-class subset
+  feature: t_mod_8
+  subset:
+  - 1
+  - 3
+  predicate: 'f[''t_mod_8''] in [1, 3]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 8
+  expressible_on_binary: true
+- id: F2-t-mod-8-s3
+  family: F2
+  kind: 4-class subset
+  feature: t_mod_8
+  subset:
+  - 1
+  - 5
+  predicate: 'f[''t_mod_8''] in [1, 5]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 8
+  expressible_on_binary: true
+- id: F2-t-mod-8-s4
+  family: F2
+  kind: 4-class subset
+  feature: t_mod_8
+  subset:
+  - 1
+  - 7
+  predicate: 'f[''t_mod_8''] in [1, 7]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 8
+  expressible_on_binary: true
+- id: F2-t-mod-8-s5
+  family: F2
+  kind: 4-class subset
+  feature: t_mod_8
+  subset:
+  - 1
+  - 3
+  - 5
+  predicate: 'f[''t_mod_8''] in [1, 3, 5]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 8
+  expressible_on_binary: true
+- id: F2-t-mod-8-s6
+  family: F2
+  kind: 4-class subset
+  feature: t_mod_8
+  subset:
+  - 1
+  - 3
+  - 7
+  predicate: 'f[''t_mod_8''] in [1, 3, 7]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 8
+  expressible_on_binary: true
+- id: F2-t-mod-8-s7
+  family: F2
+  kind: 4-class subset
+  feature: t_mod_8
+  subset:
+  - 1
+  - 5
+  - 7
+  predicate: 'f[''t_mod_8''] in [1, 5, 7]   # (and its complement)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: t mod 8
+  expressible_on_binary: true
+- id: F2-unitemised-pilot
+  family: F2
+  kind: accounting
+  feature: null
+  predicate: null
+  rules_charged: 6
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: pilot charged 26 rules for F2; 20 are itemised above (n mod 3 counted as 2 classes since n is prime); the remaining 6 are charged here and not evaluable (lists lost)
+  expressible_on_binary: false
+- id: F3-chi-xp1
+  family: F3
+  kind: binary
+  feature: chi_xp1
+  predicate: 'bool(f[''chi_xp1''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: kronecker(x³−3x+b, p) at x = 1 is +1 (the point x = 1 lies on the curve rather than the twist)
+  expressible_on_binary: false
+- id: F3-chi-xm1
+  family: F3
+  kind: binary
+  feature: chi_xm1
+  predicate: 'bool(f[''chi_xm1''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: kronecker(x³−3x+b, p) at x = -1 is +1 (the point x = -1 lies on the curve rather than the twist)
+  expressible_on_binary: false
+- id: F3-chi-xp2
+  family: F3
+  kind: binary
+  feature: chi_xp2
+  predicate: 'bool(f[''chi_xp2''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: kronecker(x³−3x+b, p) at x = 2 is +1 (the point x = 2 lies on the curve rather than the twist)
+  expressible_on_binary: false
+- id: F3-chi-xm2
+  family: F3
+  kind: binary
+  feature: chi_xm2
+  predicate: 'bool(f[''chi_xm2''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: kronecker(x³−3x+b, p) at x = -2 is +1 (the point x = -2 lies on the curve rather than the twist)
+  expressible_on_binary: false
+- id: F3-chi-xp3
+  family: F3
+  kind: binary
+  feature: chi_xp3
+  predicate: 'bool(f[''chi_xp3''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: kronecker(x³−3x+b, p) at x = 3 is +1 (the point x = 3 lies on the curve rather than the twist)
+  expressible_on_binary: false
+- id: F3-chi-xm3
+  family: F3
+  kind: binary
+  feature: chi_xm3
+  predicate: 'bool(f[''chi_xm3''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: kronecker(x³−3x+b, p) at x = -3 is +1 (the point x = -3 lies on the curve rather than the twist)
+  expressible_on_binary: false
+- id: F3-b-even
+  family: F3
+  kind: binary
+  feature: b_even
+  predicate: 'bool(f[''b_even''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: b (program-convention root) is even
+  expressible_on_binary: false
+- id: F3-b-lt-half-p
+  family: F3
+  kind: binary
+  feature: b_lt_half_p
+  predicate: 'bool(f[''b_lt_half_p''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: b < p/2
+  expressible_on_binary: false
+- id: F3-b-is-qr
+  family: F3
+  kind: binary
+  feature: b_is_qr
+  predicate: 'bool(f[''b_is_qr''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: kronecker(b, p) = +1
+  expressible_on_binary: false
+- id: F4-elkies-3
+  family: F4
+  kind: binary
+  feature: elkies_3
+  predicate: 'bool(f[''elkies_3''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'ℓ = 3 is Elkies: kronecker(t²−4p, 3) = +1 (ramified 0 counted as Elkies-like: a square root exists)'
+  expressible_on_binary: true
+- id: F4-elkies-5
+  family: F4
+  kind: binary
+  feature: elkies_5
+  predicate: 'bool(f[''elkies_5''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'ℓ = 5 is Elkies: kronecker(t²−4p, 5) = +1 (ramified 0 counted as Elkies-like: a square root exists)'
+  expressible_on_binary: true
+- id: F4-elkies-7
+  family: F4
+  kind: binary
+  feature: elkies_7
+  predicate: 'bool(f[''elkies_7''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'ℓ = 7 is Elkies: kronecker(t²−4p, 7) = +1 (ramified 0 counted as Elkies-like: a square root exists)'
+  expressible_on_binary: true
+- id: F4-elkies-11
+  family: F4
+  kind: binary
+  feature: elkies_11
+  predicate: 'bool(f[''elkies_11''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'ℓ = 11 is Elkies: kronecker(t²−4p, 11) = +1 (ramified 0 counted as Elkies-like: a square root exists)'
+  expressible_on_binary: true
+- id: F4-elkies-13
+  family: F4
+  kind: binary
+  feature: elkies_13
+  predicate: 'bool(f[''elkies_13''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'ℓ = 13 is Elkies: kronecker(t²−4p, 13) = +1 (ramified 0 counted as Elkies-like: a square root exists)'
+  expressible_on_binary: true
+- id: F4-elkies-17
+  family: F4
+  kind: binary
+  feature: elkies_17
+  predicate: 'bool(f[''elkies_17''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'ℓ = 17 is Elkies: kronecker(t²−4p, 17) = +1 (ramified 0 counted as Elkies-like: a square root exists)'
+  expressible_on_binary: true
+- id: F4-elkies-19
+  family: F4
+  kind: binary
+  feature: elkies_19
+  predicate: 'bool(f[''elkies_19''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'ℓ = 19 is Elkies: kronecker(t²−4p, 19) = +1 (ramified 0 counted as Elkies-like: a square root exists)'
+  expressible_on_binary: true
+- id: F4-elkies-23
+  family: F4
+  kind: binary
+  feature: elkies_23
+  predicate: 'bool(f[''elkies_23''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'ℓ = 23 is Elkies: kronecker(t²−4p, 23) = +1 (ramified 0 counted as Elkies-like: a square root exists)'
+  expressible_on_binary: true
+- id: F5-walk-b_exists-m1
+  family: F5
+  kind: set-valued
+  feature: walk_visited
+  predicate: 'index in VISITED(run, event=''b_exists'', m=1)   # the program consumes m extra 20-byte blocks after each candidate with b_exists; a candidate is published iff the walk lands on it (evaluate.py:
+    f5_visited)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: after a candidate with b_exists, the program swallows 1 more 20-byte seed blocks; skipped candidates are the ones the walk never examined
+  expressible_on_binary: false
+- id: F5-walk-b_exists-m2
+  family: F5
+  kind: set-valued
+  feature: walk_visited
+  predicate: 'index in VISITED(run, event=''b_exists'', m=2)   # the program consumes m extra 20-byte blocks after each candidate with b_exists; a candidate is published iff the walk lands on it (evaluate.py:
+    f5_visited)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: after a candidate with b_exists, the program swallows 2 more 20-byte seed blocks; skipped candidates are the ones the walk never examined
+  expressible_on_binary: false
+- id: F5-walk-b_exists-m3
+  family: F5
+  kind: set-valued
+  feature: walk_visited
+  predicate: 'index in VISITED(run, event=''b_exists'', m=3)   # the program consumes m extra 20-byte blocks after each candidate with b_exists; a candidate is published iff the walk lands on it (evaluate.py:
+    f5_visited)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: after a candidate with b_exists, the program swallows 3 more 20-byte seed blocks; skipped candidates are the ones the walk never examined
+  expressible_on_binary: false
+- id: F5-walk-b_missing-m1
+  family: F5
+  kind: set-valued
+  feature: walk_visited
+  predicate: 'index in VISITED(run, event=''b_missing'', m=1)   # the program consumes m extra 20-byte blocks after each candidate with b_missing; a candidate is published iff the walk lands on it (evaluate.py:
+    f5_visited)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: after a candidate with b_missing, the program swallows 1 more 20-byte seed blocks; skipped candidates are the ones the walk never examined
+  expressible_on_binary: false
+- id: F5-walk-b_missing-m2
+  family: F5
+  kind: set-valued
+  feature: walk_visited
+  predicate: 'index in VISITED(run, event=''b_missing'', m=2)   # the program consumes m extra 20-byte blocks after each candidate with b_missing; a candidate is published iff the walk lands on it (evaluate.py:
+    f5_visited)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: after a candidate with b_missing, the program swallows 2 more 20-byte seed blocks; skipped candidates are the ones the walk never examined
+  expressible_on_binary: false
+- id: F5-walk-b_missing-m3
+  family: F5
+  kind: set-valued
+  feature: walk_visited
+  predicate: 'index in VISITED(run, event=''b_missing'', m=3)   # the program consumes m extra 20-byte blocks after each candidate with b_missing; a candidate is published iff the walk lands on it (evaluate.py:
+    f5_visited)'
+  rules_charged: 1
+  status: spent-in-pilot
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: after a candidate with b_missing, the program swallows 3 more 20-byte seed blocks; skipped candidates are the ones the walk never examined
+  expressible_on_binary: false
+- id: F1-F5-freelip-state-overhead
+  family: pilot-overhead
+  kind: accounting
+  feature: null
+  predicate: null
+  rules_charged: 7
+  status: spent-in-pilot
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: 'the 7-rule difference between the pilot''s family table (57) and Appendix A''s ''≈ 64'' (registry/phase1_families.yaml accounting: the FreeLIP state test on the later base points, p2-freelip-state-xg-*);
+    charged, not evaluable here'
+  expressible_on_binary: false
+- id: F6-L-elkies-low
+  family: F6
+  kind: continuous-low
+  feature: sea_L_elkies
+  predicate: 'f[''sea_L_elkies''] <= THETA_LOW(''sea_L_elkies'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'least prime L such that ∏{ℓ ≤ L prime : kronecker(t²−4p, ℓ) ∈ {+1, 0}} ℓ > 4√p (Elkies-only SEA bound; ramified ℓ counted with Elkies)'
+  expressible_on_binary: true
+- id: F6-L-elkies-high
+  family: F6
+  kind: continuous-high
+  feature: sea_L_elkies
+  predicate: 'f[''sea_L_elkies''] >= THETA_HIGH(''sea_L_elkies'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'least prime L such that ∏{ℓ ≤ L prime : kronecker(t²−4p, ℓ) ∈ {+1, 0}} ℓ > 4√p (Elkies-only SEA bound; ramified ℓ counted with Elkies)'
+  expressible_on_binary: true
+- id: F6-atkin-count-low
+  family: F6
+  kind: continuous-low
+  feature: sea_atkin_count_below_L
+  predicate: 'f[''sea_atkin_count_below_L''] <= THETA_LOW(''sea_atkin_count_below_L'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: number of primes ℓ < sea_L_elkies with kronecker(t²−4p, ℓ) = −1 (Atkin primes the Elkies-only algorithm would have skipped)
+  expressible_on_binary: true
+- id: F6-atkin-count-high
+  family: F6
+  kind: continuous-high
+  feature: sea_atkin_count_below_L
+  predicate: 'f[''sea_atkin_count_below_L''] >= THETA_HIGH(''sea_atkin_count_below_L'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: number of primes ℓ < sea_L_elkies with kronecker(t²−4p, ℓ) = −1 (Atkin primes the Elkies-only algorithm would have skipped)
+  expressible_on_binary: true
+- id: F6-log2-match-sort-low
+  family: F6
+  kind: continuous-low
+  feature: sea_log2_match_sort
+  predicate: 'f[''sea_log2_match_sort''] <= THETA_LOW(''sea_log2_match_sort'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'log2 ∏ φ(r_ℓ) over Atkin primes ℓ ≤ L_mix, where L_mix = least prime L with ∏{all primes ℓ ≤ L, ℓ ∤ D} ℓ > 4√p and r_ℓ = multiplicative order of π/π̄ in F_{ℓ²}* (ζ + 1/ζ = (t²−2p)/p mod
+    ℓ): the size of the match-and-sort candidate set for t mod ∏Atkin'
+  expressible_on_binary: true
+- id: F6-log2-match-sort-high
+  family: F6
+  kind: continuous-high
+  feature: sea_log2_match_sort
+  predicate: 'f[''sea_log2_match_sort''] >= THETA_HIGH(''sea_log2_match_sort'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'log2 ∏ φ(r_ℓ) over Atkin primes ℓ ≤ L_mix, where L_mix = least prime L with ∏{all primes ℓ ≤ L, ℓ ∤ D} ℓ > 4√p and r_ℓ = multiplicative order of π/π̄ in F_{ℓ²}* (ζ + 1/ζ = (t²−2p)/p mod
+    ℓ): the size of the match-and-sort candidate set for t mod ∏Atkin'
+  expressible_on_binary: true
+- id: F7-t-mod-16-hi
+  family: F7
+  kind: binary
+  feature: t_mod_16_hi
+  predicate: 'bool(f[''t_mod_16_hi''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: (t mod 16) ≥ 8 — the bit of t mod 16 not already in t mod 8 (pilot F2)
+  expressible_on_binary: true
+- id: F7-t-mod-9-s1
+  family: F7
+  kind: 3-class subset
+  feature: t_mod_9_class
+  subset:
+  - 0
+  predicate: 'f[''t_mod_9_class''] in [0]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: (t mod 9) // 3 — the information in t mod 9 beyond t mod 3 (pilot F2)
+  expressible_on_binary: true
+- id: F7-t-mod-9-s2
+  family: F7
+  kind: 3-class subset
+  feature: t_mod_9_class
+  subset:
+  - 0
+  - 1
+  predicate: 'f[''t_mod_9_class''] in [0, 1]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: (t mod 9) // 3 — the information in t mod 9 beyond t mod 3 (pilot F2)
+  expressible_on_binary: true
+- id: F7-t-mod-9-s3
+  family: F7
+  kind: 3-class subset
+  feature: t_mod_9_class
+  subset:
+  - 0
+  - 2
+  predicate: 'f[''t_mod_9_class''] in [0, 2]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: (t mod 9) // 3 — the information in t mod 9 beyond t mod 3 (pilot F2)
+  expressible_on_binary: true
+- id: F7-psi3-roots-s1
+  family: F7
+  kind: 4-class subset
+  feature: psi3_rational_roots
+  subset:
+  - 0
+  predicate: 'f[''psi3_rational_roots''] in [0]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: number of distinct F_p-roots of the 3-division polynomial ψ₃ (deg 4) = number of F_p-rational 3-isogenies ∈ {0,1,2,4}
+  expressible_on_binary: false
+- id: F7-psi3-roots-s2
+  family: F7
+  kind: 4-class subset
+  feature: psi3_rational_roots
+  subset:
+  - 0
+  - 1
+  predicate: 'f[''psi3_rational_roots''] in [0, 1]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: number of distinct F_p-roots of the 3-division polynomial ψ₃ (deg 4) = number of F_p-rational 3-isogenies ∈ {0,1,2,4}
+  expressible_on_binary: false
+- id: F7-psi3-roots-s3
+  family: F7
+  kind: 4-class subset
+  feature: psi3_rational_roots
+  subset:
+  - 0
+  - 2
+  predicate: 'f[''psi3_rational_roots''] in [0, 2]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: number of distinct F_p-roots of the 3-division polynomial ψ₃ (deg 4) = number of F_p-rational 3-isogenies ∈ {0,1,2,4}
+  expressible_on_binary: false
+- id: F7-psi3-roots-s4
+  family: F7
+  kind: 4-class subset
+  feature: psi3_rational_roots
+  subset:
+  - 0
+  - 4
+  predicate: 'f[''psi3_rational_roots''] in [0, 4]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: number of distinct F_p-roots of the 3-division polynomial ψ₃ (deg 4) = number of F_p-rational 3-isogenies ∈ {0,1,2,4}
+  expressible_on_binary: false
+- id: F7-psi3-roots-s5
+  family: F7
+  kind: 4-class subset
+  feature: psi3_rational_roots
+  subset:
+  - 0
+  - 1
+  - 2
+  predicate: 'f[''psi3_rational_roots''] in [0, 1, 2]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: number of distinct F_p-roots of the 3-division polynomial ψ₃ (deg 4) = number of F_p-rational 3-isogenies ∈ {0,1,2,4}
+  expressible_on_binary: false
+- id: F7-psi3-roots-s6
+  family: F7
+  kind: 4-class subset
+  feature: psi3_rational_roots
+  subset:
+  - 0
+  - 1
+  - 4
+  predicate: 'f[''psi3_rational_roots''] in [0, 1, 4]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: number of distinct F_p-roots of the 3-division polynomial ψ₃ (deg 4) = number of F_p-rational 3-isogenies ∈ {0,1,2,4}
+  expressible_on_binary: false
+- id: F7-psi3-roots-s7
+  family: F7
+  kind: 4-class subset
+  feature: psi3_rational_roots
+  subset:
+  - 0
+  - 2
+  - 4
+  predicate: 'f[''psi3_rational_roots''] in [0, 2, 4]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: number of distinct F_p-roots of the 3-division polynomial ψ₃ (deg 4) = number of F_p-rational 3-isogenies ∈ {0,1,2,4}
+  expressible_on_binary: false
+- id: F7-psi4-type
+  family: F7
+  kind: binary
+  feature: psi4_type_is_3_3
+  predicate: 'bool(f[''psi4_type_is_3_3''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: ψ₄/ψ₂ (deg 6) factors over F_p as [3,3] (True) vs [6] (False); theory for prime-order curves (E[2](F_p)=0, D ≡ 5 mod 8 ⇒ 2 inert, 2-depth 0) allows only these two; any other pattern is a
+    bug flag
+  expressible_on_binary: false
+- id: F7-psi8-type-s1
+  family: F7
+  kind: 3-class subset
+  feature: psi8_type
+  subset:
+  - 3^8
+  predicate: 'f[''psi8_type''] in [''3^8'']   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: factor-degree pattern of ψ₈/ψ₄ (deg 24) over F_p; theory allows [3^8], [6^4], [12^2] only; any other pattern is a bug flag
+  expressible_on_binary: false
+- id: F7-psi8-type-s2
+  family: F7
+  kind: 3-class subset
+  feature: psi8_type
+  subset:
+  - 3^8
+  - 6^4
+  predicate: 'f[''psi8_type''] in [''3^8'', ''6^4'']   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: factor-degree pattern of ψ₈/ψ₄ (deg 24) over F_p; theory allows [3^8], [6^4], [12^2] only; any other pattern is a bug flag
+  expressible_on_binary: false
+- id: F7-psi8-type-s3
+  family: F7
+  kind: 3-class subset
+  feature: psi8_type
+  subset:
+  - 3^8
+  - 12^2
+  predicate: 'f[''psi8_type''] in [''3^8'', ''12^2'']   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: factor-degree pattern of ψ₈/ψ₄ (deg 24) over F_p; theory allows [3^8], [6^4], [12^2] only; any other pattern is a bug flag
+  expressible_on_binary: false
+- id: F7-vol3-depth-pos
+  family: F7
+  kind: binary
+  feature: vol3_depth_pos
+  predicate: 'bool(f[''vol3_depth_pos''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'floor(v₃(t²−4p)/2) ≥ 1: the curve is below the crater of its 3-isogeny volcano (3 | conductor of Z[π])'
+  expressible_on_binary: true
+- id: F7-vol2-depth
+  family: F7
+  kind: dead
+  feature: vol2_depth
+  predicate: null
+  rules_charged: 0
+  status: dead-by-theory
+  era: 1997–98 SEA implementation (Morain/Lercier-era code; FreeLIP toolchain) — cost of or structure found by point counting
+  description: 'floor(v₂(t²−4p)/2): n odd prime ⇒ t odd ⇒ D ≡ 5 mod 8 ⇒ v₂(D) = 0 for every prime-order candidate; registered as dead (0 rules), verified computationally in features.jsonl'
+  expressible_on_binary: false
+- id: F8-L500-W2-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 2
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=500, W=2, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*500+((index-1)%500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L500-W2-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 2
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=500, W=2, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*500+((index-1)%500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L500-W3-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 3
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=500, W=3, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*500+((index-1)%500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L500-W3-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 3
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=500, W=3, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*500+((index-1)%500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L500-W4-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 4
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=500, W=4, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*500+((index-1)%500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L500-W4-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 4
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=500, W=4, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*500+((index-1)%500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L500-W8-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 8
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=500, W=8, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*500+((index-1)%500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L500-W8-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 8
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=500, W=8, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*500+((index-1)%500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L500-W16-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 16
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=500, W=16, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*500+((index-1)%500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L500-W16-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 500
+    W: 16
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=500, W=16, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*500+((index-1)%500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W2-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 2
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=1000, W=2, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*1000+((index-1)%1000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=1000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W2-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 2
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=1000, W=2, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*1000+((index-1)%1000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=1000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W3-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 3
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=1000, W=3, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*1000+((index-1)%1000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=1000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W3-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 3
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=1000, W=3, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*1000+((index-1)%1000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=1000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W4-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 4
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=1000, W=4, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*1000+((index-1)%1000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=1000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W4-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 4
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=1000, W=4, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*1000+((index-1)%1000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=1000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W8-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 8
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=1000, W=8, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*1000+((index-1)%1000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=1000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W8-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 8
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=1000, W=8, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*1000+((index-1)%1000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=1000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W16-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 16
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=1000, W=16, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*1000+((index-1)%1000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=1000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L1000-W16-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 1000
+    W: 16
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=1000, W=16, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*1000+((index-1)%1000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=1000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W2-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 2
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2000, W=2, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*2000+((index-1)%2000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=2000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W2-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 2
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2000, W=2, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*2000+((index-1)%2000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=2000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W3-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 3
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2000, W=3, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*2000+((index-1)%2000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=2000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W3-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 3
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2000, W=3, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*2000+((index-1)%2000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=2000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W4-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 4
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2000, W=4, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*2000+((index-1)%2000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=2000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W4-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 4
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2000, W=4, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*2000+((index-1)%2000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=2000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W8-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 8
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2000, W=8, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*2000+((index-1)%2000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=2000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W8-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 8
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2000, W=8, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*2000+((index-1)%2000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=2000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W16-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 16
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2000, W=16, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*2000+((index-1)%2000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=2000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2000-W16-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2000
+    W: 16
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2000, W=16, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*2000+((index-1)%2000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=2000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W2-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 2
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2500, W=2, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*2500+((index-1)%2500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=2500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W2-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 2
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2500, W=2, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*2500+((index-1)%2500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=2500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W3-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 3
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2500, W=3, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*2500+((index-1)%2500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=2500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W3-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 3
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2500, W=3, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*2500+((index-1)%2500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=2500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W4-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 4
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2500, W=4, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*2500+((index-1)%2500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=2500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W4-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 4
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2500, W=4, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*2500+((index-1)%2500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=2500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W8-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 8
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2500, W=8, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*2500+((index-1)%2500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=2500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W8-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 8
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2500, W=8, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*2500+((index-1)%2500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=2500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W16-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 16
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=2500, W=16, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*2500+((index-1)%2500)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=2500 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L2500-W16-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 2500
+    W: 16
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=2500, W=16, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*2500+((index-1)%2500)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=2500 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W2-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 2
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=3000, W=2, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*3000+((index-1)%3000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=3000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W2-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 2
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=3000, W=2, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*3000+((index-1)%3000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=3000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W3-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 3
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=3000, W=3, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*3000+((index-1)%3000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=3000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W3-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 3
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=3000, W=3, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*3000+((index-1)%3000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=3000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W4-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 4
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=3000, W=4, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*3000+((index-1)%3000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=3000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W4-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 4
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=3000, W=4, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*3000+((index-1)%3000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=3000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W8-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 8
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=3000, W=8, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*3000+((index-1)%3000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=3000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W8-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 8
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=3000, W=8, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*3000+((index-1)%3000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=3000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W16-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 16
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=3000, W=16, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*3000+((index-1)%3000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=3000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L3000-W16-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 3000
+    W: 16
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=3000, W=16, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*3000+((index-1)%3000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=3000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W2-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 2
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=5000, W=2, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*5000+((index-1)%5000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=5000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W2-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 2
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=5000, W=2, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 2; worker-local time tau=(j//2)*5000+((index-1)%5000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=2 workers on blocks of L=5000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W3-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 3
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=5000, W=3, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*5000+((index-1)%5000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=5000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W3-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 3
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=5000, W=3, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 3; worker-local time tau=(j//3)*5000+((index-1)%5000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=3 workers on blocks of L=5000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W4-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 4
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=5000, W=4, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*5000+((index-1)%5000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=5000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W4-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 4
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=5000, W=4, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 4; worker-local time tau=(j//4)*5000+((index-1)%5000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=4 workers on blocks of L=5000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W8-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 8
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=5000, W=8, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*5000+((index-1)%5000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=5000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W8-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 8
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=5000, W=8, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 8; worker-local time tau=(j//8)*5000+((index-1)%5000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=8 workers on blocks of L=5000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W16-worker-first-hit
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 16
+    mode: worker-first-hit
+  predicate: 'index in F8_PREDICT(run, L=5000, W=16, mode=''worker-first-hit'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*5000+((index-1)%5000)+1; ''worker-first-hit'':
+    each worker stops at its own first acceptable candidate; the run publishes the k smallest-tau of those; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=5000 candidates, worker-first-hit
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F8-L5000-W16-first-k-by-offset
+  family: F8
+  kind: set-valued
+  feature: candidate index (positions), acceptable set of the run (viable candidates before AND after the last published index)
+  params:
+    L: 5000
+    W: 16
+    mode: first-k-by-offset
+  predicate: 'index in F8_PREDICT(run, L=5000, W=16, mode=''first-k-by-offset'', k=quota(run))   # block j=(index-1)//L goes to worker j mod 16; worker-local time tau=(j//16)*5000+((index-1)%5000)+1; ''first-k-by-offset'':
+    workers do not stop; the run publishes the k smallest-tau acceptable candidates overall; quota k = number of curves the run published (3,3,1,1,1,1); one (L, W, mode) for all runs'
+  rules_charged: 1
+  status: registered
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  description: W=16 workers on blocks of L=5000 candidates, first-k-by-offset
+  expressible_on_binary: true
+  truncation_note: if the model's prediction depends on a block beyond the census range the rule is reported as census-truncated (not a hit, not a miss) for that run
+- id: F9-seed-top-bit
+  family: F9
+  kind: binary
+  feature: seed_top_bit
+  predicate: 'bool(f[''seed_top_bit''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: bit 159 of SEED (sign of SEED as a 160-bit two's-complement integer)
+  expressible_on_binary: true
+- id: F9-seed-low-bit
+  family: F9
+  kind: binary
+  feature: seed_low_bit
+  predicate: 'bool(f[''seed_low_bit''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: bit 0 of SEED
+  expressible_on_binary: true
+- id: F9-seed-neg-words-ge3
+  family: F9
+  kind: binary
+  feature: seed_neg_words_ge3
+  predicate: 'bool(f[''seed_neg_words_ge3''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: ≥ 3 of the five big-endian 32-bit words of SEED have the top bit set (majority negative as signed longs)
+  expressible_on_binary: true
+- id: F9-seed-has-zero-byte
+  family: F9
+  kind: binary
+  feature: seed_has_zero_byte
+  predicate: 'bool(f[''seed_has_zero_byte''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: SEED contains a 0x00 byte
+  expressible_on_binary: true
+- id: F9-seed-popcount-odd
+  family: F9
+  kind: binary
+  feature: seed_popcount_odd
+  predicate: 'bool(f[''seed_popcount_odd''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: popcount(SEED) is odd
+  expressible_on_binary: true
+- id: F9-seed-last-byte-top-bit
+  family: F9
+  kind: binary
+  feature: seed_last_byte_top_bit
+  predicate: 'bool(f[''seed_last_byte_top_bit''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: bit 7 of the last byte of SEED
+  expressible_on_binary: true
+- id: F9-seed-mod-3-s1
+  family: F9
+  kind: 3-class subset
+  feature: seed_mod_3
+  subset:
+  - 0
+  predicate: 'f[''seed_mod_3''] in [0]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: SEED as a big-endian 160-bit integer, mod 3
+  expressible_on_binary: true
+- id: F9-seed-mod-3-s2
+  family: F9
+  kind: 3-class subset
+  feature: seed_mod_3
+  subset:
+  - 0
+  - 1
+  predicate: 'f[''seed_mod_3''] in [0, 1]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: SEED as a big-endian 160-bit integer, mod 3
+  expressible_on_binary: true
+- id: F9-seed-mod-3-s3
+  family: F9
+  kind: 3-class subset
+  feature: seed_mod_3
+  subset:
+  - 0
+  - 2
+  predicate: 'f[''seed_mod_3''] in [0, 2]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: SEED as a big-endian 160-bit integer, mod 3
+  expressible_on_binary: true
+- id: F9-c-top-bit
+  family: F9
+  kind: binary
+  feature: c_top_bit
+  predicate: 'bool(f[''c_top_bit''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: bit (l−2) of c — the highest bit A.3.3.2 does not clear (l = bitlen(p); for binary curves c := b in the normal basis, l = m)
+  expressible_on_binary: true
+- id: F9-c-low-bit
+  family: F9
+  kind: binary
+  feature: c_low_bit
+  predicate: 'bool(f[''c_low_bit''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: bit 0 of c
+  expressible_on_binary: true
+- id: F9-c-mod-3-s1
+  family: F9
+  kind: 3-class subset
+  feature: c_mod_3
+  subset:
+  - 0
+  predicate: 'f[''c_mod_3''] in [0]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: c mod 3
+  expressible_on_binary: true
+- id: F9-c-mod-3-s2
+  family: F9
+  kind: 3-class subset
+  feature: c_mod_3
+  subset:
+  - 0
+  - 1
+  predicate: 'f[''c_mod_3''] in [0, 1]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: c mod 3
+  expressible_on_binary: true
+- id: F9-c-mod-3-s3
+  family: F9
+  kind: 3-class subset
+  feature: c_mod_3
+  subset:
+  - 0
+  - 2
+  predicate: 'f[''c_mod_3''] in [0, 2]   # (and its complement)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: c mod 3
+  expressible_on_binary: true
+- id: F9-c-popcount-odd
+  family: F9
+  kind: binary
+  feature: c_popcount_odd
+  predicate: 'bool(f[''c_popcount_odd''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: popcount(c) is odd
+  expressible_on_binary: true
+- id: F9-sha1-cleared-bit
+  family: F9
+  kind: binary
+  feature: sha1_cleared_bit
+  predicate: 'bool(f[''sha1_cleared_bit''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  description: the bit of SHA-1(SEED) that A.3.3.2 clears (bit l−160s−1 of SHA-1(SEED) as an integer, s = ⌊(l−1)/160⌋) was 1
+  expressible_on_binary: true
+- id: F10-tries-s20000-d7-low
+  family: F10
+  kind: continuous-low
+  feature: bp_tries_s20000_d7
+  predicate: 'f[''bp_tries_s20000_d7''] <= THETA_LOW(''bp_tries_s20000_d7'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: 'number of zrandomb(p) draws until the first success, seed 20000, 7 discarded limbs; FreeLIP recipe verified on the six X9.62 base points (gens/test_vectors.py): ZRandom(seed, nbits=26),
+    discard d limbs, then x = zrandomb(p) draws; a draw succeeds iff x³−3x+b is 0 or a square mod p; b = program-convention root (principal root for p ≡ 3 mod 4; for P-224 the larger root, b > p/2, the
+    convention of the one P-224 parameter set published)'
+  expressible_on_binary: false
+- id: F10-tries-s20000-d7-high
+  family: F10
+  kind: continuous-high
+  feature: bp_tries_s20000_d7
+  predicate: 'f[''bp_tries_s20000_d7''] >= THETA_HIGH(''bp_tries_s20000_d7'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: 'number of zrandomb(p) draws until the first success, seed 20000, 7 discarded limbs; FreeLIP recipe verified on the six X9.62 base points (gens/test_vectors.py): ZRandom(seed, nbits=26),
+    discard d limbs, then x = zrandomb(p) draws; a draw succeeds iff x³−3x+b is 0 or a square mod p; b = program-convention root (principal root for p ≡ 3 mod 4; for P-224 the larger root, b > p/2, the
+    convention of the one P-224 parameter set published)'
+  expressible_on_binary: false
+- id: F10-first-ok-s20000-d7
+  family: F10
+  kind: binary
+  feature: bp_first_ok_s20000_d7
+  predicate: 'bool(f[''bp_first_ok_s20000_d7''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: 'the first draw succeeds (seed 20000, 7 discards): a validator that takes one random x and re-verifies the order would pass; if x lies on the twist it reports ''wrong order'''
+  expressible_on_binary: false
+- id: F10-tries-inc-d7-low
+  family: F10
+  kind: continuous-low
+  feature: bp_tries_inc_d7
+  predicate: 'f[''bp_tries_inc_d7''] <= THETA_LOW(''bp_tries_inc_d7'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: 'seed-increment model: seeds 20000+k, k = 0,1,2,…, each 7 discards then ONE zrandomb(p) draw; tries = first k+1 that succeeds'
+  expressible_on_binary: false
+- id: F10-tries-inc-d7-high
+  family: F10
+  kind: continuous-high
+  feature: bp_tries_inc_d7
+  predicate: 'f[''bp_tries_inc_d7''] >= THETA_HIGH(''bp_tries_inc_d7'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: 'seed-increment model: seeds 20000+k, k = 0,1,2,…, each 7 discards then ONE zrandomb(p) draw; tries = first k+1 that succeeds'
+  expressible_on_binary: false
+- id: F10-tries-s20000-d0-low
+  family: F10
+  kind: continuous-low
+  feature: bp_tries_s20000_d0
+  predicate: 'f[''bp_tries_s20000_d0''] <= THETA_LOW(''bp_tries_s20000_d0'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: as F10-tries-s20000-d7 with 0 discarded limbs
+  expressible_on_binary: false
+- id: F10-tries-s20000-d0-high
+  family: F10
+  kind: continuous-high
+  feature: bp_tries_s20000_d0
+  predicate: 'f[''bp_tries_s20000_d0''] >= THETA_HIGH(''bp_tries_s20000_d0'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: as F10-tries-s20000-d7 with 0 discarded limbs
+  expressible_on_binary: false
+- id: F10-first-ok-s20000-d0
+  family: F10
+  kind: binary
+  feature: bp_first_ok_s20000_d0
+  predicate: 'bool(f[''bp_first_ok_s20000_d0''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: the first draw succeeds (seed 20000, 0 discards)
+  expressible_on_binary: false
+- id: F10-tries-default-d7-low
+  family: F10
+  kind: continuous-low
+  feature: bp_tries_default_d7
+  predicate: 'f[''bp_tries_default_d7''] <= THETA_LOW(''bp_tries_default_d7'')   # THETA_LOW = 10th smallest value among the 21 labelled (ties included)'
+  direction: published-low
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: unseeded FreeLIP (zrstarts(7157891)), 7 discards, draws until success
+  expressible_on_binary: false
+- id: F10-tries-default-d7-high
+  family: F10
+  kind: continuous-high
+  feature: bp_tries_default_d7
+  predicate: 'f[''bp_tries_default_d7''] >= THETA_HIGH(''bp_tries_default_d7'')  # THETA_HIGH = 10th largest value among the 21 labelled (ties included)'
+  direction: published-high
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: unseeded FreeLIP (zrstarts(7157891)), 7 discards, draws until success
+  expressible_on_binary: false
+- id: F10-first-ok-default-d7
+  family: F10
+  kind: binary
+  feature: bp_first_ok_default_d7
+  predicate: 'bool(f[''bp_first_ok_default_d7''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: the first draw succeeds (unseeded, 7 discards)
+  expressible_on_binary: false
+- id: F10-first-ok-s20000-d7-otherroot
+  family: F10
+  kind: binary
+  feature: bp_first_ok_s20000_d7_otherroot
+  predicate: 'bool(f[''bp_first_ok_s20000_d7_otherroot''])   # (and its complement: one rule covers both directions)'
+  rules_charged: 1
+  status: registered
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  description: the first draw (seed 20000, 7 discards) succeeds on the curve with the OTHER root b' = p − b (for p ≡ 3 mod 4 that is the twist of the b-curve under x → −x; for P-224 an isomorphic curve)
+  expressible_on_binary: false

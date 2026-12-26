@@ -1,0 +1,13 @@
+{
+ "streams": {},
+ "hits": [],
+ "n_hypotheses": 2202009600,
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0
+ },
+ "wall_s": 14.5,
+ "search_bits": 31.036173612553483
+}

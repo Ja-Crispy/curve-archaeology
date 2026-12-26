@@ -1,0 +1,3518 @@
+{
+ "generated_utc": "2026-12-24T18:55:28Z",
+ "std_curves_head": "f2611a6b5ea7f0cd30fa804a94e56f83848b3880",
+ "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+ "curves": {
+  "P-192": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "std-curves:nist/P-192",
+    "std-curves:secg/secp192r1",
+    "x962-1998-draft"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-192",
+      "std-curves:secg/secp192r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffffffffffeffffffffffffffff"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-192",
+      "std-curves:secg/secp192r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xffffffffffffffffffffffff99def836146bc9b1b4d22831"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-192",
+      "std-curves:secg/secp192r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x64210519e59c80e70fa7e9ab72243049feb8deecc146b9b1"
+     ]
+    },
+    "gx": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-192",
+      "std-curves:secg/secp192r1"
+     ],
+     "distinct": [
+      "0x188da80eb03090f67cbf20eb43a18800f4ff0afd82ff1012"
+     ]
+    },
+    "gy": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-192",
+      "std-curves:secg/secp192r1"
+     ],
+     "distinct": [
+      "0x7192b95ffc8da78631011ed6b24cdd573f977a11e794811"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-192",
+      "std-curves:secg/secp192r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x3045ae6fc8422f64ed579528d38120eae12196d5"
+     ]
+    },
+    "c": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x3099d2bbbfcb2538542dcd5fb078b6ef5f3d6fe2c745de65"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 6,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-192",
+      "std-curves:secg/secp192r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffffffffffefffffffffffffffc"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 6,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-192",
+      "std-curves:secg/secp192r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "a_is_p_minus_3": true,
+    "G_on_curve": true,
+    "nonsingular": true,
+    "n_probable_prime": true,
+    "p_probable_prime": true,
+    "hasse": true,
+    "p_mod_4": 3,
+    "p_bits": 192,
+    "n_bits": 192
+   }
+  },
+  "P-224": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/P-224",
+    "std-curves:secg/secp224r1"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-224",
+      "std-curves:secg/secp224r1"
+     ],
+     "distinct": [
+      "0xffffffffffffffffffffffffffffffff000000000000000000000001"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-224",
+      "std-curves:secg/secp224r1"
+     ],
+     "distinct": [
+      "0xffffffffffffffffffffffffffff16a2e0b8f03e13dd29455c5c2a3d"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-224",
+      "std-curves:secg/secp224r1"
+     ],
+     "distinct": [
+      "0xb4050a850c04b3abf54132565044b0b7d7bfd8ba270b39432355ffb4"
+     ]
+    },
+    "gx": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-224",
+      "std-curves:secg/secp224r1"
+     ],
+     "distinct": [
+      "0xb70e0cbd6bb4bf7f321390b94a03c1d356c21122343280d6115c1d21"
+     ]
+    },
+    "gy": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-224",
+      "std-curves:secg/secp224r1"
+     ],
+     "distinct": [
+      "0xbd376388b5f723fb4c22dfe6cd4375a05a07476444d5819985007e34"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-224",
+      "std-curves:secg/secp224r1"
+     ],
+     "distinct": [
+      "0xbd71344799d5c7fcdc45b59fa3b9ab8f6a948bc5"
+     ]
+    },
+    "c": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x5b056c7e11dd68f40469ee7f3c7a7d74f7d121116506d031218291fb"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 5,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-224",
+      "std-curves:secg/secp224r1"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffffffffffefffffffffffffffffffffffe"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 5,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-224",
+      "std-curves:secg/secp224r1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "a_is_p_minus_3": true,
+    "G_on_curve": true,
+    "nonsingular": true,
+    "n_probable_prime": true,
+    "p_probable_prime": true,
+    "hasse": true,
+    "p_mod_4": 1,
+    "p_bits": 224,
+    "n_bits": 224
+   }
+  },
+  "P-256": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/P-256",
+    "std-curves:secg/secp256r1",
+    "x962-1998-draft"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 10,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-256",
+      "std-curves:secg/secp256r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 10,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-256",
+      "std-curves:secg/secp256r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 10,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-256",
+      "std-curves:secg/secp256r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x5ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604b"
+     ]
+    },
+    "gx": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-256",
+      "std-curves:secg/secp256r1"
+     ],
+     "distinct": [
+      "0x6b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c296"
+     ]
+    },
+    "gy": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-256",
+      "std-curves:secg/secp256r1"
+     ],
+     "distinct": [
+      "0x4fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 10,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-256",
+      "std-curves:secg/secp256r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xc49d360886e704936a6678e1139d26b7819f7e90"
+     ]
+    },
+    "c": {
+     "verdict": "agree",
+     "n_sources": 5,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7efba1662985be9403cb055c75d4f7e0ce8d84a9c5114abcaf3177680104fa0d"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 6,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-256",
+      "std-curves:secg/secp256r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xffffffff00000001000000000000000000000000fffffffffffffffffffffffc"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 6,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-256",
+      "std-curves:secg/secp256r1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "a_is_p_minus_3": true,
+    "G_on_curve": true,
+    "nonsingular": true,
+    "n_probable_prime": true,
+    "p_probable_prime": true,
+    "hasse": true,
+    "p_mod_4": 3,
+    "p_bits": 256,
+    "n_bits": 256
+   }
+  },
+  "P-384": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/P-384",
+    "std-curves:secg/secp384r1"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-384",
+      "std-curves:secg/secp384r1"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffff0000000000000000ffffffff"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-384",
+      "std-curves:secg/secp384r1"
+     ],
+     "distinct": [
+      "0xffffffffffffffffffffffffffffffffffffffffffffffffc7634d81f4372ddf581a0db248b0a77aecec196accc52973"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-384",
+      "std-curves:secg/secp384r1"
+     ],
+     "distinct": [
+      "0xb3312fa7e23ee7e4988e056be3f82d19181d9c6efe8141120314088f5013875ac656398d8a2ed19d2a85c8edd3ec2aef"
+     ]
+    },
+    "gx": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-384",
+      "std-curves:secg/secp384r1"
+     ],
+     "distinct": [
+      "0xaa87ca22be8b05378eb1c71ef320ad746e1d3b628ba79b9859f741e082542a385502f25dbf55296c3a545e3872760ab7"
+     ]
+    },
+    "gy": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-384",
+      "std-curves:secg/secp384r1"
+     ],
+     "distinct": [
+      "0x3617de4a96262c6f5d9e98bf9292dc29f8f41dbd289a147ce9da3113b5f0b8c00a60b1ce1d7e819d7a431d7c90ea0e5f"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-384",
+      "std-curves:secg/secp384r1"
+     ],
+     "distinct": [
+      "0xa335926aa319a27a1d00896a6773a4827acdac73"
+     ]
+    },
+    "c": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x79d1e655f868f02fff48dcdee14151ddb80643c1406d0ca10dfe6fc52009540a495e8042ea5f744f6e184667cc722483"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 5,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-384",
+      "std-curves:secg/secp384r1"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffff0000000000000000fffffffc"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 5,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-384",
+      "std-curves:secg/secp384r1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "a_is_p_minus_3": true,
+    "G_on_curve": true,
+    "nonsingular": true,
+    "n_probable_prime": true,
+    "p_probable_prime": true,
+    "hasse": true,
+    "p_mod_4": 3,
+    "p_bits": 384,
+    "n_bits": 384
+   }
+  },
+  "P-521": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/P-521",
+    "std-curves:secg/secp521r1"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-521",
+      "std-curves:secg/secp521r1"
+     ],
+     "distinct": [
+      "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-521",
+      "std-curves:secg/secp521r1"
+     ],
+     "distinct": [
+      "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffa51868783bf2f966b7fcc0148f709a5d03bb5c9b8899c47aebb6fb71e91386409"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-521",
+      "std-curves:secg/secp521r1"
+     ],
+     "distinct": [
+      "0x51953eb9618e1c9a1f929a21a0b68540eea2da725b99b315f3b8b489918ef109e156193951ec7e937b1652c0bd3bb1bf073573df883d2c34f1ef451fd46b503f00"
+     ]
+    },
+    "gx": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-521",
+      "std-curves:secg/secp521r1"
+     ],
+     "distinct": [
+      "0xc6858e06b70404e9cd9e3ecb662395b4429c648139053fb521f828af606b4d3dbaa14b5e77efe75928fe1dc127a2ffa8de3348b3c1856a429bf97e7e31c2e5bd66"
+     ]
+    },
+    "gy": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-521",
+      "std-curves:secg/secp521r1"
+     ],
+     "distinct": [
+      "0x11839296a789a3bc0045c8a5fb42c7d1bd998f54449579b446817afbd17273e662c97ee72995ef42640c550b9013fad0761353c7086a272c24088be94769fd16650"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/P-521",
+      "std-curves:secg/secp521r1"
+     ],
+     "distinct": [
+      "0xd09e8800291cb85396cc6717393284aaa0da64ba"
+     ]
+    },
+    "c": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0xb48bfa5f420a34949539d2bdfc264eeeeb077688e44fbf0ad8f6d0edb37bd6b533281000518e19f1b9ffbe0fe9ed8a3c2200b8f875e523868c70c1e5bf55bad637"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 5,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-521",
+      "std-curves:secg/secp521r1"
+     ],
+     "distinct": [
+      "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 5,
+     "sources": [
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/P-521",
+      "std-curves:secg/secp521r1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "a_is_p_minus_3": true,
+    "G_on_curve": true,
+    "nonsingular": true,
+    "n_probable_prime": true,
+    "p_probable_prime": true,
+    "hasse": true,
+    "p_mod_4": 3,
+    "p_bits": 521,
+    "n_bits": 521
+   }
+  },
+  "prime192v2": {
+   "sources": [
+    "openssl",
+    "std-curves:x962/prime192v2",
+    "x962-1998-draft"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffffffffffeffffffffffffffff"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffe5fb1a724dc80418648d8dd31"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xcc22d6dfb95c6b25e49c0d6364a4e5980c393aa21668d953"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x31a92ee2029fd10d901b113e990710f0d21ac6b6"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffffffffffefffffffffffffffc"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "G_on_curve": true,
+    "G_matches_openssl": true,
+    "n_probable_prime": true,
+    "p_mod_4": 3,
+    "p_bits": 192,
+    "n_bits": 192
+   }
+  },
+  "prime192v3": {
+   "sources": [
+    "openssl",
+    "std-curves:x962/prime192v3",
+    "x962-1998-draft"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffffffffffeffffffffffffffff"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xffffffffffffffffffffffff7a62d031c83f4294f640ec13"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x22123dc2395a05caa7423daeccc94760a7d462256bd56916"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xc469684435deb378c4b65ca9591e2a5763059a2e"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xfffffffffffffffffffffffffffffffefffffffffffffffc"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime192v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "G_on_curve": true,
+    "G_matches_openssl": true,
+    "n_probable_prime": true,
+    "p_mod_4": 3,
+    "p_bits": 192,
+    "n_bits": 192
+   }
+  },
+  "prime239v1": {
+   "sources": [
+    "openssl",
+    "std-curves:x962/prime239v1",
+    "x962-1998-draft"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7fffffffffffffffffffffff7fffffffffff8000000000007fffffffffff"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7fffffffffffffffffffffff7fffff9e5e9a9f5d9071fbd1522688909d0b"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x6b016c3bdcf18941d0d654921475ca71a9db2fb27d1d37796185c2942c0a"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xe43bb460f0b80cc0c0b075798e948060f8321b7d"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7fffffffffffffffffffffff7fffffffffff8000000000007ffffffffffc"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v1",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "G_on_curve": true,
+    "G_matches_openssl": true,
+    "n_probable_prime": true,
+    "p_mod_4": 3,
+    "p_bits": 239,
+    "n_bits": 239
+   }
+  },
+  "prime239v2": {
+   "sources": [
+    "openssl",
+    "std-curves:x962/prime239v2",
+    "x962-1998-draft"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7fffffffffffffffffffffff7fffffffffff8000000000007fffffffffff"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7fffffffffffffffffffffff800000cfa7e8594377d414c03821bc582063"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x617fab6832576cbbfed50d99f0249c3fee58b94ba0038c7ae84c8c832f2c"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0xe8b4011604095303ca3b8099982be09fcb9ae616"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7fffffffffffffffffffffff7fffffffffff8000000000007ffffffffffc"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v2",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "G_on_curve": true,
+    "G_matches_openssl": true,
+    "n_probable_prime": true,
+    "p_mod_4": 3,
+    "p_bits": 239,
+    "n_bits": 239
+   }
+  },
+  "prime239v3": {
+   "sources": [
+    "openssl",
+    "std-curves:x962/prime239v3",
+    "x962-1998-draft"
+   ],
+   "fields": {
+    "p": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7fffffffffffffffffffffff7fffffffffff8000000000007fffffffffff"
+     ]
+    },
+    "n": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7fffffffffffffffffffffff7fffff975deb41b3a6057c3c432146526551"
+     ]
+    },
+    "b": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x255705fa2a306654b1f4cb03d6a750a30c250102d4988717d9ba15ab6d3e"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7d7374168ffe3471b60a857686a19475d3bfa2ff"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x7fffffffffffffffffffffff7fffffffffff8000000000007ffffffffffc"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "openssl",
+      "std-curves:x962/prime239v3",
+      "x962-1998-draft"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    }
+   },
+   "checks": {
+    "G_on_curve": true,
+    "G_matches_openssl": true,
+    "n_probable_prime": true,
+    "p_mod_4": 3,
+    "p_bits": 239,
+    "n_bits": 239
+   }
+  },
+  "K-163": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "std-curves:nist/K-163",
+    "std-curves:secg/sect163k1"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-163",
+      "std-curves:secg/sect163k1"
+     ],
+     "distinct": [
+      "0x4000000000000000000020108a2e0cc0d99f8a5ef"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-163",
+      "std-curves:secg/sect163k1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-163",
+      "std-curves:secg/sect163k1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-163",
+      "std-curves:secg/sect163k1"
+     ],
+     "distinct": [
+      "0x2fe13c0537bbc11acaa07d793de4e6d5e5c94eee8"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-163",
+      "std-curves:secg/sect163k1"
+     ],
+     "distinct": [
+      "0x289070fb05d38ff58321f2e800536d538ccdaa3d9"
+     ]
+    },
+    "b_nb": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999"
+     ],
+     "distinct": [
+      "0x5679b353caa46825fea2d3713ba450da0c2a4541"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999"
+     ],
+     "distinct": [
+      "0x235b7c6710050689906bac3d9dec76a835591edb2"
+     ]
+    },
+    "seed": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999"
+     ],
+     "distinct": [
+      "0x4"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 6,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "openssl",
+      "sec2-v2",
+      "std-curves:nist/K-163",
+      "std-curves:secg/sect163k1"
+     ],
+     "distinct": [
+      "0x800000000000000000000000000000000000000c9"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-163",
+      "std-curves:secg/sect163k1"
+     ],
+     "distinct": [
+      "0x2"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 163
+   }
+  },
+  "B-163": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "std-curves:nist/B-163",
+    "std-curves:secg/sect163r2"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-163",
+      "std-curves:secg/sect163r2"
+     ],
+     "distinct": [
+      "0x40000000000000000000292fe77e70c12a4234c33"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-163",
+      "std-curves:secg/sect163r2"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-163",
+      "std-curves:secg/sect163r2"
+     ],
+     "distinct": [
+      "0x20a601907b8c953ca1481eb10512f78744a3205fd"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-163",
+      "std-curves:secg/sect163r2"
+     ],
+     "distinct": [
+      "0x3f0eba16286a2d57ea0991168d4994637e8343e36"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-163",
+      "std-curves:secg/sect163r2"
+     ],
+     "distinct": [
+      "0xd51fbc6c71a0094fa2cdd545b11c5c0c797324f1"
+     ]
+    },
+    "b_nb": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999"
+     ],
+     "distinct": [
+      "0x6645f3cacf1638e139c6cd13ef61734fbc9e3d9fb"
+     ]
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999"
+     ],
+     "distinct": [
+      "0x311103c17167564ace77ccb09c681f886ba54ee8"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999"
+     ],
+     "distinct": [
+      "0x333ac13c6447f2e67613bf7009daf98c87bb50c7f"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-163",
+      "std-curves:secg/sect163r2"
+     ],
+     "distinct": [
+      "0x85e25bfe5c86226cdb12016f7553f9d0e693a268"
+     ]
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 3,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999"
+     ],
+     "distinct": [
+      "0x4"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 6,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "openssl",
+      "sec2-v2",
+      "std-curves:nist/B-163",
+      "std-curves:secg/sect163r2"
+     ],
+     "distinct": [
+      "0x800000000000000000000000000000000000000c9"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-163",
+      "std-curves:secg/sect163r2"
+     ],
+     "distinct": [
+      "0x2"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 163
+   }
+  },
+  "K-233": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/K-233",
+    "std-curves:secg/sect233k1"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-233",
+      "std-curves:secg/sect233k1"
+     ],
+     "distinct": [
+      "0x8000000000000000000000000000069d5bb915bcd46efb1ad5f173abdf"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-233",
+      "std-curves:secg/sect233k1"
+     ],
+     "distinct": [
+      "0x0"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-233",
+      "std-curves:secg/sect233k1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-233",
+      "std-curves:secg/sect233k1"
+     ],
+     "distinct": [
+      "0x17232ba853a7e731af129f22ff4149563a419c26bf50a4c9d6eefad6126"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-233",
+      "std-curves:secg/sect233k1"
+     ],
+     "distinct": [
+      "0x1db537dece819b7f70f555a67c427a8cd9bf18aeb9b56e0c11056fae6a3"
+     ]
+    },
+    "b_nb": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0xfde76d9dcd26e643ac26f1aa901aa129784b71fc0722b2d05614d650b3"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x643e317633155c9e0447ba8020a3c43177450ee036d633501434cac978"
+     ]
+    },
+    "seed": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x2"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "openssl",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-233",
+      "std-curves:secg/sect233k1"
+     ],
+     "distinct": [
+      "0x20000000000000000000000000000000000000004000000000000000001"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-233",
+      "std-curves:secg/sect233k1"
+     ],
+     "distinct": [
+      "0x4"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 232
+   }
+  },
+  "B-233": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/B-233",
+    "std-curves:secg/sect233r1"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-233",
+      "std-curves:secg/sect233r1"
+     ],
+     "distinct": [
+      "0x1000000000000000000000000000013e974e72f8a6922031d2603cfe0d7"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-233",
+      "std-curves:secg/sect233r1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-233",
+      "std-curves:secg/sect233r1"
+     ],
+     "distinct": [
+      "0x66647ede6c332c7f8c0923bb58213b333b20e9ce4281fe115f7d8f90ad"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-233",
+      "std-curves:secg/sect233r1"
+     ],
+     "distinct": [
+      "0xfac9dfcbac8313bb2139f1bb755fef65bc391f8b36f8f8eb7371fd558b"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-233",
+      "std-curves:secg/sect233r1"
+     ],
+     "distinct": [
+      "0x1006a08a41903350678e58528bebf8a0beff867a7ca36716f7e01f81052"
+     ]
+    },
+    "b_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x1a003e0962d4f9a8e407c904a9538163adb825212600c7752ad52233279"
+     ]
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x18b863524b3cdfefb94f2784e0b116faac54404bc9162a363bab84a14c5"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x4925df77bd8b8ff1a5ff519417822bfedf2bbd752644292c98c7af6e02"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-233",
+      "std-curves:secg/sect233r1"
+     ],
+     "distinct": [
+      "0x74d59ff07f6b413d0ea14b344b20a2db049b50c3"
+     ]
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x2"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "openssl",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-233",
+      "std-curves:secg/sect233r1"
+     ],
+     "distinct": [
+      "0x20000000000000000000000000000000000000004000000000000000001"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-233",
+      "std-curves:secg/sect233r1"
+     ],
+     "distinct": [
+      "0x2"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 233
+   }
+  },
+  "K-283": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/K-283",
+    "std-curves:secg/sect283k1"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-283",
+      "std-curves:secg/sect283k1"
+     ],
+     "distinct": [
+      "0x1ffffffffffffffffffffffffffffffffffe9ae2ed07577265dff7f94451e061e163c61"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-283",
+      "std-curves:secg/sect283k1"
+     ],
+     "distinct": [
+      "0x0"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-283",
+      "std-curves:secg/sect283k1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-283",
+      "std-curves:secg/sect283k1"
+     ],
+     "distinct": [
+      "0x503213f78ca44883f1a3b8162f188e553cd265f23c1567a16876913b0c2ac2458492836"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-283",
+      "std-curves:secg/sect283k1"
+     ],
+     "distinct": [
+      "0x1ccda380f1c9e318d90f95d07e5426fe87e45c0e8184698e45962364e34116177dd2259"
+     ]
+    },
+    "b_nb": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x3ab9593f8db09fc188f1d7c4ac9fcc3e57fcd3bdb15024b212c70229de5fcd92eb0ea60"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x2118c4755e7345cd8f603ef93b98b106fe8854ffeb9a3b304634cc83a0e759f0c2686b1"
+     ]
+    },
+    "seed": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x6"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "openssl",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-283",
+      "std-curves:secg/sect283k1"
+     ],
+     "distinct": [
+      "0x800000000000000000000000000000000000000000000000000000000000000000010a1"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-283",
+      "std-curves:secg/sect283k1"
+     ],
+     "distinct": [
+      "0x4"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 281
+   }
+  },
+  "B-283": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/B-283",
+    "std-curves:secg/sect283r1"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-283",
+      "std-curves:secg/sect283r1"
+     ],
+     "distinct": [
+      "0x3ffffffffffffffffffffffffffffffffffef90399660fc938a90165b042a7cefadb307"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-283",
+      "std-curves:secg/sect283r1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-283",
+      "std-curves:secg/sect283r1"
+     ],
+     "distinct": [
+      "0x27b680ac8b8596da5a4af8a19a0303fca97fd7645309fa2a581485af6263e313b79a2f5"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-283",
+      "std-curves:secg/sect283r1"
+     ],
+     "distinct": [
+      "0x5f939258db7dd90e1934f8c70b0dfec2eed25b8557eac9c80e2e198f8cdbecd86b12053"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-283",
+      "std-curves:secg/sect283r1"
+     ],
+     "distinct": [
+      "0x3676854fe24141cb98fe6d4b20d02b4516ff702350eddb0826779c813f0df45be8112f4"
+     ]
+    },
+    "b_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x157261b894739fb5a13503f55f0b3f10c5601166633102201138cc180c0206bdafbc951"
+     ]
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x749468e464ee468634b21f7f61cb700701817e6bc36a2364cb8906e940948eaa463c35d"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x62968bd3b489ac5c9b859da68475c315bafcdc4ccd0dc905b70f62446f49c052f49c08c"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-283",
+      "std-curves:secg/sect283r1"
+     ],
+     "distinct": [
+      "0x77e2b07370eb0f832a6dd5b62dfc88cd06bb84be"
+     ]
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x6"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "openssl",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-283",
+      "std-curves:secg/sect283r1"
+     ],
+     "distinct": [
+      "0x800000000000000000000000000000000000000000000000000000000000000000010a1"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-283",
+      "std-curves:secg/sect283r1"
+     ],
+     "distinct": [
+      "0x2"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 282
+   }
+  },
+  "K-409": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/K-409",
+    "std-curves:secg/sect409k1"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-409",
+      "std-curves:secg/sect409k1"
+     ],
+     "distinct": [
+      "0x7ffffffffffffffffffffffffffffffffffffffffffffffffffe5f83b2d4ea20400ec4557d5ed3e3e7ca5b4b5c83b8e01e5fcf"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-409",
+      "std-curves:secg/sect409k1"
+     ],
+     "distinct": [
+      "0x0"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-409",
+      "std-curves:secg/sect409k1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-409",
+      "std-curves:secg/sect409k1"
+     ],
+     "distinct": [
+      "0x60f05f658f49c1ad3ab1890f7184210efd0987e307c84c27accfb8f9f67cc2c460189eb5aaaa62ee222eb1b35540cfe9023746"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-409",
+      "std-curves:secg/sect409k1"
+     ],
+     "distinct": [
+      "0x1e369050b7c4e42acba1dacbf04299c3460782f918ea427e6325165e9ea10e3da5f6c42e9c55215aa9ca27a5863ec48d8e0286b"
+     ]
+    },
+    "b_nb": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x1b559c7cba2422e3affe13343e808b55e012d726ca0b7e6a63aeafbc1e3a98e10ca0fcf98350c3b7f89a9754a8e1dc0713cec4a"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x16d8c42052f07e7713e7490eff318ba1abd6fef8a5433c894b24f5c817aeb79852496fbee803a47bc8a203878ebf1c499afd7d6"
+     ]
+    },
+    "seed": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x4"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-409",
+      "std-curves:secg/sect409k1"
+     ],
+     "distinct": [
+      "0x2000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000001"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-409",
+      "std-curves:secg/sect409k1"
+     ],
+     "distinct": [
+      "0x4"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 407
+   }
+  },
+  "B-409": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/B-409",
+    "std-curves:secg/sect409r1"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-409",
+      "std-curves:secg/sect409r1"
+     ],
+     "distinct": [
+      "0x10000000000000000000000000000000000000000000000000001e2aad6a612f33307be5fa47c3c9e052f838164cd37d9a21173"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-409",
+      "std-curves:secg/sect409r1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-409",
+      "std-curves:secg/sect409r1"
+     ],
+     "distinct": [
+      "0x21a5c2c8ee9feb5c4b9a753b7b476b7fd6422ef1f3dd674761fa99d6ac27c8a9a197b272822f6cd57a55aa4f50ae317b13545f"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-409",
+      "std-curves:secg/sect409r1"
+     ],
+     "distinct": [
+      "0x15d4860d088ddb3496b0c6064756260441cde4af1771d4db01ffe5b34e59703dc255a868a1180515603aeab60794e54bb7996a7"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-409",
+      "std-curves:secg/sect409r1"
+     ],
+     "distinct": [
+      "0x61b1cfab6be5f32bbfa78324ed106a7636b9c5a7bd198d0158aa4f5488d08f38514f1fdf4b4f40d2181b3681c364ba0273c706"
+     ]
+    },
+    "b_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x124d0651c3d3772f7f5a1fe6e715559e2129bdfa04d52f7b6ac7c532cf0ed06f610072d88ad2fdcc50c6fde72843670f8b3742a"
+     ]
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0xceacbc9f475767d8e69f3b5dfab39813685262bcacf22b84c7b6dd981899e7318c96f0761f77c602c016ced7c548de830d708f"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x199d64ba8f089c6db0e0b61e80bb95934afd0caf2e8be76d1c5e9affc7476df49142691ad30390288aa09bcc59c1573aa3c009a"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-409",
+      "std-curves:secg/sect409r1"
+     ],
+     "distinct": [
+      "0x4099b5a457f9d69f79213d094c4bcd4d4262210b"
+     ]
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x4"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-409",
+      "std-curves:secg/sect409r1"
+     ],
+     "distinct": [
+      "0x2000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000001"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-409",
+      "std-curves:secg/sect409r1"
+     ],
+     "distinct": [
+      "0x2"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 409
+   }
+  },
+  "K-571": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/K-571",
+    "std-curves:secg/sect571k1"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-571",
+      "std-curves:secg/sect571k1"
+     ],
+     "distinct": [
+      "0x20000000000000000000000000000000000000000000000000000000000000000000000131850e1f19a63e4b391a8db917f4138b630d84be5d639381e91deb45cfe778f637c1001"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/K-571",
+      "std-curves:secg/sect571k1"
+     ],
+     "distinct": [
+      "0x0"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-571",
+      "std-curves:secg/sect571k1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-571",
+      "std-curves:secg/sect571k1"
+     ],
+     "distinct": [
+      "0x26eb7a859923fbc82189631f8103fe4ac9ca2970012d5d46024804801841ca44370958493b205e647da304db4ceb08cbbd1ba39494776fb988b47174dca88c7e2945283a01c8972"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-571",
+      "std-curves:secg/sect571k1"
+     ],
+     "distinct": [
+      "0x349dc807f4fbf374f4aeade3bca95314dd58cec9f307a54ffc61efc006d8a2c9d4979c0ac44aea74fbebbb9f772aedcb620b01a7ba7af1b320430c8591984f601cd4c143ef1c7a3"
+     ]
+    },
+    "b_nb": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x4bb2dba418d0db107adae003427e5d7cc139acb465e5934f0bea2ab2f3622bc29b3d5b9aa7a1fdfd5d8be66057c1008e71e484bcd98f22bf8476423767367429ef2ec5bc3ebcf7"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x44cbb57de20788d2c952d7b56cf39bd3e89b18984bd124e751ceff4369dd8dac6a59e6e745df44d8220ce22aa2c852cfcbbef49ebaa98bd2483e33180e04286feaa253050caff60"
+     ]
+    },
+    "seed": {
+     "verdict": "missing",
+     "n_sources": 0,
+     "sources": [],
+     "distinct": []
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0xa"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "openssl",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-571",
+      "std-curves:secg/sect571k1"
+     ],
+     "distinct": [
+      "0x80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000425"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/K-571",
+      "std-curves:secg/sect571k1"
+     ],
+     "distinct": [
+      "0x4"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 570
+   }
+  },
+  "B-571": {
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999",
+    "openssl",
+    "sec2-v1",
+    "sec2-v2",
+    "sp800-186",
+    "std-curves:nist/B-571",
+    "std-curves:secg/sect571r1"
+   ],
+   "fields": {
+    "n": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-571",
+      "std-curves:secg/sect571r1"
+     ],
+     "distinct": [
+      "0x3ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe661ce18ff55987308059b186823851ec7dd9ca1161de93d5174d66e8382e9bb2fe84e47"
+     ]
+    },
+    "a": {
+     "verdict": "agree",
+     "n_sources": 8,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "std-curves:nist/B-571",
+      "std-curves:secg/sect571r1"
+     ],
+     "distinct": [
+      "0x1"
+     ]
+    },
+    "b_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-571",
+      "std-curves:secg/sect571r1"
+     ],
+     "distinct": [
+      "0x2f40e7e2221f295de297117b7f3d62f5c6a97ffcb8ceff1cd6ba8ce4a9a18ad84ffabbd8efa59332be7ad6756a66e294afd185a78ff12aa520e4de739baca0c7ffeff7f2955727a"
+     ]
+    },
+    "gx_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-571",
+      "std-curves:secg/sect571r1"
+     ],
+     "distinct": [
+      "0x303001d34b856296c16c0d40d3cd7750a93d1d2955fa80aa5f40fc8db7b2abdbde53950f4c0d293cdd711a35b67fb1499ae60038614f1394abfa3b4c850d927e1e7769c8eec2d19"
+     ]
+    },
+    "gy_pb": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-571",
+      "std-curves:secg/sect571r1"
+     ],
+     "distinct": [
+      "0x37bf27342da639b6dccfffeb73d69d78c6c27a6009cbbca1980f8533921e8a684423e43bab08a576291af8f461bb2a8b3531d2f0485c19b16e2f1516e23dd3c1a4827af1b8ac15b"
+     ]
+    },
+    "b_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x3762d0d47116006179da35688eeaccf591a5cdea75000118d9608c59132d43426101a1dfb3774115f586623f75f00001ce611983c1275fa31f5bc9f4be1a0f467f01ca885c74777"
+     ]
+    },
+    "gx_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x735e035def5925cc33173eb2a8ce7767522b466d278b650a2916127dfea9d2d361089f0a7a0247a184e1c70d417866e0fe0feb0ff8f2f3f9176418f97d117e624e2015df1662a8"
+     ]
+    },
+    "gy_nb": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0x4a36420572616cdf7e606fccadaecfc3b76dab0eb1248dd03fbdfc9cd3242c4726be579855e812de7ec5c500b4576a24628048b6a72d880062eed0dd34b1096d3acbb6b01a4a97"
+     ]
+    },
+    "seed": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-571",
+      "std-curves:secg/sect571r1"
+     ],
+     "distinct": [
+      "0x2aa058f73a0e33ab486b0f610410c53a7f132310"
+     ]
+    },
+    "T": {
+     "verdict": "agree",
+     "n_sources": 4,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "sp800-186"
+     ],
+     "distinct": [
+      "0xa"
+     ]
+    },
+    "poly": {
+     "verdict": "agree",
+     "n_sources": 7,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "openssl",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-571",
+      "std-curves:secg/sect571r1"
+     ],
+     "distinct": [
+      "0x80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000425"
+     ]
+    },
+    "h": {
+     "verdict": "agree",
+     "n_sources": 9,
+     "sources": [
+      "fips186-2",
+      "fips186-4",
+      "nistrecur-1999",
+      "openssl",
+      "sec2-v1",
+      "sec2-v2",
+      "sp800-186",
+      "std-curves:nist/B-571",
+      "std-curves:secg/sect571r1"
+     ],
+     "distinct": [
+      "0x2"
+     ]
+    }
+   },
+   "checks": {
+    "G_pb_on_curve": true,
+    "n_probable_prime": true,
+    "h_n_in_hasse": true,
+    "n_bits": 570
+   }
+  }
+ },
+ "dual_ec": {
+  "P-256": {
+   "p_matches_fips186-2": true,
+   "n_matches_fips186-2": true,
+   "b_matches_fips186-2": true,
+   "P_equals_G": true,
+   "Q_on_curve": true,
+   "Q_not_P": true
+  },
+  "P-384": {
+   "p_matches_fips186-2": true,
+   "n_matches_fips186-2": true,
+   "b_matches_fips186-2": true,
+   "P_equals_G": true,
+   "Q_on_curve": true,
+   "Q_not_P": true
+  },
+  "P-521": {
+   "p_matches_fips186-2": true,
+   "n_matches_fips186-2": true,
+   "b_matches_fips186-2": true,
+   "P_equals_G": true,
+   "Q_on_curve": true,
+   "Q_not_P": true
+  }
+ },
+ "dsa": {
+  "xkey_equal": true,
+  "kkey_equal": true,
+  "seed_1998_minus_1994_hex": "0x16",
+  "counter_1994": 38,
+  "counter_1998": 105,
+  "q_1998_probable_prime": true,
+  "p_1998_probable_prime": true,
+  "q_1994_probable_prime": true,
+  "p_1994_probable_prime": false,
+  "ocr_corrected_fields_1994": [
+   "kkey",
+   "p",
+   "q",
+   "g",
+   "k",
+   "y"
+  ],
+  "note_1994": "scanned document: the OCR text layer misreads l/I as 1 and reads the 16 words of p in two-column order; SEED, counter, q and p are confirmed by SHA-0 regeneration in x962/test_x962.py::test_dsa_examples_regenerate"
+ },
+ "basis_rows": {
+  "pb_to_nb_second_to_last_row/163": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0x3e173bfaf3a86434d883a2918a489ddbd69fe84e1"
+   ]
+  },
+  "pb_to_nb_second_to_last_row/233": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0xbe19b8959528bbc490038f4bc4da8bdfc1ca36bb05853fd0ed0ae200ce"
+   ]
+  },
+  "pb_to_nb_second_to_last_row/283": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0x3347f17521fdabc62ec1551acf156fb0bceb855f174d4c17807511c9f745382add53bc3"
+   ]
+  },
+  "pb_to_nb_second_to_last_row/409": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0xeb00f2ea95fd6c64024e7f0b68b81f5ff8a467acc2b4c3b93728436265c7ffa06d896cae3a7e31e295ec303eb9f769de78bef5"
+   ]
+  },
+  "pb_to_nb_second_to_last_row/571": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0x7940ffaef9965134d59dcbfe5bf239be4fe4b4105959c5d4d942ffd46ea35f3e3cdb0e104a2aa01cef30a3a49478011196bfb43c55091b61174d7c08d0cdd613bf6748abad972a4"
+   ]
+  },
+  "nb_to_pb_top_row/163": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0x715169c109c612e390d347c748342bcd3b02a0bef"
+   ]
+  },
+  "nb_to_pb_top_row/233": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0x1499e398ac5d79e368559b35ca49bb7305da6c0390bcf9e2300253203c9"
+   ]
+  },
+  "nb_to_pb_top_row/283": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0x31e0ed791c3282dc5624a720818049d053e8c7ab8663792bc1d792eba9867fc7b317a99"
+   ]
+  },
+  "nb_to_pb_top_row/409": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0xdfa06be206aa97b7a41fffb9b0c55f8f048062fbe8381b4248adf92912ccc8e3f91a24e1cfb3950532b988971c23042e85708d"
+   ]
+  },
+  "nb_to_pb_top_row/571": {
+   "verdict": "agree",
+   "n_sources": 3,
+   "sources": [
+    "fips186-2",
+    "fips186-4",
+    "nistrecur-1999"
+   ],
+   "distinct": [
+    "0x452186bbf5840a0bcf8c9f02a54efa04e813b43c3d4149606c4d27b487bf107393c8907f79d9778beb35ee87467d3288274caebda6ce05aeb4ca5cf3c3044bd4372232f2c1a27c4"
+   ]
+  }
+ }
+}

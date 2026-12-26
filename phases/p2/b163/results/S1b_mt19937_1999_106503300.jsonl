@@ -1,0 +1,11 @@
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":106756716,"position":809,"target":"plantedS1b_82","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":107162302,"position":55,"target":"plantedS1b_97","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":109899824,"position":857,"target":"plantedS1b_39","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":110048424,"position":252,"target":"plantedS1b_60","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":111234253,"position":760,"target":"plantedS1b_66","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":113183362,"position":812,"target":"plantedS1b_82","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":113362041,"position":830,"target":"plantedS1b_66","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":113544518,"position":486,"target":"plantedS1b_62","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":113559354,"position":341,"target":"plantedS1b_60","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":113768917,"position":764,"target":"plantedS1b_66","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1b","classes":1,"seed_lo":106503300,"seed_hi":114399900,"seeds":7896600,"positions":1024,"windows":13980,"targets":1105}

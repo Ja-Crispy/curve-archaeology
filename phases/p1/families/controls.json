@@ -1,0 +1,15 @@
+{
+ "planted": {
+  "trials": 100,
+  "recovered": 100,
+  "rate": 1.0
+ },
+ "null": {
+  "trials": 1000,
+  "labellings_with_a_separator": 0,
+  "rate": 0.0,
+  "rules_that_fired": {}
+ },
+ "rules_evaluated": 161,
+ "seed": 20261225
+}

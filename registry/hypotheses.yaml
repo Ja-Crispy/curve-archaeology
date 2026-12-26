@@ -1,0 +1,3154 @@
+version: 1
+thresholds:
+  tier_a_min_margin: 64
+  tier_b_min_margin: 32
+  tier_c_min_margin: 16
+  tier_a_min_capacity_bits: 80
+  accounting_only_below_bits: 20
+  controls_min_planted_trials: 100
+  controls_min_planted_rate: 0.99
+  controls_min_null_trials: 1000
+hypotheses:
+- id: p0-nist-seed-regression
+  kind: regression
+  phase: 0
+  target:
+  - nist-prime-seeds-x10
+  - nist-binary-seeds-b233-b283-b409-b571
+  - freelip-base-points-x6
+  target_capacity_bits: 160
+  best_reachable_tier: n/a
+  generator:
+  - rand48.srand48+drand48
+  - rand48.srand48+lrand48
+  - freelip.zrandom
+  generator_verified: true
+  slicing: 'prime seeds: consecutive 20-byte blocks of (int)(drand48()*256) after srand48(t); binary seeds: five 31-bit lrand48()
+    words after srand48(t/2); base points: FreeLIP zrandom seeded with small integers'
+  transforms:
+  - identity
+  - t/2 (binary seeds)
+  parameter_ranges: ten Unix timestamps 1997-05-15 … 1998-04-03; FreeLIP seeds 20000, 20420, 20507, 20509, 20512, 20517
+  search_bits: 0
+  search_bits_basis: regression test of the published explanation (§1 'What is already settled'); no new hypothesis searched;
+    the published result's own accounting is the worked example in §2 (≈2^58 hypotheses, margin ≈100 per seed)
+  era: Unix libc rand48 + FreeLIP, 1997–98 (Anthropic post / Valsorda)
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL §1; Phase 0 'Reproduce the published result'; Appendix A 'Seeds and base points reproduced'
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: independently written implementations reproduce all ten prime seeds, four binary seeds and six FreeLIP base
+    points. To be kept as the Phase 0 regression test (seeds/, gens/, x962/).'
+  commit: null
+  wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p0-lattice-state-recovery
+  kind: regression
+  phase: 0
+  target: nist-prime-seeds-x10
+  target_capacity_bits: 160
+  best_reachable_tier: n/a
+  generator: rand48.drand48
+  generator_verified: true
+  slicing: 20 bytes = 20 consecutive truncated LCG outputs (top 8 bits of each 48-bit state)
+  transforms:
+  - rewind to srand48 seeding form (low 16 bits 0x330E)
+  - decode as Unix timestamp + block index
+  parameter_ranges: lattice dim 20 (minimal working dim 6–7); no timestamp used as input
+  search_bits: 48
+  search_bits_basis: a lattice solver covers the whole 48-bit state space per slicing (§2); one slicing
+  era: as p0-nist-seed-regression
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 0 'Re-derive one prime seed's srand48 state…'; Appendix A 'State recovery from the seed alone'
+  provenance: pilot
+  status: claimed-positive-unverified
+  method: algebraic
+  recovered_seed_bits: 48
+  forward_reproduction: bit-exact
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: fpylll recovered the 48-bit srand48 state of every one of the ten prime seeds from its 20 bytes alone, stepped
+    back to the …330E seeding form, read off timestamp and block index. Caveat recorded: alternate readings exist (P-384 as
+    block 51840 of a 1995 timestamp; P-521 as block 17520 of a 1994 timestamp) because of the 2^16-step recurrence — a seeding-form
+    state is not evidence by itself. Validates solvers/lcg_lattice.py when re-run.'
+  commit: null
+  wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p0-b163-seed-is-genuine
+  kind: provenance
+  phase: 0
+  target: b163-seed
+  target_capacity_bits: 160
+  best_reachable_tier: n/a
+  generator: none
+  generator_verified: true
+  slicing: seed → SHA-1 → b read as a Gaussian-normal-basis coefficient vector → polynomial basis via the field polynomial
+  transforms: []
+  parameter_ranges: X9.62 A.3.3.1 / FIPS 186-2 App. 6.6 procedure, as published
+  search_bits: 0
+  search_bits_basis: deterministic verification of a published seed→b relation; nothing searched
+  era: n/a
+  tags:
+  - pilot
+  controls: null
+  source: 'PROPOSAL Phase 0 ''Binary: seed → b …''; Phase 2a; Appendix B ''Binary curves'''
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot/review: B-163''s seed 85E25BFE 5C86226C DB12016F 7553F9D0 E693A268 regenerates its published normal-basis
+    b bit-for-bit (6 645f3cac…d9fb) and the matrix conversion gives the published polynomial b. All five B-curve seeds verify.
+    B-163 is a genuine seed; an erratum is excluded; Phase 2a''s task is the seed''s own origin.'
+  commit: null
+  wall_time_s: null
+- id: p0-prime-root-convention
+  kind: provenance
+  phase: 0
+  target: nist-x962-prime-curves-b-x10
+  target_capacity_bits: 1
+  best_reachable_tier: n/a
+  generator: none
+  generator_verified: true
+  slicing: seed → c → b with a = −3, b² ≡ −27/c; root = (−27/c)^((p+1)/4) for p ≡ 3 mod 4
+  transforms: []
+  parameter_ranges: which of the two roots each curve published
+  search_bits: 0
+  search_bits_basis: verification, nothing searched
+  era: n/a
+  tags:
+  - pilot
+  controls: null
+  source: 'PROPOSAL Phase 0 ''Prime: seed → c → b''; Appendix B'
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: all ten published (seed, b) match. P-224 is the only p ≡ 1 mod 4 curve; its b is the negative of the Tonelli–Shanks
+    root with non-residue 11. Root convention is not a filter on P-224 (the two roots give isomorphic curves); it can only
+    matter for the nine p ≡ 3 mod 4 curves (Phase 1 Step 3 note).'
+  commit: null
+  wall_time_s: null
+- id: p1-f1-pilot
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates of the four multi-candidate prime runs (10 published / 11 skipped)
+  transforms: []
+  parameter_ranges: 'F1: is n−1, n+1, the twist order, or t²−4p fully factored by bounded effort (rho, small ECM)'
+  family: F1
+  rules: 8
+  search_bits: 3.0
+  search_bits_basis: log2(8 rules) for this family alone; the cumulative count across all families is what sets a separator's
+    margin (Phase 1 Step 4)
+  era: 1997–98 NSA Unix box; era-computable auxiliary factorizations
+  tags:
+  - pilot
+  - label-rule
+  controls: null
+  source: PROPOSAL Phase 1 Step 3 table (F1); Appendix A 'Pre-registered Phase 1 probes'
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: negative (no rule in the family separates the 21 labels). Contingency tables lost; re-run must report the
+    full table for every rule (Step 4).'
+  commit: null
+  wall_time_s: null
+- id: p1-f2-pilot
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule, as p1-f1-pilot
+  transforms: []
+  parameter_ranges: 'F2: residues of n and t modulo 3, 4, 8'
+  family: F2
+  rules: 26
+  search_bits: 4.7
+  search_bits_basis: log2(26)
+  era: as p1-f1-pilot
+  tags:
+  - pilot
+  - label-rule
+  controls: null
+  source: PROPOSAL Phase 1 Step 3 table (F2); Appendix A
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: negative. Post-hoc partial noted as Lead L1 (row p1-lead-l1-t-mod-8).'
+  commit: null
+  wall_time_s: null
+- id: p1-f3-pilot
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule, as p1-f1-pilot
+  transforms: []
+  parameter_ranges: 'F3: quadratic characters of x³−3x+b at x = ±1, ±2, ±3; root conventions of b'
+  family: F3
+  rules: 9
+  search_bits: 3.17
+  search_bits_basis: log2(9)
+  era: as p1-f1-pilot
+  tags:
+  - pilot
+  - label-rule
+  controls: null
+  source: PROPOSAL Phase 1 Step 3 table (F3); Appendix A
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: negative. Note (Phase 1 Step 3): the root convention cannot filter on P-224 (p ≡ 1 mod 4).'
+  commit: null
+  wall_time_s: null
+- id: p1-f4-pilot
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule, as p1-f1-pilot
+  transforms: []
+  parameter_ranges: 'F4: Elkies/Atkin type of ℓ ≤ 23, computed from the trace (ℓ is Elkies iff t²−4p is a square mod ℓ) —
+    Kronecker symbols of the discriminant at ℓ ≤ 23'
+  family: F4
+  rules: 8
+  search_bits: 3.0
+  search_bits_basis: log2(8)
+  era: 1990s SEA implementations
+  tags:
+  - pilot
+  - label-rule
+  controls: null
+  source: PROPOSAL Phase 1 Step 3 table (F4); Appendix A
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: negative. Post-hoc partial noted as Lead L2, ℓ = 11 (row p1-lead-l2-kronecker-11).'
+  commit: null
+  wall_time_s: null
+- id: p1-f5-walks-pilot
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: rand48.drand48
+  generator_verified: true
+  slicing: the seed stream of 20-byte blocks; after event E the program swallows m more 20-byte blocks
+  transforms: []
+  parameter_ranges: 'F5: E ∈ {b exists, b missing} × m ∈ {1, 2, 3} — six RNG-consumption walk models (the six rules of the
+    family)'
+  family: F5
+  rules: 6
+  search_bits: 2.58
+  search_bits_basis: log2(6)
+  era: the 1997–98 seed program itself
+  tags:
+  - pilot
+  - label-rule
+  controls: null
+  source: PROPOSAL Phase 1 Step 3 table (F5); Appendix A 'six RNG-consumption walk models'
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: negative for all six walks. Regular RNG-consumption gaps were already excluded by Valsorda (prior_art: valsorda-2026).'
+  commit: null
+  wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p1-lead-l1-t-mod-8
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule
+  transforms: []
+  parameter_ranges: t mod 8 ∈ {5, 7} (a single 2-class rule drawn from F2 after looking at the labels)
+  family: F2
+  rules: 0
+  search_bits: 4.7
+  search_bits_basis: 'already paid by p1-f2-pilot (26 rules); listed separately so the lead is on the books; rules: 0 avoids
+    double counting'
+  era: as p1-f1-pilot
+  tags:
+  - pilot
+  - label-rule
+  - exploratory
+  controls: null
+  source: PROPOSAL Phase 1 Step 3 table (F2 'Lead L1'); Appendix A 'Closest post-hoc partials'
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: C
+  tier_basis: designated 'lead only, Tier C' by Appendix A; a partial label separator has no pre-declared match_bits; capped
+    at C by the exploratory tag (§2 rule 5) until the confirmation test passes
+  result: 'Pilot: t mod 8 ∈ {5,7} holds for 10/10 published and 4/11 skipped candidates (does not separate: 4 skipped also
+    satisfy it).'
+  confirmation_test: 'Fixed in advance: evaluate the same rule on (i) the four discriminating prime239 candidates 1562, 2491,
+    2682 (skipped) and 2320 (published) and (ii) the binary-run labels from Phase 1 Step 2. Predicted outcome to be written
+    into this registry before the labels are computed.'
+  commit: null
+  wall_time_s: null
+- id: p1-lead-l2-kronecker-11
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule
+  transforms: []
+  parameter_ranges: Kronecker(D/11) = −1, D = t²−4p (a single rule drawn from F4 after looking at the labels)
+  family: F4
+  rules: 0
+  search_bits: 3.0
+  search_bits_basis: 'already paid by p1-f4-pilot (8 rules); rules: 0 avoids double counting'
+  era: 1990s SEA implementations
+  tags:
+  - pilot
+  - label-rule
+  - exploratory
+  controls: null
+  source: 'PROPOSAL Phase 1 Step 3 table (F4 ''Lead L2: ℓ = 11''); Appendix A ''Closest post-hoc partials'''
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: C
+  tier_basis: as p1-lead-l1-t-mod-8
+  result: 'Pilot: Kronecker(D/11) = −1 for 6/10 published vs 1/11 skipped (does not separate).'
+  confirmation_test: as p1-lead-l1-t-mod-8
+  commit: null
+  wall_time_s: null
+- id: p1-mech-random-point-replay
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: generator library (pilot subset), separate RNG from the seed stream
+  generator_verified: false
+  slicing: 'X9.62 A.3.1 random-point check on a separate RNG: G = h·R; nG ≠ O ⇒ candidate reported as ''wrong order'' and
+    skipped'
+  transforms: []
+  parameter_ranges: 2,952 parameterizations = (generator, slicing, verify-model) combinations
+  rules: 0
+  search_bits: 11.53
+  search_bits_basis: 'log2(2952). Mechanism-track test (Phase 1 Step 5), not a Step 3 family; the proposal keeps it outside
+    the ''≈64 rules spent'' count. OPEN ACCOUNTING QUESTION for the lead, recorded in budget.yaml: if these 2,952 parameterizations
+    count against the N ≤ 256 label budget, that budget is already exhausted (log2(64+2952) = 11.6 > 8).'
+  era: X9.62 A.3.1 validator, 1997–98
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 1 Step 5 'Pilot caution'
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: none of the 2,952 parameterizations separates the 21 labels; best 19/21. The bar for a mechanism is a bit-exact
+    second artefact, not a label fit (Step 5).'
+  commit: null
+  wall_time_s: null
+- id: p1-census-pilot
+  kind: observation
+  phase: 1
+  target: phase1-candidate-census
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: rand48.drand48
+  generator_verified: true
+  slicing: seed stream enumerated per run to index 8000 where feasible; early-abort SEA, full count on survivors
+  transforms: []
+  parameter_ranges: six prime runs (srand48 arguments 863711343, 863966734, 871002724, 871696354, 872952608, 891607927)
+  rules: 0
+  search_bits: 0
+  search_bits_basis: census, not a hypothesis
+  era: n/a
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Appendix A 'Full candidate census' table; Phase 1 'What the data already says'
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot census agrees with Valsorda on every run: viable (prime, bitlen(n) ≤ bitlen(p)) up to last published: prime239
+    36,1562,2185,2320,2491,2682,2863,3048; prime192 139,2198,5228,5405,6013; P-521 1136; P-256 876,1842; P-384 2688; P-224
+    777,1485,5736,7026. Prime-order excluded only by the length rule: prime192 1006,2678,2771,5242,5674,5701,5964; P-384 1497,1626;
+    P-224 77,2232,2328,2938,2954,3191,3199,5861 (17 total). Viable after last published: prime239 3391,5986,6500,7004; P-256
+    3807,4329,4568,5261,5284,5454,5546,5583,5959,6217,7051,7145; others none to the stated limit. Early-abort SEA sound on
+    240 double-counted curves (0 false aborts). Cost 46 CPU-min, 31 min wall, 2 processes (≈21,750 candidates); to 8000: 75
+    CPU-min. Length rule under-determined: only prime239 candidates 1562, 2491, 2682 (skipped) and 2320 (published) have t
+    < 0 and n > p.'
+  commit: null
+  wall_time_s: 1860
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p2-freelip-state-xg-p224
+  kind: hypothesis
+  phase: 2
+  target: p224-base-point-x
+  target_capacity_bits: 224
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: 26-bit limbs; x = (limbs) mod p; L ∈ {⌈bits/26⌉, ⌈bits/26⌉+1}; both limb orders
+  transforms: []
+  parameter_ranges: 'whole 107-bit zrandom state space (state-complete CVP: Babai on an LLL-reduced basis, middle limbs known
+    up to a borrow bit); 2 values of L × 2 limb orders'
+  search_bits: 111
+  search_bits_basis: '107 (whole state space, §2) + 2 (four slicings) + 2 (four sibling targets scanned by the same pipeline:
+    P-224/256/384/521)'
+  era: FreeLIP, May 1997 recipe (the six known base points)
+  tags:
+  - pilot
+  controls:
+    planted_trials: 60
+    planted_recovered: 60
+    null_trials: 1000
+    null_hits: 0
+  source: PROPOSAL Phase 2b 'Pilot result (lead, computed)'; Appendix A 'Base-point negatives'; §4 solvers/zr_state.py
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: no zrandom state reproduces x(G). Planted controls 60/60 (BELOW the ≥100-trial requirement of rule 8(a)
+    — controls must be re-run at ≥100 trials in-repo); 0 false positives in 1000+ null trials. Covers the exact May-1997 recipe
+    only; not other radices (30-, 62-bit limbs), the y-draw, G = k·R, or truncation instead of reduction.'
+  commit: null
+  wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p2-freelip-state-xg-p256
+  kind: hypothesis
+  phase: 2
+  target: p256-base-point-x
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: as p2-freelip-state-xg-p224
+  transforms: []
+  parameter_ranges: as p2-freelip-state-xg-p224
+  search_bits: 111
+  search_bits_basis: as p2-freelip-state-xg-p224 (shared pipeline; the 4-sibling term is paid once per row)
+  era: as p2-freelip-state-xg-p224
+  tags:
+  - pilot
+  controls:
+    planted_trials: 60
+    planted_recovered: 60
+    null_trials: 1000
+    null_hits: 0
+  source: as p2-freelip-state-xg-p224
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'as p2-freelip-state-xg-p224: no state found; controls 60/60 (insufficient trials), 0/1000+ null.'
+  commit: null
+  wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p2-freelip-state-xg-p384
+  kind: hypothesis
+  phase: 2
+  target: p384-base-point-x
+  target_capacity_bits: 384
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: as p2-freelip-state-xg-p224
+  transforms: []
+  parameter_ranges: as p2-freelip-state-xg-p224
+  search_bits: 111
+  search_bits_basis: as p2-freelip-state-xg-p224
+  era: as p2-freelip-state-xg-p224
+  tags:
+  - pilot
+  controls:
+    planted_trials: 60
+    planted_recovered: 60
+    null_trials: 1000
+    null_hits: 0
+  source: as p2-freelip-state-xg-p224
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: as p2-freelip-state-xg-p224.
+  commit: null
+  wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p2-freelip-state-xg-p521
+  kind: hypothesis
+  phase: 2
+  target: p521-base-point-x
+  target_capacity_bits: 521
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: as p2-freelip-state-xg-p224
+  transforms: []
+  parameter_ranges: as p2-freelip-state-xg-p224
+  search_bits: 111
+  search_bits_basis: as p2-freelip-state-xg-p224
+  era: as p2-freelip-state-xg-p224
+  tags:
+  - pilot
+  controls:
+    planted_trials: 60
+    planted_recovered: 60
+    null_trials: 1000
+    null_hits: 0
+  source: as p2-freelip-state-xg-p224
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: as p2-freelip-state-xg-p224.
+  commit: null
+  wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p2-freelip-ysign-lead
+  kind: observation
+  phase: 2
+  target:
+  - freelip-base-points-x6-y-sign
+  - p256-base-point-y-sign
+  - p384-base-point-y-sign
+  - p521-base-point-y-sign
+  target_capacity_bits: 9
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: y-sign of the published base point vs the canonical root α^((p+1)/4)
+  transforms: []
+  parameter_ranges: 'rule: published y is the canonical root iff the FreeLIP seed is even'
+  search_bits: 5
+  search_bits_basis: chance of the 6/6 pattern is 1/32 as the proposal states (one sign bit per curve, 6 curves, parity rule
+    fixed post hoc ⇒ 2^−5 after choosing the parity direction); 3 further bits from P-256/384/521 (3/3 canonical) are a separate,
+    parameter-free observation
+  era: FreeLIP, 1997
+  tags:
+  - pilot
+  - exploratory
+  controls: null
+  source: PROPOSAL Phase 2b 'Record the y-sign evidence (lead, computed)'
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: for the six May-1997 FreeLIP points the published y is the canonical root iff the FreeLIP seed is even (6/6;
+    chance 1/32); for P-256/P-384/P-521 the published y is the canonical root (3/3). A model that explains the sign is worth
+    bits; this row only registers the observation.'
+  commit: null
+  wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p3-k1-family-halfpoint-core
+  kind: hypothesis
+  phase: 3
+  target:
+  - secp160k1-G
+  - secp192k1-G
+  - secp224k1-G
+  - secp256k1-G
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: x(G/2) in hex; compare across the k1 family; 'gap to previous valid x' = number of x values below x(G/2) that fail
+    to be on the curve, counting down
+  transforms:
+  - halving
+  parameter_ranges: k = 2 only (G/2); four curves
+  search_bits: 2
+  search_bits_basis: 'log2(4 targets) for the halving test; the structural claim (shared 38-hex-digit core) is a reproduction
+    of the public SECG write-up (prior_art: secg-generator-writeup-2026), not an independent discovery'
+  era: Certicom tooling, SEC 2 v1.0 2000-09-20
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 3 first bullet ('The pilot reproduced the core independently')
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: the k1 family shares the 38-hex-digit half-point core …3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c6_ across
+    secp160k1/192k1/224k1/256k1; x(G/2) of secp256k1 = 3b78ce563f89a0ed…9c63 (166 bits); ''gap to previous valid x'' 1/5/1/2
+    — the last-digit-bump signature. The stored strings themselves and the last-digit rule remain unexplained (the Phase 3
+    target). Not scored as a provenance claim: the G/2 observation is public and ''already confirmed — do not relitigate it''
+    (Gate 3).'
+  commit: null
+  wall_time_s: null
+- id: p3-brainpool-sm2-halfpoint-survey
+  kind: hypothesis
+  phase: 3
+  target:
+  - brainpool-G-all
+  - sm2-recommended-G
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: x(G/2) leading-zero / structure survey, as p3-k1-family-halfpoint-core
+  transforms:
+  - halving
+  parameter_ranges: k = 2 only
+  search_bits: 4
+  search_bits_basis: 'log2(≈16 curves surveyed: the Brainpool family plus SM2) — pilot breadth not recorded exactly; to be
+    fixed on re-run'
+  era: n/a
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 3 first bullet ('Brainpool and SM2 G/2 show no such structure (pilot survey)')
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: no G/2 structure for Brainpool or SM2. No planted/null controls recorded ⇒ ''not tested'' until re-run with
+    the Phase 3 scoring (leading zeros, Hamming weight, ASCII, π/e/√2 digits) and controls.'
+  commit: null
+  wall_time_s: null
+- id: p5-gost-cryptopro-c-prime-procedure-a
+  kind: hypothesis
+  phase: 5
+  target: gost-cryptopro-c-xchb-256-field-prime-p
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true
+  slicing: GOST R 34.10-94 Procedure A′ prime generator driven by the 32-bit LCG x ← 97781173·x + c mod 2³²; output p built
+    through the 32 → 64 → 128 → 256-bit prime chain
+  transforms: []
+  parameter_ranges: 'x0 and c (each a mod-2³² quantity; found: x0 = 3, c = 0x123) recovered algebraically by factoring p−1
+    → 128 → 64 → 32-bit prime chain and stepping the LCG backwards'
+  search_bits: 4
+  search_bits_basis: 'ESTIMATE (pilot breadth unrecorded): log2(2 Procedure-A LCG variants [19381 mod 2¹⁶; 97781173 mod 2³²]
+    × ≈8 GOST field primes that the chain test could have been applied to). Must be fixed when re-run. The algebraic recovery
+    itself reports no enumeration.'
+  era: CryptoPro, GOST R 34.10-2001 parameter sets (RFC 4357), 2001–2006; generator = the agency's own 1994 standard
+  tags:
+  - pilot
+  - one-target
+  controls: null
+  source: PROPOSAL Phase 5 'Pilot result to reproduce first (lead, computed; needs independent confirmation)'
+  provenance: pilot
+  status: claimed-positive-unverified
+  method: algebraic
+  recovered_seed_bits: 64
+  forward_reproduction: bit-exact
+  match_bits: 256
+  margin: 188
+  tier: C
+  tier_basis: 'rule-3 algebraic accounting: 256 target bits − 64 recovered-seed bits (x0, c as 32-bit quantities; conservative
+    — the recovered values 3 and 0x123 are 2 and 9 bits wide) − 4 search_bits = 188 (nominally A); capped at B by rule 5 (one-target:
+    the chain test explains no sibling GOST prime with the same parameters); then C because Tier B also requires one independent
+    corroboration (§2 table) and none is on record — the generator''s bit-exact reproduction of all eight RFC 4357 34.10-94
+    sets is a generator test vector, not a sibling explanation. Matches the proposal''s own ''Tier-B/C result pending the
+    choice''s explanation'' and ''needs independent reproduction before any claim''.'
+  corroboration: null
+  result: 'Pilot: p = 9B9F605F…022D759B (CryptoPro-C / XchB) is the exact output of Procedure A′ with x0 = 3, c = 0x123. Caveat:
+    (x0, c) = (3, 0x123) is itself unexplained — x0 = 2 already gives a p ≡ 3 mod 4 prime. Phase 5 adds ''why x0 = 3'' as
+    an enumerable selection sub-problem. First Phase 5 task is independent reproduction of this row.'
+  confirmation_test: Re-implement Procedure A′ from the GOST R 34.10-94 text (fetched, hashed), verify on the eight RFC 4357
+    sets, run forward from (3, 0x123) and compare to the pinned p from data/params/. Then sweep the RFC 4357 (x0, c, d) triples
+    and the other CryptoPro field primes as siblings (Phase 5 bullets).
+  commit: null
+  wall_time_s: null
+  generator_verified_by: gens/test_vectors.py @ ebe2102 (two independent vectors per generator)
+- id: p5-frp256v1-notice-fingerprint
+  kind: provenance
+  phase: 5
+  target: frp256v1-parameters
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: 227-byte explicit-ECParameters DER → SHA-256 and SHA-1 → compare with the fingerprints printed in the JORF notice
+  transforms: []
+  parameter_ranges: none
+  search_bits: 0
+  search_bits_basis: deterministic verification
+  era: ANSSI, JORF n°0241, 2011-10-16
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 5 'FRP256v1 (ANSSI, 2011)' first bullet
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: the notice''s SHA-256/SHA-1 fingerprints reconstruct from the 227-byte explicit-ECParameters DER — bit-level
+    provenance of the parameters, and proof that the distributed file carried no seed. The notice documents no procedure (no
+    ''aléatoire/germe/graine/hachage'').'
+  commit: null
+  wall_time_s: null
+- id: p5-frp256v1-exploratory-features
+  kind: observation
+  phase: 5
+  target: frp256v1-parameters
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: curve features
+  transforms: []
+  parameter_ranges: (p−1)/2 prime (safe prime); p ≡ 3 mod 2¹⁰; twist security 2⁷⁹
+  search_bits: 0
+  search_bits_basis: post-hoc features, registered so they are on the books; they are not scored as a hypothesis (exploratory,
+    §2 rule 5)
+  era: 2010–11 tooling (PARI 2.3 LCG or 2.5 xorgens, Magma, Sage, OpenSSL safe-prime)
+  tags:
+  - pilot
+  - exploratory
+  controls: null
+  source: PROPOSAL Phase 5 'FRP256v1' second bullet ('Record pilot features … all exploratory, post hoc')
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: Pilot features as listed. To be re-derived from the pinned parameters.
+  commit: null
+  wall_time_s: null
+- id: p5-tc26-edwards-seed-to-d
+  kind: regression
+  phase: 5
+  target: tc26-twisted-edwards-d
+  target_capacity_bits: 768
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: d = Streebog-512(seed) mod p
+  transforms: []
+  parameter_ranges: none (published 96-byte seeds)
+  search_bits: 0
+  search_bits_basis: verification of the published seed → d relation
+  era: TC26, published years after the curves
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 5 'GOST R 34.10 (CryptoPro / TC26)' first bullet
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: seed → d verified. The 96-byte seeds themselves are unexplained random strings (same structure as the NIST
+    seed problem); they are Phase 5 fingerprint targets (capacity 768 bits each).'
+  commit: null
+  wall_time_s: null
+- id: p5-cryptopro-structured-choices
+  kind: observation
+  phase: 5
+  target:
+  - gost-cryptopro-a-256
+  - gost-cryptopro-b-256
+  - gost-2001-test-curve
+  - gost-512-paramseta-G
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: structured-choice reading of p, b, G, CM discriminant
+  transforms: []
+  parameter_ranges: 'CryptoPro-A: p = 2²⁵⁶ − 617 (5th prime below 2²⁵⁶), b = 166 smallest b giving prime order (DiSSECT);
+    CryptoPro-B and 2001 test curve: smallest-c CM constructions D = −619, −915 (pilot); CryptoPro-C b = 32858 = the 80th
+    admissible b; 512-paramSetA base point x = 3 where x = 1 is valid'
+  search_bits: 0
+  search_bits_basis: 'canonical-choice observations (§2 rule 6: to be reported as ''rank r of N under ordering O'' once the
+    orderings are enumerated in Phase 5); registered, not yet scored'
+  era: CryptoPro 2001–2006; TC26 2012+
+  tags:
+  - pilot
+  - exploratory
+  controls: null
+  source: PROPOSAL Phase 5 'GOST R 34.10' bullets 2–3
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Registered as enumerable selection sub-problems (the national analogue of Phase 1): why x0 = 3 for the CryptoPro-C
+    prime; why b = 32858; why p = 2²⁵⁶ − 617 over −189/−357; why x = 3 for 512-paramSetA''s base point. DiSSECT''s negative
+    on the 45 skipped b values is the baseline (prior_art: dissect-2022).'
+  commit: null
+  wall_time_s: null
+- id: p6-tklog-pi-reproduction
+  kind: regression
+  phase: 6
+  target: kuznyechik-streebog-sbox-pi
+  target_capacity_bits: 1684
+  best_reachable_tier: n/a
+  generator: none
+  generator_verified: true
+  slicing: TKlog decomposition with the published parameters (field polynomial 0x11D, generator, Λ, κ, s)
+  transforms: []
+  parameter_ranges: published parameters (Biryukov–Perrin–Udovenko 2016; Perrin 2019) — nothing searched
+  search_bits: 0
+  search_bits_basis: regression of a published decomposition; no provenance claim
+  era: n/a
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 0 'Shuffle-tooling regression tests'; Phase 6 'Capacity reality (pilot, computed)'
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: π reproduced bit-exactly from the published TKlog parameters. π to be confirmed from RFC 7801 / RFC 6986
+    in data/params/.'
+  commit: null
+  wall_time_s: null
+- id: p6-tklog-field-uniqueness
+  kind: hypothesis
+  phase: 6
+  target: kuznyechik-streebog-sbox-pi
+  target_capacity_bits: 1684
+  best_reachable_tier: n/a
+  generator: none
+  generator_verified: true
+  slicing: TKlog fit over every (irreducible polynomial, multiplicative generator) pair of GF(2⁸)
+  transforms: []
+  parameter_ranges: all 3840 (polynomial, generator) pairs
+  search_bits: 11.9
+  search_bits_basis: log2(3840)
+  era: n/a
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 0 'reproduce the Kuznyechik/Streebog π from the TKlog over 0x11D (the pilot confirmed this is the
+    unique fit among all 3840 (polynomial, generator) pairs)'; Phase 6 'Capacity reality'
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: (0x11D, generator X) is the unique TKlog fit among all 3840 pairs. Component entropy table (Phase 6): field
+    p 4.0 bits (canonical: smallest primitive polynomial), Λ 30.3, κ(0) 8.0, permutation s 40.25 — total ≈78.5 bits of free
+    choice; best-case single-stream explanation ≈28–32 bits (Tier C). π can never reach Tier A under the evidence rule; deliverable
+    is a quantified residue.'
+  commit: null
+  wall_time_s: null
+- id: p6-pi-not-a-shuffle
+  kind: hypothesis
+  phase: 6
+  target: kuznyechik-streebog-sbox-pi
+  target_capacity_bits: 1684
+  best_reachable_tier: n/a
+  generator: pilot shuffle-fingerprint subset (breadth unrecorded)
+  generator_verified: false
+  slicing: invert Fisher–Yates variants on π and π⁻¹ to the draw sequence, fingerprint the draws
+  transforms: []
+  parameter_ranges: unrecorded (pilot)
+  search_bits: null
+  search_bits_basis: UNKNOWN — the pilot did not record the generator/adapter breadth; this row cannot be relied on and must
+    be re-run with a full parameter list
+  era: n/a
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 6 'Capacity reality' ('The pilot also confirmed π is not a shuffle output')
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: π is not a shuffle output (consistent with its TKlog structure). Breadth and controls unrecorded ⇒ ''not
+    tested'' until re-run.'
+  commit: null
+  wall_time_s: null
+- id: p6-pi-exploratory-structure
+  kind: observation
+  phase: 6
+  target: kuznyechik-streebog-sbox-pi
+  target_capacity_bits: 1684
+  best_reachable_tier: n/a
+  generator: none
+  generator_verified: true
+  slicing: TKlog components
+  transforms: []
+  parameter_ranges: Im(Λ) is the coordinate subspace on bits {1,2,4,5}; κ(15) = 0xDC lies in GF(16)
+  search_bits: 0
+  search_bits_basis: exploratory observations, registered as such (not evidence)
+  era: n/a
+  tags:
+  - pilot
+  - exploratory
+  controls: null
+  source: PROPOSAL Phase 6 'Capacity reality' (parenthetical)
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Registered as exploratory, not evidence. Also recorded: differential uniformity and linearity depend only on s
+    (≈1 random s in 360 reaches π''s (8, 56)); Λ and κ(0) are output-affine freedom.'
+  commit: null
+  wall_time_s: null
+- id: p6-gost-sbox-shuffle-scan
+  kind: hypothesis
+  phase: 6
+  target: gost-28147-89-sbox-sets
+  target_capacity_bits: 354
+  best_reachable_tier: A
+  generator:
+  - rand.msvc
+  - rand.borland
+  - rand.ansi
+  - turbopascal.random
+  generator_verified: false
+  slicing: 'draw(n) adapter: rand() % n and Turbo Pascal Random(n); four shuffle procedures (Fisher–Yates variants / naive)
+    inverted on each 4-bit box'
+  transforms: []
+  parameter_ranges: all 2³² states per generator; 4 generators; 4 shuffle procedures; per-box (single-box match is noise —
+    evidence unit is ≥ 2 consecutive boxes from one stream)
+  search_bits: 42
+  search_bits_basis: 32 (state) + 2 (4 generators) + 2 (4 procedures) + 6 (≈64 boxes = 8 sets × 8 boxes, if all sets listed
+    in Phase 6b were scanned — pilot breadth not recorded exactly)
+  era: DOS/Windows C and Pascal compilers, 1989–2006 (GOST 28147-89 sets through CryptoPro and TC26 param-Z)
+  tags:
+  - pilot
+  controls:
+    planted_trials: null
+    planted_recovered: null
+    null_trials: null
+    null_hits: null
+  source: PROPOSAL Phase 6b first bullet ('Pilot negative to record')
+  provenance: pilot
+  status: claimed-negative-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: MSVC/Borland/ANSI rand()%n and Turbo Pascal Random(n), all 2³² states, four shuffle procedures, recovered
+    no GOST box; synthetic controls recovered (trial counts unrecorded ⇒ rule 8 not satisfied on the record). The sweep must
+    widen to scaling/float/rejection adapters, BSD/glibc random(), drand48, Java, MT19937 and digit streams.'
+  commit: null
+  wall_time_s: null
+- id: p6-gost-sbox-set-statistics
+  kind: observation
+  phase: 6
+  target: gost-28147-89-sbox-sets
+  target_capacity_bits: 354
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: per-box optimality / derangement statistics
+  transforms: []
+  parameter_ranges: 'sets: CryptoPro-A, R 34.11-94 CryptoPro, Test ×2, CryptoPro-B/C/D, tc26 param-Z'
+  search_bits: 0
+  search_bits_basis: ranking statistic, not a hypothesis
+  era: n/a
+  tags:
+  - pilot
+  controls: null
+  source: PROPOSAL Phase 6b 'Pilot statistics (computed, GOST 28147-89 sets)'
+  provenance: pilot
+  status: claimed-positive-unverified
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Pilot: CryptoPro-A (1/8 boxes optimal) and the R 34.11-94 CryptoPro set (2/8) look like unfiltered random permutations
+    — best candidates; the two Test sets have 0/8 optimal but all 16 boxes are derangements (a filter, chance 2⁻²³); CryptoPro-B/C/D
+    and tc26 param-Z are all-optimal (a filter with candidate skipping ⇒ full-state sweep per box needed).'
+  commit: null
+  wall_time_s: null
+- id: p1-census-freeze
+  kind: observation
+  phase: 1
+  target: phase1-candidate-census
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: rand48.drand48
+  generator_verified: true
+  slicing: 'per run: consecutive 20-byte blocks of (int)(drand48()*256) after srand48(t), 1-based index; c = X9.62-1998 A.3.3.2
+    hash; b = principal root of -27/c (TS root for P-224); ellsea(E,1) early abort, full order on survivors; PARI isprime
+    on n and on the other-root order (twist 2p+2-n for p == 3 mod 4, n for p == 1 mod 4)'
+  transforms: []
+  parameter_ranges: prime239 (863711343), prime192 (863966734), P-256 (871696354), P-224 (891607927) to index 8000; P-384
+    (872952608) to 5500; P-521 (871002724) to 1400
+  rules: 0
+  search_bits: 0
+  search_bits_basis: census, not a hypothesis; dataset freeze for Phase 1 Step 1
+  era: n/a
+  tags: []
+  controls: null
+  source: PROPOSAL Phase 1 Step 1; Appendix A 'Full candidate census'; phases/p1/census.py; data/candidates/MANIFEST.json
+  provenance: repo
+  supersedes: p1-census-pilot
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Exact reproduction of PROPOSAL Appendix A on every list (census.py check exits 0). 38,900 candidates; 19,701 with
+    a b; 1,182 full counts; 62 prime-order. Viable to last published (published in caps): prime239 36,1562,2185*,2320*,2491,2682,2863,3048*;
+    prime192 139*,2198,5228*,5405,6013*; P-521 1136*; P-256 876,1842*; P-384 2688*; P-224 777,1485,5736,7026* (21: 10 published
+    / 11 skipped). Prime-order excluded only by the length rule, <= last published: prime192 1006,2678,2771,5242,5674,5701,5964;
+    P-384 1497,1626; P-224 77,2232,2328,2938,2954,3191,3199,5861 (17); after it (new): prime192 6402,7549; P-224 7449. Viable
+    after last published: prime239 3391,5986,6500,7004; P-256 3807,4329,4568,5261,5284,5454,5546,5583,5959,6217,7051,7145;
+    P-384 3965,4460,5214,5267; P-521 1187; prime192/P-224 none to 8000. MOV degree <= 1023 and anomalous never fire on any
+    prime-order candidate (dead features confirmed). Length-rule discriminators (t<0, n>p, same bit length) among labelled
+    candidates: prime239 1562, 2491, 2682 (skipped), 2320 (published) only. Published b = principal root for the nine p ==
+    3 mod 4 curves, negative of the Tonelli-Shanks root for P-224. Frozen: data/candidates/MANIFEST.json (sha256 per file).'
+  commit: 8f0a762
+  wall_time_s: 3832
+- id: p1-sea-benchmarks
+  kind: observation
+  phase: 1
+  target: phase1-candidate-census
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: CPU seconds (time.process_time) per PARI call inside one worker process, from the census records; ellcard timings
+    from the audit
+  transforms: []
+  parameter_ranges: the six prime runs as enumerated in p1-census-freeze; PARI 2.15.4 with seadata, parisizemax 2e9, 2 worker
+    processes on a shared 4-core box
+  rules: 0
+  search_bits: 0
+  search_bits_basis: benchmark, not a hypothesis
+  era: n/a
+  tags: []
+  controls: null
+  source: PROPOSAL Phase 0 'ellsea early-abort and full-count timing'; Appendix A 'Benchmarks'; phases/p1/benchmarks.json
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'CPU-s per candidate (all candidates, early abort) 0.0259/0.0506/0.0600/0.0869/0.4318/1.8346 at 192/224/239/256/384/521
+    bits; non-aborted ellsea(E,1) avg/median/max 0.80/0.73/1.62, 1.23/1.17/2.84, 1.79/1.65/3.55, 2.14/2.05/5.88, 17.0/15.9/42.0,
+    65.1/58.0/112.7 s; plain ellcard (audit) avg 0.47/1.33/1.07/1.65/11.9/63.4 s; aborted-call median 0.4-2.2 ms but max 0.9-29
+    s. Census total 6,731 CPU-s SEA, 3,832 s wall, 2 workers on a shared 4-core box (load 3-5; absolute numbers 10-30% pessimistic).
+    Projected 10,000 candidates per size: 4.3/8.4/10.0/14.5/72.0/305.8 CPU-min, 415 CPU-min total (~13 min on 32 cores). Consistent
+    with Appendix A (0.04-3.7 CPU-h by size there, 0.07-5.1 here). phases/p1/benchmarks.json.'
+  commit: 8f0a762
+  wall_time_s: 3832
+- id: p1-early-abort-audit
+  kind: regression
+  phase: 1
+  target: phase1-candidate-census
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: a fixed-seed (0x5EAAB027) random sample of aborted candidates per run, recounted with PARI ellcard (no abort);
+    a false abort = recounted order prime
+  transforms: []
+  parameter_ranges: sample sizes 60/50/50/50/15/6 for prime192/prime239/P-256/P-224/P-384/P-521 (231 total, >= 200 required)
+  rules: 0
+  search_bits: 0
+  search_bits_basis: soundness audit of the counting tool, not a hypothesis
+  era: n/a
+  tags: []
+  controls: null
+  source: PROPOSAL Appendix A 'Early-abort SEA is sound'; phases/p1/audit.json
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '231 aborted candidates (60/50/50/50/15/6 per run, fixed-seed sample) recounted with ellcard: 0 false aborts; every
+    recounted order composite with smallest prime factor <= 79. Reproduces Appendix A (0 false aborts on 240). phases/p1/audit.jsonl,
+    audit.json.'
+  commit: 8f0a762
+  wall_time_s: 485
+- id: p1-binary-count-path
+  kind: regression
+  phase: 1
+  target:
+  - nist-binary-curves-b163-b571
+  - nist-binary-curves-k163-k571
+  target_capacity_bits: 0
+  best_reachable_tier: n/a
+  generator: none
+  generator_verified: true
+  slicing: n/a (point counting over GF(2^m))
+  transforms: []
+  parameter_ranges: PARI 2.15.4 ellcard over ffgen(Mod(1,2)*f), f = the NIST field polynomial; a, b from data/params/nist_binary.json
+  search_bits: 0
+  search_bits_basis: regression of a tool against published orders; nothing searched
+  era: n/a
+  tags: []
+  controls:
+    planted_trials: 10
+    planted_recovered: 10
+    null_trials: 1100
+    null_hits: 0
+  source: phases/p1/binary/gf2m_count.py, controls.py, test_binary.py; PROPOSAL Phase 1 Step 2
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'ellcard reproduces h*n for all ten NIST binary curves (0.001-0.15 s each). 1000 random b at m=233 and 100 at m=571:
+    order in Hasse interval, = 2 mod 4, N*P = O by PARI''s group law (1100/1100) and by pure-Python x962.ec arithmetic on
+    129 of them (129/129); all 11 random curves with N/2 prime certified PARI-independently (unique multiple of n in the Hasse
+    interval + N*P = O, 2P != O for random P). Certificate rejects N+4 for B-233. PARI''s embedded doc: characteristic 2 uses
+    Mestre''s (AGM) algorithm [FS].'
+  commit: 8f0a762
+  wall_time_s: 120
+- id: p1-binary-run-census
+  kind: observation
+  phase: 1
+  target:
+  - nist-binary-seed-b233
+  - nist-binary-seed-b283
+  - nist-binary-seed-b409
+  - nist-binary-seed-b571
+  target_capacity_bits: 0
+  best_reachable_tier: accounting-only
+  generator: rand48.srand48+lrand48
+  generator_verified: true
+  slicing: five consecutive 31-bit lrand48() words per candidate after srand48(t/2); SEED -> b in the type-T Gaussian normal
+    basis (FIPS 186-2 App. 6.6) -> polynomial basis (App. 6.9); a = 1
+  transforms:
+  - t/2 (binary seeds)
+  parameter_ranges: srand48 arguments 446413329, 446413432, 446413509, 446413564; candidate index 1..ceil(1.2 x published
+    index) = 186 / 39 / 72 / 88 (main), 1..1000 (extended, informational)
+  search_bits: 0
+  search_bits_basis: census of the published reading, not a hypothesis; the published seeds are regression-reproduced at their
+    indices
+  era: Unix libc rand48, 1998-04-17 (PROPOSAL §1; halved clock, Phase 2c)
+  tags: []
+  controls:
+    planted_trials: 4
+    planted_recovered: 4
+    null_trials: 1100
+    null_hits: 0
+  source: phases/p1/binary/enumerate.py -> results.jsonl (sha256 0c1d1a37fa2c31fdd8339badb2eb50db808025f3fbf0c93ab267b9b11f4979e0),
+    results_summary.json; PROPOSAL Phase 1 Step 2
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Criteria applied: b != 0; N = 2n with n prime (h = 2, the minimum since Tr(a)=1 forces N = 2 mod 4); MOV B = 20
+    (embedding degree reported to 1023); not anomalous; n > 2^160, n > 4 sqrt(q). Length analogue recorded only (no non-vacuous
+    binary form; published curves have t < 0 for B-233/B-409 and t > 0 for B-283/B-571). Result: in every run the published
+    candidate is the first and only acceptable candidate to 1.2 x its index: B-233 {155}, B-283 {32}, B-409 {60}, B-571 {73};
+    0 acceptable-but-skipped candidates; b = 0 never; MOV never fired; twist quarter-order never prime. All four published
+    candidates: SEED, NB b, PB b, order 2n reproduced; PARI-independent certificate passed. Expected half-prime counts in
+    range under 2/ln(2^(m-1)): 2.3 / 0.4 / 0.5 / 0.4.'
+  commit: 8f0a762
+  wall_time_s: 32
+- id: p1-binary-first-acceptable
+  kind: observation
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label statistic
+  transforms: []
+  parameter_ranges: the four binary runs of p1-binary-run-census
+  search_bits: 0
+  search_bits_basis: pre-stated in PROPOSAL Phase 1 Step 2 before the census was run; one fixed statistic, no choice
+  era: n/a
+  tags: []
+  controls: null
+  source: 'PROPOSAL Phase 1 Step 2: ''if all four published binary candidates are the first acceptable ones, a 1/2 filter
+    is disfavoured there at 2^-4''; phases/p1/binary/results_summary.json all_published_first_acceptable = true'
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '4/4 published binary candidates are the first acceptable candidate of their run. The binary runs add no skipped
+    labels to Phase 1 (four positive labels, zero negative). Under a filter that independently rejects each acceptable candidate
+    with probability 1/2 (the prime-run rate: 10 kept of 21), P(first acceptable is the one kept) = 1/2 per run, so P(this
+    outcome) = 2^-4 against 1 under no filter: a likelihood ratio of 16 for ''no coin-flip filter on the binary runs'' (independent
+    of candidate density). A deterministic rule that accepts all four published binary curves is not disfavoured by this;
+    the binary labels constrain such a rule only by requiring it to accept these four (features recorded in results.jsonl).'
+  commit: 8f0a762
+  wall_time_s: 0
+- id: p5-gost-cryptopro-c-prime-procedure-a-repro
+  kind: hypothesis
+  phase: 5
+  supersedes: p5-gost-cryptopro-c-prime-procedure-a
+  target: gost-cryptopro-c-xchb-256-field-prime-p
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true
+  slicing: 'GOST R 34.10-94 Procedure A′ (ceiling in step 9), t = 256: chain 0x8000000B → 64 → 128 → 256 bits; LCG words y0
+    = x0, y1 (level 64), y2..y5 (level 128), y6..y13 (level 256)'
+  transforms: []
+  parameter_ranges: 'x0, c ∈ [0, 2³²) recovered algebraically (no enumeration): factor p−1 → chain → (y4, y5) from (p1−1)/p2
+    → c = y5 − a·y4, x0 = a⁻⁴(y4 − S4·c). Found: x0 = 3, c = 0x123; unique over candidate offsets j ≤ 4096 and ≤ 4 redraws'
+  search_bits: 4
+  search_bits_basis: 'measured: chain test applied to 7 distinct GOST field primes × 2 LCG word sizes (16, 32) = 14 (generator,
+    target) pairs → log2 14 = 3.8 → 4; the algebraic recovery enumerates nothing'
+  era: CryptoPro, GOST R 34.10-2001 parameter sets (RFC 4357, Jan 2006; sets date 2001–2005); generator = the agency's own
+    1994 standard, used with published seeds for the 34.10-94 sets in the same RFC
+  tags:
+  - one-target
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/ (gost_prime.py, chain_recover.py, results/); research/gost.md
+  provenance: repo
+  status: reproduced
+  method: algebraic
+  recovered_seed_bits: 64
+  forward_reproduction: bit-exact
+  match_bits: 256
+  margin: 188
+  tier: B
+  tier_basis: 'rule-3 algebraic: 256 − 64 (x0, c as full 32-bit words) − 4 = 188 (nominal A); alternative accountings: small-seed
+    x0, c ≤ 2¹⁶ → 256 − 32 − 4 = 220; actual widths 2 + 9 bits → 241. Capped at B by rule 5 (one target: no 2001/2012 sibling
+    prime has a chain — see p5-gost-chain-survey-siblings). Recorded as C because Tier B requires one independent corroboration
+    and the registry''s reading (pilot row) counts the 8/8 recovery of the *published* RFC 4357 34.10-94 seeds as a generator
+    test vector, not a sibling explanation. LEAD DECISION: if that positive control (same procedure, zero new free parameters,
+    same vendor and RFC) is accepted as corroboration, tier = B.'
+  corroboration: 'candidate only: p5-gost-94-rfc4357-seed-recovery-control (8/8 published seeds recovered by the identical
+    pipeline). No pre-registered prediction.'
+  result: 'Forward: procedure_A(3, 0x123, 256, 32) = p bit-exact (k = 46, 62, 76 at levels 64/128/256, no redraws). Backward:
+    p−1 = 2·17·37·113·244997·(93-bit)·p1, p1 = 0xd7d63bab0617fec577e2932e3df9eff5; p1−1 = 2²·5²·0x40a6ef5c987231b·p2, p2 =
+    0x88be0938c054c9df; p2−1 = 2·5·13²·43·103·613·0x8000000b. (p1−1)/p2 pins y4 = 0x0c2ffd47, y5 = 0xafac7756 → c = 0x123;
+    y4 → 0xbdd7a214 → 0x31bc33cd → 0x117c1242 → x0 = 3. Unique. Standalone script phases/p5/gost_prime.py (81 lines) exits
+    0.'
+  confirmation_test: 'none outstanding for the reproduction itself. For the x0 = 3 choice: test whether x0 = 2''s prime admits
+    a prime-order curve with a = p−3 and b ≤ 32858 (would make x0 = 3 ''first usable''; SEA sweep, not run).'
+  commit: 8f0a762
+  wall_time_s: 30
+  lead_ruling: 'LEAD RULING 2026-12-24: Tier B. Rule 5 one-target cap applies (no other GOST-2001/2012 prime has a chain).
+    The §2 Tier-B corroboration requirement is met by the blind recovery of the published (x0,c) of all eight RFC 4357 GOST
+    R 34.10-94 sibling primes (same vendor, same procedure, no new free parameters, margin >16 each); §2 requires the corroboration
+    to be independent, not novel. Tier A would need a second unexplained GOST-2001/2012 constant.'
+- id: p5-gost-94-rfc4357-seed-recovery-control
+  kind: regression
+  phase: 5
+  target:
+  - gost-94-rfc4357-testparamset-p-512
+  - gost-94-rfc4357-cryptopro-a-q
+  - gost-94-rfc4357-cryptopro-b-q
+  - gost-94-rfc4357-cryptopro-c-q
+  - gost-94-rfc4357-cryptopro-d-q
+  - gost-94-rfc4357-cryptopro-xcha-q
+  - gost-94-rfc4357-cryptopro-xchb-q
+  - gost-94-rfc4357-cryptopro-xchc-q
+  target_capacity_bits: 256
+  best_reachable_tier: n/a
+  generator:
+  - gost9410-94.procedure-a-prime.lcg16
+  - gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true
+  slicing: as p5-gost-cryptopro-c-prime-procedure-a-repro; Test set is Procedure A (16-bit, t = 512), the seven CryptoPro
+    sets are Procedure B′ whose q = A′(x0, c, 256)
+  transforms: []
+  parameter_ranges: none (published x0, c are the expected answer)
+  search_bits: 0
+  search_bits_basis: regression against published values
+  era: CryptoPro, RFC 4357 §11.3
+  tags: []
+  controls: null
+  source: phases/p5/controls.py A; results/controls_A.json
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '8/8: the blind pipeline (factor → chain → algebraic recovery) returns exactly the published (x0, c) for the seven
+    CryptoPro sets (11–136 s each). Test set: blind factoring of the 512-bit p−1 timed out at 120 s (N0 is a 108×134-bit product;
+    ECM-limited), recovery run on the chain from the published seed returns (0x5ec9, 0x7341) = published.'
+  commit: 8f0a762
+  wall_time_s: 360
+- id: p5-gost-chain-survey-siblings
+  kind: hypothesis
+  phase: 5
+  target:
+  - gost-2001-test-curve-p
+  - gost-cryptopro-a-256-p
+  - gost-cryptopro-b-256-p
+  - gost-tc26-2012-512-a-p
+  - gost-tc26-2012-512-b-p
+  - gost-tc26-2012-512-test-p
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator:
+  - gost9410-94.procedure-a-prime.lcg16
+  - gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true
+  slicing: 'GOST R 34.10-94 Procedure A / A′ chain test at t = bitlen(p): p−1 must have a ⌊t/2⌋-bit prime factor, recursively
+    down to 0x8003 / 0x8000000B'
+  transforms: []
+  parameter_ranges: x0, c would be recovered algebraically if a chain existed
+  search_bits: 4
+  search_bits_basis: shared with p5-gost-cryptopro-c-prime-procedure-a-repro (same 14-pair scan)
+  era: CryptoPro 2001–2006; TC26 2012+
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/survey.py; results/survey.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -4.0
+  tier: noise
+  result: 'No chain for either word size: 2001 Test (2²⁵⁵+1073; p−1 factors 2,2,3,13,113,120 bits), CryptoPro-A (2²⁵⁶−617;
+    2,3,6,14,37,64,134), CryptoPro-B (2²⁵⁵+3225; 2,4,16,30,56,66,84), 2012-512-B (2⁵¹¹+111; 2,3,5,14,490), 2012-512 Test (511-bit,
+    random-looking; p−1 fully factored: 2,2,9,11,18,30,62,72,84,101,126 — no 255-bit factor; cannot be t = 512 output since
+    p < 2⁵¹¹). 2012-512-A (2⁵¹²−569): factorint timed out at 180 s → undecided (structured prime). XchA/XchB/2012-256-A/2012-512-C
+    are the same primes as A/C/A/512-A.'
+  commit: 8f0a762
+  wall_time_s: 900
+- id: p5-gost-cryptopro-c-x0-selection
+  kind: observation
+  phase: 5
+  target: gost-cryptopro-c-xchb-256-field-prime-p
+  target_capacity_bits: 16
+  best_reachable_tier: accounting-only
+  generator: gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true
+  slicing: 'c = 0x123 fixed; x0 = 0..65536; p = A′(x0, c, 256); orderings: smallest x0 with p ≡ 3 (mod 4); smallest x0 with
+    p ≡ 3 (mod 8)'
+  transforms: []
+  parameter_ranges: x0 ∈ [0, 2¹⁶]
+  search_bits: 1
+  search_bits_basis: log2(2 orderings considered)
+  era: as above
+  tags:
+  - exploratory
+  controls: null
+  source: phases/p5/selection_sweep.py x0; results/sweep_x0.json
+  provenance: repo
+  status: positive
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '32 766 / 65 537 outputs have p ≡ 3 (mod 4): first x0 = 2, 3, 6, 8, 10 (x0 = 0, 1 give p ≡ 1 mod 4). x0 = 3 is rank
+    2 of 32 766 under ''smallest x0 with p ≡ 3 mod 4'' (confirms the proposal''s caveat). Under ''smallest x0 with p ≡ 3 mod
+    8'' (x0 = 2 gives 7 mod 8) x0 = 3 is rank 1 of 16 430 — formed after seeing the target and not a GOST requirement: exploratory,
+    logged only.'
+  confirmation_test: prime-order-curve admissibility of x0 = 2's prime with a = p−3, b ≤ 32858 (not run; SEA)
+  commit: 8f0a762
+  wall_time_s: 755
+- id: p5-gost-cryptopro-c-c-selection
+  kind: observation
+  phase: 5
+  target: gost-cryptopro-c-xchb-256-field-prime-p
+  target_capacity_bits: 16
+  best_reachable_tier: accounting-only
+  generator: gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true
+  slicing: x0 = 3 fixed; c = 0..65536; p = A′(3, c, 256); orderings as the x0 sweep
+  transforms: []
+  parameter_ranges: c ∈ [0, 2¹⁶]
+  search_bits: 1
+  search_bits_basis: log2(2 orderings considered)
+  era: as above
+  tags:
+  - exploratory
+  controls: null
+  source: phases/p5/selection_sweep.py c; results/sweep_c.json
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'c = 0x123 = 291 is rank 136 of 32 696 (p ≡ 3 mod 4) and rank 65 of 16 390 (p ≡ 3 mod 8): not first under any ordering
+    tried. The increment remains a free ≈ 9-bit choice (a typical test constant).'
+  commit: 8f0a762
+  wall_time_s: 724
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: &id001 []
+  tags: &id002
+  - label-rule
+  controls: &id003
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f1-rerun
+  family: F1
+  rules: 0
+  search_bits: 0
+  search_bits_basis: the 8 F1 rules were charged by p1-f1-pilot; re-run here at no new cost (preregistration.yaml status spent-in-pilot);
+    cumulative Phase 1 count 174
+  parameter_ranges: 'F1 as itemised in preregistration.yaml: largest-prime-factor bit length of n−1, n+1, twist order, |t²−4p|
+    under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm), published-low / published-high — 8 rules'
+  era: 1997–98 era-computable auxiliary factorizations
+  source: PROPOSAL Phase 1 Step 3 (F1); phases/p1/families/results.json
+  supersedes: p1-f1-pilot
+  status: reproduced
+  result: 'Negative, reproducing the pilot. Best rule 13/21 (lpf(n+1) published-low; also lpf(|D|) published-high). Caveat:
+    with a 3 s alarm the factorization is incomplete (counted as +∞) for n−1 20/62, n+1 20/62, twist 15/62, |D| 23/62 candidates;
+    a larger effort could move the tables but not create a separator unless the incomplete cases align.'
+  wall_time_s: 191
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags: *id002
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f2-rerun
+  family: F2
+  rules: 0
+  search_bits: 0
+  search_bits_basis: the 26 F2 rules were charged by p1-f2-pilot (20 itemised + 6 unitemised in preregistration.yaml); re-run
+    at no new cost
+  parameter_ranges: 'n mod 3 (2 classes), n mod 4 (2), n mod 8 (4 classes: 7 subset rules), t mod 3 (3 classes: 3), t mod
+    4 (2), t mod 8 (4 classes: 7)'
+  era: the 1997–98 seed program itself
+  source: PROPOSAL Phase 1 Step 3 (F2); Appendix A lead L1; phases/p1/families/results.json
+  supersedes: p1-f2-pilot
+  status: reproduced
+  result: 'Negative, reproducing the pilot and Lead L1 exactly: t mod 8 ∈ {5,7} for 10/10 published and 4/11 skipped (rule
+    F2-t-mod-8-s2 complement, 17/21; published t mod 8 = {5:5, 7:5}, skipped {1:6, 3:1, 5:1, 7:3}). Binary-run constraint:
+    all four published binary candidates have t mod 8 = 3, so L1 as a universal rule would have skipped B-233/283/409/571
+    — falsified as a universal rule (caveat: trace parity structure differs in characteristic 2). No other F2 rule above 11/21
+    in its best orientation.'
+  wall_time_s: 191
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags: *id002
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f3-rerun
+  family: F3
+  rules: 0
+  search_bits: 0
+  search_bits_basis: the 9 F3 rules were charged by p1-f3-pilot; re-run at no new cost
+  parameter_ranges: kronecker(x³−3x+b, p) = +1 at x = ±1, ±2, ±3 (6 binary rules); b even, b < p/2, b a QR (3 rules); b =
+    program-convention root (principal root for p ≡ 3 mod 4, larger root on P-224)
+  era: the 1997–98 seed program itself
+  source: PROPOSAL Phase 1 Step 3 (F3); phases/p1/families/results.json
+  supersedes: p1-f3-pilot
+  status: reproduced
+  result: Negative, reproducing the pilot. Best 15/21 (χ at x = 1 and at x = −2). Root-convention rules ≤ 13/21.
+  wall_time_s: 191
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags: *id002
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f4-rerun
+  family: F4
+  rules: 0
+  search_bits: 0
+  search_bits_basis: the 8 F4 rules were charged by p1-f4-pilot; re-run at no new cost
+  parameter_ranges: ℓ ∈ {3,5,7,11,13,17,19,23} Elkies (kronecker(t²−4p, ℓ) ∈ {+1, 0}) vs Atkin — 8 binary rules; ℓ = 2 is
+    constant (D ≡ 5 mod 8 for every prime-order candidate)
+  era: 1997–98 SEA implementation
+  source: PROPOSAL Phase 1 Step 3 (F4); Appendix A lead L2; phases/p1/families/results.json
+  supersedes: p1-f4-pilot
+  status: reproduced
+  result: 'Negative, reproducing the pilot and Lead L2 exactly: ℓ = 11 Atkin for 6/10 published vs 1/11 skipped (16/21 in
+    the best orientation). Binary-run constraint: (D/11) = −1 for B-233 and B-283 but +1 for B-409 and B-571, so L2 as a universal
+    rule would have skipped two published binary curves. All other ℓ ≤ 13/21.'
+  wall_time_s: 191
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: rand48.drand48
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags: *id002
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f5-rerun
+  family: F5
+  rules: 0
+  search_bits: 0
+  search_bits_basis: the 6 F5 walks were charged by p1-f5-walks-pilot; re-run at no new cost
+  parameter_ranges: after each candidate with E ∈ {b exists, b missing} the program swallows m ∈ {1,2,3} further 20-byte blocks;
+    a candidate is published iff the walk lands on it (evaluate.py f5_visited over the full census b-exists sequence to index
+    8000)
+  era: the 1997–98 seed program itself
+  source: PROPOSAL Phase 1 Step 3 (F5); phases/p1/families/results.json
+  supersedes: p1-f5-walks-pilot
+  status: reproduced
+  result: 'Negative, reproducing the pilot: every walk fails to visit at least one published seed (best b-exists m=2, 15/21:
+    misses 3 published).'
+  wall_time_s: 191
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags: *id002
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f6-sea-cost-proxies
+  family: F6
+  rules: 6
+  search_bits: 2.58
+  search_bits_basis: log2(6) for the family; cumulative Phase 1 count after this wave 174 (log2 = 7.44)
+  parameter_ranges: least prime L with ∏(Elkies ℓ ≤ L) > 4√p; number of Atkin primes below L; log2 ∏ φ(r_ℓ) over Atkin ℓ ≤
+    L_mix (match-and-sort set size; r_ℓ = order of π/π̄ in F_{ℓ²}* from the trace) — each published-low / published-high
+  era: 1997–98 SEA implementation (Morain/Lercier-era code) — cost of point counting
+  source: PROPOSAL Phase 1 Step 3 (F6); phases/p1/families/results.json
+  status: negative
+  result: 'Negative. Best rule in Phase 1 so far: log2 match-and-sort published-high (θ = 41.07) 19/21 — published values
+    [28.5, 41.1, 42.8, 43.4, 45.4, 48.6, 51.8, 53.5, 72.9, 86.3], skipped [17.8, 29.2, 31.5, 32.7, 36.0, 36.9, 37.0, 38.2,
+    39.0, 41.0, 48.4]; Atkin-count published-high 18/21 (θ = 22); L_elkies published-high 17/21. Direction (published curves
+    are the SEA-harder ones) has no benign mechanism, and the raw feature scales with field size: on the binary curves it
+    accepts B-409/B-571 (60.2, 115.0) and rejects B-233/B-283 (35.0, 38.7) — fails the binary-run constraint. The size-normalised
+    variant (exploratory row p1-x1-match-sort-per-bit) is 15/21.'
+  wall_time_s: 191
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags: *id002
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f7-torsion-structure
+  family: F7
+  rules: 16
+  search_bits: 4.0
+  search_bits_basis: log2(16)
+  parameter_ranges: '(t mod 16) ≥ 8 (1); (t mod 9)//3 (3 classes: 3); distinct F_p-roots of ψ₃ ∈ {0,1,2,4} (7); ψ₄/ψ₂ pattern
+    [3,3] vs [6] (1); ψ₈/ψ₄ pattern {[3⁸],[6⁴],[12²]} (3); 3-volcano depth ⌊v₃(D)/2⌋ ≥ 1 (1); 2-volcano depth registered dead
+    (0 rules) — all computed with PARI elldivpol/factormod'
+  era: 1997–98 SEA implementation — 2-/3-power torsion handling
+  source: PROPOSAL Phase 1 Step 3 (F7); phases/p1/families/results.json
+  status: negative
+  result: 'Negative. Best (t mod 9)//3 ≠ 0, 16/21. Theory checks hold on all 62 candidates: D ≡ 5 mod 8 and 2-depth 0 (dead
+    feature, registered with 0 rules); ψ₄ ∈ {[6] 49, [3,3] 13}; ψ₈ ∈ {[12²] 49, [6⁴] 6, [3⁸] 7}, with [3,3] ⇔ {[3⁸],[6⁴]};
+    ψ₃ roots ∈ {0: 43, 1: 17, 4: 2}; 3-depth ≥ 1 for 6/62 (1/10 published, 0/11 skipped).'
+  wall_time_s: 191
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags: *id002
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f8-chunked-parallel-search
+  family: F8
+  rules: 60
+  search_bits: 5.91
+  search_bits_basis: log2(60)
+  parameter_ranges: L ∈ {500,1000,2000,2500,3000,5000} × W ∈ {2,3,4,8,16} × {each worker stops at its first hit, first k hits
+    by worker-local offset}; block j = (i−1)//L to worker j mod W, local time τ = (j//W)·L + (i−1) mod L + 1; quota k = curves
+    published by the run; acceptable set = viable candidates before and after the last published index (census to 8000; P-384
+    5500; P-521 1400)
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  source: PROPOSAL Phase 1 Step 3 (F8); phases/p1/families/results.json
+  status: negative
+  result: 'Negative. Best 15/21 (L=500, W=16). Only 2/60 models are fully determined by the census (L=1000 W=2 offset: 13/21;
+    L=500 W=3 offset: 9/21); the other 58 need candidates beyond it (up to index ≈ 10⁵ for L=5000, W=16). All 60 are nevertheless
+    falsified regardless of truncation: extending the census can only add candidates with smaller τ, i.e. remove predictions,
+    so a published candidate not predicted (FN) stays unpredicted — every model has FN ≥ 1 or a wrong prediction in a run
+    whose window is complete. Binary runs (enumeration to 1000): 50/60 would still publish the four published candidates;
+    the 10 L = 500 models would publish a later candidate instead.'
+  wall_time_s: 5
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags: *id002
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f9-seed-sha1-properties
+  family: F9
+  rules: 16
+  search_bits: 4.0
+  search_bits_basis: log2(16)
+  parameter_ranges: 'SEED bit 159, bit 0, ≥ 3 of 5 big-endian 32-bit words negative, a zero byte, odd popcount, bit 7 of the
+    last byte, SEED mod 3 (3 classes: 3 rules); c bit (l−2), c bit 0, c mod 3 (3 rules), odd popcount of c, the SHA-1 bit
+    A.3.3.2 clears (bit l−160s−1)'
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  source: PROPOSAL Phase 1 Step 3 (F9); phases/p1/families/results.json
+  status: negative
+  result: Negative. Best ≥ 3 negative words, 18/21 (published 8/10, skipped 1/11); SEED top bit 15/21; everything else ≤ 13/21.
+    The neg-words feature is identically false on the four binary seeds (lrand48 words have bit 31 = 0), so the binary constraint
+    neither supports nor falsifies it.
+  wall_time_s: 191
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags: *id002
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-f10-validator-checks
+  family: F10
+  rules: 12
+  search_bits: 3.58
+  search_bits_basis: log2(12)
+  parameter_ranges: 'FreeLIP recipe verified on the six X9.62 base points (ZRandom(seed, nbits=26), d discarded limbs, zrandomb(p)
+    draws; success iff x³−3x+b is 0 or a square): draws-until-success and first-draw-success for seed 20000 d=7, seed 20000
+    d=0, unseeded (7157891) d=7; seed-increment model 20000+k one draw each; first-draw success on the other-root curve —
+    12 rules'
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  source: PROPOSAL Phase 1 Step 3 (F10); phases/p1/families/results.json
+  status: negative
+  result: 'Negative, noise level: best 13/21. First-draw success with seed 20000, 7 discards: 4/10 published, 5/11 skipped.
+    Caveat: the six real base points used six different seeds (20000, 20420, 20507, 20509, 20512, 20517), so a fixed-seed
+    validator is era-weak; a per-curve free seed is inadmissible (per-run capacity 12.1 bits) and was not tested.'
+  wall_time_s: 191
+- kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published
+    / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: *id001
+  tags:
+  - label-rule
+  - exploratory
+  controls: *id003
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-x1-match-sort-per-bit
+  family: F6
+  rules: 2
+  search_bits: 1.0
+  search_bits_basis: 'log2(2); exploratory, charged: cumulative 176'
+  parameter_ranges: log2(match-and-sort set size) / bitlen(field), published-low / published-high
+  era: as p1-f6-sea-cost-proxies
+  source: phases/p1/families/results.json (exploratory section)
+  status: noise
+  result: Formed after seeing that the best F6 rule scales with field size. 15/21 at best; 3/4 on the binary curves. Never
+    promoted.
+  wall_time_s: 1
+- kind: observation
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: the pilot leads L1 (t mod 8 ∈ {5,7}) and L2 (Kronecker(D/11) = −1) evaluated on the four published binary candidates
+    (phases/p1/binary/results.jsonl; features_binary.jsonl)
+  transforms: []
+  tags:
+  - label-rule
+  controls: null
+  provenance: repo
+  commit: b807262
+  match_bits: null
+  margin: null
+  tier: n/a
+  id: p1-leads-l1-l2-binary-check
+  parameter_ranges: none (the two rules as registered)
+  search_bits: 0
+  search_bits_basis: confirmation test of existing leads; no new hypothesis
+  era: as the leads
+  source: PROPOSAL Phase 1 Step 2 ("new labels for any rule expressible on binary curves"); phases/p1/families/results.json
+  status: negative
+  result: 'Both leads fail the binary-run constraint: all four published binary curves have t mod 8 = 3 (L1 would have skipped
+    all four); (D/11) = −1 for B-233/B-283 but +1 for B-409/B-571 (L2 would have skipped two). As universal rules both are
+    falsified; as prime-field-only rules they remain the 17/21 and 16/21 partials of the pilot, below any reportable margin.'
+  wall_time_s: 1
+- id: p1-mech-m1-prime-only-steps
+  kind: observation
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom (MR bases only)
+  generator_verified: true
+  slicing: M1a D.1.4 square root; M1b A.2.2 near-primality; M1c Miller-Rabin with FreeLIP zcomposite/zmcomposite random bases
+    (lip.c port); M1d sign of t
+  transforms: []
+  parameter_ranges: none fitted; M1d is the one continuous feature sign(t) (2 rules)
+  search_bits: 1
+  search_bits_basis: M1a-c analytic (0); M1d 2 rules
+  era: X9.62 D.1.4 / A.2.2 / A.2.1 as drafted; FreeLIP 1.1 zprobprime, 1997
+  tags: []
+  controls: null
+  source: phases/p1/mechanism/preregistration.yaml M1a-M1d; results.json; lip.c sha256 46dc2047…206d (FreeLIP 1.1)
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'M1a: D.1.4 Alg. 1 is deterministic for the five p = 3 mod 4 runs (18/21 labels); only P-224 (3 skipped, 1 published)
+    has the randomised Lucas branch — cannot reproduce (i). M1b: all 21 n pass A.2.2 with h = 1. M1c: FreeLIP''s strong-pseudoprime
+    test never rejects a prime (0 false composites in 21 x 1000 random-base rounds; composites detected); it consumes exactly
+    T draws on a prime — zprobprime(n,7), zprime(n,7,0), zprime(n,8,2) each 7 draws, matching the 7 discarded draws before
+    the first zrandomb(p) in the six base-point seeds; zprobprime(n,50) would consume 50. MR is a draw consumer, not a filter.
+    M1d: published t>0:9 / t<0:1, skipped 8/3 — sign of t does not separate (prime239v2 has t<0); binary published curves
+    two of each sign.'
+  commit: 00f5dd8
+  wall_time_s: 60
+- id: p1-mech-m2a-freelip-structured-seeds
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: 'A.3.1 with ONE random x per candidate reaching the point step: D_pre single draws (MR bases), then x = zrandomb(p)
+    (len(p)+1 limbs, NBITS 26) mod p; kept iff x^3-3x+b is a QR or 0; binary analogue x = zrandomb(2^m), kept iff Tr(x + a
+    + b x^-2) = 0 (D.1.6)'
+  transforms: []
+  parameter_ranges: seed in {unseeded 7157891, zrstarts(t), zrstarts(t//2), 0, 1, 20000} x D_pre in {0,7,50} x scope in {viable-only,
+    all prime-order incl. the 17 length-excluded}
+  search_bits: 5.17
+  search_bits_basis: log2 36
+  era: FreeLIP 1.1 SINGLE_MUL build (NBITS 26 forced by the six base points), one process per run, 1997-98
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: 'phases/p1/mechanism/preregistration.yaml M2a; results.json (planted control shared with M2b: same pipeline, 100/100)'
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 0 of 36 hypotheses reproduce the 21 labels; best agreement 14/21; null 0/1000 at 21/21 and 25/25. No second artefact
+    exists for this model (the x drawn in the generation run was never published; the six base points are a separate pass
+    with explicit seeds 20000..20517).
+  commit: 00f5dd8
+  wall_time_s: 53
+- id: p1-mech-m2b-freelip-seed-sweep
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: as p1-mech-m2a-freelip-structured-seeds
+  transforms: []
+  parameter_ranges: zrstarts(s), s = 0..65535 x D_pre {0,7,50} x scope {viable, allprime}
+  search_bits: 18.58
+  search_bits_basis: log2(65536 x 3 x 2) = log2 393216
+  era: as M2a; seed-as-small-integer reading of the base-point seeds
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 200
+  source: phases/p1/mechanism/preregistration.yaml M2b; results.json
+  provenance: repo
+  status: not-tested
+  match_bits: null
+  margin: null
+  tier: noise
+  result: '393,216 hypotheses; exactly one reproduces the 21 labels (s = 11031, D_pre 7, viable scope; chance expectation
+    0.19) and it passes only 2/4 binary runs, so 0 hits at the declared 25/25 threshold. Null control as predicted in the
+    pre-registration: 200 chance hits at 21/21 over 1000 random 10-of-21 patterns (expected 187.5) and 15 at 25/25 (expected
+    11.7) — the sweep is wider than the label capacity and cannot be a test (rule 8); it stands as the enumerated negative
+    space. Agreement histogram peaks at 10-11/21; max 21 once, 20 five times.'
+  commit: 00f5dd8
+  wall_time_s: 126
+- id: p1-mech-m2c-second-rand48-stream
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: rand48.srand48+drand48/lrand48
+  generator_verified: true
+  slicing: x = ceil(bits/8) bytes of (int)(drand48()*256) big-endian mod p, or ceil(bits/31) lrand48() words; binary low m
+    bits; one x per candidate; kept iff a point exists
+  transforms:
+  - t + delta
+  - t//2 + delta (halved clock)
+  parameter_ranges: delta in -300..300 x {clock, halved} x {bytes, words} x scope {viable, allprime} = 4808
+  search_bits: 12.23
+  search_bits_basis: log2 4808
+  era: a C program seeding a second srand48 from the same clock, 1997-98
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: preregistration.yaml M2c; results.json; results_supplement.json (25/25 null); controls.json
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '0 hits at 21/21 (best 18/21) and at the declared 25/25. Null: 0/1000 at 25/25; at 21/21 the null gives 2 chance
+    hits (expected 2.3), so the 21/21 threshold alone would be ''not tested'' at this breadth. The ''65536-period reseeding''
+    reading (srand48(t) re-issued before each check, so x is the stream head for every candidate) is M2d x_source stream_head:
+    8/21.'
+  commit: 00f5dd8
+  wall_time_s: 3
+- id: p1-mech-m2d-deterministic-x
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: x in {SEED, c, b, SHA-1(SEED), stream head} mod p; binary x in {seed, b_pb, b_nb}
+  transforms: []
+  parameter_ranges: 5 fixed sources
+  search_bits: 2.32
+  search_bits_basis: log2 5
+  era: a validator reusing seed-derived values as the test point, 1997-98
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: preregistration.yaml M2d; results.json; controls.json
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'agreement seed 11, c 9, b 10, sha1 10, stream head 8 of 21; binary: x = seed 3/4, x = b_pb 2/4, x = b_nb 2/4. Negative.'
+  commit: 00f5dd8
+  wall_time_s: 1
+- id: p1-mech-m3-sea-cost-features
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'features from t and q only (D = t^2 - 4q; ell Elkies iff Kronecker(D, ell) >= 0): L_E = least L with 2 prod(Elkies
+    ell <= L) > 4 sqrt q; L_S the same over all odd primes; A = #Atkin <= L_S; M = sum over Atkin ell <= L_S of log2 #{t''
+    mod ell with the same Frobenius order in PGL2(F_ell)} (exact match-and-sort size)'
+  transforms: []
+  parameter_ranges: three continuous features, threshold at the 10/11 boundary in either direction
+  family: F6
+  rules: 6
+  search_bits: 2.58
+  search_bits_basis: log2 6
+  era: Elkies-only or match-and-sort SEA (Lercier-Morain 1995, Mueller 1995, LiDIA ECO), 1995-98
+  tags:
+  - label-rule
+  controls: null
+  source: preregistration.yaml M3a, M3b; results.json M3-sea-failure-modes
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'No threshold separates. L_E published 239,191,191,167,191,173,401,191,389,257 vs skipped 179,149,167,157,149,149,157,211,139,179,233
+    (best 17/21); A best 16/21; M published 27.5-81.3 bits vs skipped 16.8-47.4 (best 18/21). In every feature the PUBLISHED
+    curves are the harder ones to count — the same direction as pilot lead L2 (ell = 11 Atkin among published) and not what
+    an abort-on-hard mechanism predicts. Binary curves: L_E 179/197/269/457, M 30/39/60/102 bits (informational). Controls:
+    deterministic label rule (no planted/null applicable); contingency reported in full.'
+  commit: 00f5dd8
+  wall_time_s: 5
+- id: p1-mech-m3c-f4-reproduction
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'Elkies/Atkin type of ell in {3,5,7,11,13,17,19,23} from the trace (Kronecker(t^2-4p, ell)); rule: kept iff Atkin
+    (and the reverse)'
+  transforms: []
+  parameter_ranges: 8 primes x 2 directions
+  family: F4
+  rules: 16
+  search_bits: 4
+  search_bits_basis: log2 16 (the pilot charged 8; conservative count here)
+  era: any SEA implementation 1995-98 (eigenvalue sign error at one ell)
+  tags:
+  - label-rule
+  controls: null
+  source: preregistration.yaml M3c; results.json M3c
+  provenance: repo
+  status: reproduced
+  supersedes: p1-f4-pilot
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'No ell separates; best 16/21 at ell = 11 with published Elkies 4 / Atkin 6 and skipped Elkies 10 / Atkin 1 — exactly
+    the pilot''s L2 numbers (Kronecker(D/11) = -1 for 6/10 published vs 1/11 skipped), so p1-f4-pilot and p1-lead-l2-kronecker-11
+    are reproduced in-repo. Binary types at each ell recorded (e.g. ell = 11: B-233 Atkin, B-283 Atkin, B-409 Elkies, B-571
+    Elkies).'
+  commit: 00f5dd8
+  wall_time_s: 2
+- id: p1-mech-m3e-lidia-eco-abort
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'LiDIA eco_prime::compute_group_order stopping rule transcribed from the fetched source: 2-part modulus 2^k exact;
+    odd primes ell <= L_avail in order, Elkies exact, Atkin candidate sets; stop when M3 x (Atkin moduli needed) >= 4 sqrt
+    q with < 9,000,000 combinations; fail if primes run out'
+  transforms: []
+  parameter_ranges: L_avail in {101,151,197,251,293} x k in {1,2,3,4} x cap 9e6
+  search_bits: 4.32
+  search_bits_basis: log2 20
+  era: LiDIA ECO (Mueller/Maurer; fetched tree dated 1994-2001; the 1997 modular-polynomial table size unknown)
+  tags:
+  - exploratory
+  - label-rule
+  controls: null
+  source: preregistration_supplement.yaml M3e; results_supplement.json; LiDIA tarball sha256 3c3322a3…1876 (mkoeppe/LiDIA
+    master, fetched 2026-12-25)
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '0 of 20 parameter choices reproduce the labels (best 10/21). With the fetched table (ell <= 293, cap 9e6) every
+    candidate at <= 384 bits counts and the rule REJECTS the published P-521 candidate 1136 (and B-571): whatever counted
+    P-521 in 1997 had a larger prime table or a looser cap. Smaller tables (101, 151) reject many published curves. Formed
+    after reading the source, not the labels; tagged exploratory.'
+  commit: 00f5dd8
+  wall_time_s: 70
+- id: p1-mech-m4-parallel-jobs
+  kind: hypothesis
+  phase: 1
+  target:
+  - phase1-labels
+  - phase1-binary-first-acceptable
+  target_capacity_bits: 22.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: K workers scan index sets (interleaved i mod K, or contiguous blocks of L round-robin); worker rule stop/continue;
+    main program publishes the first Q reports by index or by scan time; consistent iff the published set is predicted for
+    all six prime runs
+  transforms: []
+  parameter_ranges: 'K 1..16; L in {100,200,250,500,1000,1500,2000,2500,3000,4000,5000,8000}; 2 assignments; 2 worker rules;
+    2 selections = 832 models (pre-registration said 1,600: arithmetic slip; charged at 1,600)'
+  family: F8
+  rules: 60
+  search_bits: 10.64
+  search_bits_basis: log2 1600 (actual enumeration 832 = 9.7 bits); contains F8's 60 rules (W in {2,3,4,8,16}, L in {500..5000})
+    — charge F8 once
+  era: K workstation jobs over disjoint index ranges with a quota stop, 1997-98
+  tags:
+  - label-rule
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 11
+  source: preregistration.yaml M4; results.json M4-parallel-jobs
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '0 of 832 models consistent with all six runs; the F8 subset: 0 of 60. prime239 alone excludes every model (its
+    first acceptable candidate, 36, is always the first report under any assignment and selection yet was skipped); prime192
+    leaves 28, P-256 118, P-224 22, P-521/P-384 all 832. Binary check vacuous (one acceptable per run). Null: 11 of 1000 random
+    label assignments admit some model, so the test discriminates.'
+  commit: 00f5dd8
+  wall_time_s: 2
+- id: p1-mech-m3d-period-software
+  kind: provenance
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: n/a
+  transforms: []
+  parameter_ranges: n/a
+  search_bits: 0
+  search_bits_basis: documentary
+  era: 1995-98 point-counting software
+  tags: []
+  controls: null
+  source: research/mechanism.md §M3d
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Obtainable: LiDIA with ECO (mkoeppe/LiDIA master tarball sha256 3c3322a3…1876, 2001-06 tree; 61 modular-polynomial
+    files to ell = 293; MAX_NOF_TRACES 9e6; EC_domain_parameters_P1363 early-abort generator). Not obtainable: ECPP V3.4.1
+    (page reachable, no download), Lercier''s F_2^n code (connection reset), PARI OLD (connection reset; no SEA in 1.39 anyway),
+    SIMATH (404); NTL/KASH only current versions. X9.62 A.3.2 Note 5 cites Lercier [24] and Lercier-Morain [25] for random-curve
+    generation; binary counts by a different program remain the natural explanation of (ii). LiDIA not built (time box).'
+  commit: 00f5dd8
+  wall_time_s: null
+- id: p1-mech-m5-m6-editorial-and-numbering
+  kind: observation
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: M5 editorial choice (untestable here); M6 numbering key of prime192v1-3 / prime239v1-3 among {stream index, n,
+    b, SEED, c, t, |t|}
+  transforms: []
+  parameter_ranges: 7 keys x 2 directions x 2 runs
+  search_bits: 2.81
+  search_bits_basis: log2 7
+  era: X9.62 editor, 1997-98
+  tags: []
+  controls: null
+  source: preregistration.yaml M5, M6; results.json M6
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'M6: prime239 is numbered by stream index (2185 < 2320 < 3048; also by decreasing b); prime192 (139, 6013, 5228)
+    is numbered by increasing SEED value only; no key orders both runs (chance of some key fitting a 3-item run is high: ~1/3
+    per key). M5: untestable from the data; deciding evidence is Step 6 — an X9.62 or P1363 draft or X9F1 minute listing more
+    than ten curves from these streams, or the 1997-11-17 draft''s curve list (Appendix D).'
+  commit: 00f5dd8
+  wall_time_s: 1
+- id: p5-gost2-rfc4357-x0c-d-small-seed-sweep
+  kind: hypothesis
+  phase: 5
+  target:
+  - gost-94-rfc4357-cryptopro-x0c-pairs
+  - gost-94-rfc4357-cryptopro-x0c-stream14
+  - gost-94-rfc4357-cryptopro-x0-stream
+  - gost-94-rfc4357-cryptopro-c-stream
+  - gost-94-rfc4357-cryptopro-d-values
+  - gost-2001-test-curve-b
+  - gost-cryptopro-b-256-b
+  - gost-tc26-2012-512-a-b
+  - gost-tc26-2012-512-b-b
+  - gost-tc26-2012-256-a-b
+  - gost-tc26-2012-512-c-b
+  target_capacity_bits: 64
+  best_reachable_tier: B
+  generator:
+  - rand48.lrand48
+  - rand48.mrand48
+  - rand48.drand48-byte
+  - java.util.Random.next32
+  - rand.ansi_c
+  - rand.bsd43
+  - rand.msvc
+  - rand.borland
+  - rand.borland_lrand
+  - delphi.Random
+  - lcg.vax
+  - lcg.minstd0
+  - lcg.minstd
+  - lcg.randu
+  - pari23.rand31
+  - lcg.borosh13
+  - gost9410-94.lcg16
+  - gost9410-94.lcg32
+  - mt19937.2002
+  - mt19937.1998
+  - mt19937.1999
+  - cpython.random
+  - bsd_random.type3-glibc2
+  - bsd_random.type3-bsd
+  generator_verified: true
+  slicing: 'stage S of preregistration.yaml: seeds 0..65535 × positions 0..65535 per class; rolling 64-bit window of consecutive
+    fields (2×32 / 4×16 / 8×8 bits) looked up in a hash table of every 64-bit window of every target at every byte offset,
+    both field endiannesses, both word orders; a hit is extended over the rest of the target'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: seed ∈ [0, 2^16), position ∈ [0, 2^16), 28 stream classes, 5420 (target, layout, offset) windows over
+    the 22 real targets; GOST LCG increments fixed to {0x123, 1, 0}
+  search_bits: 49.2
+  search_bits_basis: log2(28 classes) + 16 (seeds) + 16 (positions) + log2(5420 windows) = 4.8 + 32 + 12.4
+  era: 'CryptoPro 2001–2005 (RFC 4357 Jan 2006): Windows/Borland/Delphi, Unix libc, MT19937, PARI ≤ 2.3; RANDU/Borosh tagged
+    implausible'
+  tags:
+  - implausible
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/siblings/sweep.py run-S; results/stageS_part{1,2}.jsonl; results.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -49.2
+  tier: noise
+  result: 0 hits on any real target at the 64-bit-window threshold (expected false hits ≈ 2^(49.2−64) = 2^-15). All 100 planted
+    (class, seed, position, layout) windows found by the identical loop; 0 of 1000 random 8-byte windows hit. Wall 631 s +
+    894 s (2 processes, shared 4-core host).
+  commit: 929b0f0
+  wall_time_s: 1525
+- id: p5-gost2-rfc4357-x0c-d-default-streams
+  kind: hypothesis
+  phase: 5
+  target:
+  - gost-94-rfc4357-cryptopro-x0c-pairs
+  - gost-94-rfc4357-cryptopro-x0c-stream14
+  - gost-94-rfc4357-cryptopro-x0-stream
+  - gost-94-rfc4357-cryptopro-c-stream
+  - gost-94-rfc4357-cryptopro-d-values
+  - gost-2001-test-curve-b
+  - gost-cryptopro-b-256-b
+  - gost-tc26-2012-512-a-b
+  - gost-tc26-2012-512-b-b
+  - gost-tc26-2012-256-a-b
+  - gost-tc26-2012-512-c-b
+  target_capacity_bits: 64
+  best_reachable_tier: B
+  generator: rand48 unseeded SysV 0x1234ABCD330E and glibc 0 (lrand48/mrand48/byte); rand() rows at 1; delphi.Random at 0
+    (32/16/8-bit); vax/minstd0/minstd/randu/pari23/borosh at 1; mt19937 4357 (1998, 1999) and 5489 (2002); random() srandom(1)
+    glibc2 and bsd
+  generator_verified: true
+  slicing: 'stage D: each documented unseeded stream walked to position 2^24; same window table as stage S'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: 25 streams × 2^24 positions × 5420 windows
+  search_bits: 41.0
+  search_bits_basis: log2(25) + 24 + log2(5420) = 4.6 + 24 + 12.4
+  era: as above (the 'forgot to seed' class)
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/siblings/sweep.py run-D; results/stageD.jsonl
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -41.0
+  tier: noise
+  result: 0 real-target hits; 100/100 planted default-stream windows (positions < 2^16, built from the Python ports) found;
+    0/1000 null. 2 s.
+  commit: 929b0f0
+  wall_time_s: 2
+- id: p5-gost2-rfc4357-x0c-d-window-consistency
+  kind: hypothesis
+  phase: 5
+  target:
+  - gost-94-rfc4357-cryptopro-x0c-stream14
+  - gost-94-rfc4357-cryptopro-x0-stream
+  - gost-94-rfc4357-cryptopro-c-stream
+  - gost-94-rfc4357-cryptopro-d-values
+  - gost-2001-test-curve-b
+  - gost-cryptopro-b-256-b
+  - gost-tc26-2012-512-a-b
+  - gost-tc26-2012-512-b-b
+  - gost-tc26-2012-256-a-b
+  - gost-tc26-2012-512-c-b
+  target_capacity_bits: 224
+  best_reachable_tier: A
+  generator: rand48.lrand48; rand48.mrand48; rand48.drand48-byte; rand.ansi_c; rand.bsd43; rand.msvc; rand.borland; rand.borland_lrand;
+    delphi.Random (32/16/8); lcg.vax; lcg.minstd0; lcg.minstd; lcg.randu; pari23.rand31; lcg.borosh13; gost9410-94.lcg16 (c
+    = 0x123 and any c); gost9410-94.lcg32 (c in {0x123, 1, 0} and any c)
+  generator_verified: true
+  slicing: 'stage F: any state. For every byte offset, field width 8/16/32, endianness and word order: the hidden state bits
+    of the first field are recovered (sorted-table solver ≤ 24 hidden bits in C; lattice via solvers/fingerprint.py for the
+    40-hidden-bit drand48 byte window; algebraic c = w1 − a·w0 for the GOST LCGs) and every later field must be the next output.
+    Threshold: ≥ 64 target bits beyond the first field; pairs (64 bits) cannot reach it and are not scanned here.'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: 'whole state space of each generator (≤ 2^48); 38 516 (generator, layout, offset) tests over the 14 targets
+    ≥ 12 bytes (C); 1012 lattice tests (byte window, 10-byte lattice at every byte start, both orders); GOST any-c: 3856 word-sequence
+    starts'
+  search_bits: 63.2
+  search_bits_basis: '48-bit rows: 48 + log2(38 516) = 63.2; 32-bit rows: 32 + 15.2 = 47.2; drand48 byte lattice: 48 + log2(1012
+    byte-aligned starts × 2 orders) = 58.0; GOST any-c: 32 + log2(3856) = 43.9'
+  era: as above
+  tags: []
+  controls:
+    planted_trials: 2000
+    planted_recovered: 2000
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/siblings/sweep.py run-F / run-py; results/stageF.jsonl; results/py_stage.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -63.2
+  tier: noise
+  result: '0 hits on any real target at the threshold for all 20 C window classes (38 516 tests), for the drand48 byte lattice
+    path (0 hits; controls planted 100/100, null 0/1000) and for the GOST any-increment test (0 hits; controls planted 100/100,
+    null 0/1000). Planted: 100 per C class (2000 targets of 56 bytes, random state, random layout and byte offset) — 2000
+    recovered; null 1000 random 56-byte strings — 0 hits.'
+  commit: 929b0f0
+  wall_time_s: 836
+- id: p5-gost2-rfc4357-x0c-chain-continuation
+  kind: hypothesis
+  phase: 5
+  target: gost-94-rfc4357-cryptopro-x0c-pairs
+  target_capacity_bits: 32
+  best_reachable_tier: C
+  generator: gost9410-94.procedure-b-prime.lcg32
+  generator_verified: true
+  slicing: 'is a set''s x0 or c the 32-bit LCG state left after generating another CryptoPro set (final y0 of Procedure B′,
+    regenerated bit-exactly: p and q of all seven sets reproduced), or the first LCG output of another set''s (x0, c)?'
+  transforms: []
+  parameter_ranges: 7 sets × 2 candidate states vs the 14 published words
+  search_bits: 7.6
+  search_bits_basis: log2(7 × 2 × 14)
+  era: 'CryptoPro 2001–2005: one tool generating the sets in sequence'
+  tags: []
+  controls:
+    planted_trials: null
+    planted_recovered: null
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/siblings/sweep.py run-py (chain_continuation); results/py_stage.json
+  provenance: repo
+  status: not-tested
+  match_bits: 0
+  margin: -7.6
+  tier: noise
+  result: 'No equality: none of the seven final Procedure-B′ LCG states (0xabc1caa1, 0x77cf316f, 0x91915a28, 0x4b4c1aa9, 0x04737520,
+    0xf547bbf0, 0x48cb266c) nor the seven first LCG outputs equals any published x0 or c of another set (exact 32-bit equality
+    test; a hit would have been a Tier C lead with margin 24.4). Also recorded: the seven sets'' final LCG states and first
+    outputs (py_stage.json).'
+  commit: 929b0f0
+  wall_time_s: 60
+  notes: '
+
+    LEAD: planted-control fields were not recorded for this stage; status set to not-tested per CLAUDE.md rule 8 (the builder
+    reported null 0/1000 only).'
+- id: p5-gost2-cryptopro-a-b166-selection
+  kind: observation
+  phase: 5
+  target: gost-cryptopro-a-256
+  target_capacity_bits: 8
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'ordering O1: smallest b ≥ 1 with prime group order for p = 2^256 − 617, a = p − 3 (early-abort SEA, PARI ellsea(E,
+    1), every b in 1..166)'
+  transforms: []
+  parameter_ranges: b ∈ [1, 166]
+  search_bits: 0
+  search_bits_basis: one pre-declared ordering (DiSSECT's), re-verified
+  era: CryptoPro 2001
+  tags: []
+  controls: null
+  source: phases/p5/siblings/sea_b166.py; results/sea_b166_part{1,2}.json; prior_art dissect-2022
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'b = 166 is rank 1 of 1: the only b in [1, 166] with prime order (155 aborted on a small factor, 9 composite full
+    orders, 1 singular (b = 2 gives 4a³+27b² ≡ 0), 1 prime). DiSSECT''s ''smallest b with prime order'' reproduced; residual
+    entropy of the choice: 0 bits under O1. 20 s wall (2 processes).'
+  commit: 929b0f0
+  wall_time_s: 20
+- id: p5-gost2-cryptopro-c-b32858-selection
+  kind: observation
+  phase: 5
+  target: gost-cryptopro-c-xchb-256-field-prime-p
+  target_capacity_bits: 15
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: 'ordering O1: smallest b with prime group order for the CryptoPro-C prime, a = p − 3 (early-abort SEA over b =
+    1..32858; the confirmation test named in preregistration.yaml); O2: hex/ASCII/date readings of 0x805A'
+  transforms: []
+  parameter_ranges: b ∈ [1, 32858]
+  search_bits: 1
+  search_bits_basis: log2(2 orderings)
+  era: CryptoPro 2001–2005
+  tags: []
+  controls: null
+  source: phases/p5/siblings/sea_b32858.py; results/sea_b32858_part{1,2}.json; prior_art dissect-2022
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'b = 32858 is rank 80 of 80 under O1: the early-abort SEA over b = 1..32858 (31 170 aborted on a small factor, 1
+    607 composite full orders, 1 singular, 80 prime orders) finds exactly 79 smaller b with prime group order (first: 649,
+    759, 824, 827, 862, 871, 2532, …; last below: 31592) and the order at b = 32858 equals the published q. DiSSECT''s ''80th
+    admissible b'' reproduced; the choice is NOT canonical under O1 (≈ 6.3 bits of residual choice among the 80) and has no
+    hex/ASCII/date reading (O2). Confirmation test of preregistration.yaml executed.'
+  commit: 929b0f0
+  wall_time_s: 2305
+- id: p5-gost2-structured-choice-accounting
+  kind: observation
+  phase: 5
+  target:
+  - gost-cryptopro-c-xchb-256-field-prime-p
+  - gost-cryptopro-a-256
+  - gost-512-paramseta-G
+  target_capacity_bits: 10
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: pre-declared orderings (preregistration.yaml T3_accounting) for c = 0x123, x0 = 3, p = 2^256 − 617, x = 3 (512-A
+    base point)
+  transforms: []
+  parameter_ranges: 'c: 6 orderings; x0: 3; p: 2; x: 2'
+  search_bits: 2.6
+  search_bits_basis: log2(6) for c; log2(3), log2(2), log2(2) for the others
+  era: CryptoPro 2001–2005; TC26 2012
+  tags:
+  - exploratory
+  controls: null
+  source: phases/p5/siblings/sweep.py run-py (t3); results/py_stage.json; phases/p5/results/sweep_{x0,c}.json
+  provenance: repo
+  status: positive
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'c = 0x123: rank 1 under none of 6 orderings (mod-4: 136 of 32696; mod-8: 65 of 16390; hex-run 0x1,0x12,0x123,…:
+    3 of 6; integers: 291; not ASCII; date ambiguous) — the 9-bit choice is unexplained. x0 = 3: rank 2 of 32766 (mod 4),
+    rank 2 under ''smallest ≥ 2''. p = 2^256 − 617: 5th prime below 2^256 (3rd with p ≡ 3 mod 4). x = 3 for 512-paramSetA:
+    rank 2 of 2 under both orderings (x = 1 has a square RHS and a point of order q: ''x = 1 is valid'' confirmed by PARI
+    ellmul). b = 166 and b = 32858: see the two dedicated rows (rank 1 of 1; rank 80 of 80).'
+  commit: 929b0f0
+  wall_time_s: 30
+  notes: '
+
+    LEAD: tag ''exploratory-members'' normalised to ''exploratory'' (schema enum); the members listed in results.json are
+    each exploratory.'
+- id: p5-gost2-tc26-edwards-seeds-fingerprint
+  kind: hypothesis
+  phase: 5
+  target: tc26-twisted-edwards-seeds
+  target_capacity_bits: 768
+  best_reachable_tier: A
+  generator: as p5-gost2-rfc4357-x0c-d-small-seed-sweep / -default-streams / -window-consistency
+  generator_verified: true
+  slicing: the two 96-byte seeds as targets of stages S, D and F (preregistration.yaml T2)
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: as the three rows above
+  search_bits: null
+  search_bits_basis: not run
+  era: TC26 2012–2018
+  tags: []
+  controls: null
+  source: phases/p5/siblings/README.md 'T2'
+  provenance: repo
+  status: registered
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'NOT RUN: the seeds are not in the repository (gost_ec_params.json / research/gost.md carry none) and the primary
+    sources (mathnet.ru paper, tc26.ru R 1323565.1.024-2019) are unreachable from this environment (2026-12-25; also tried
+    ctcrypt.ru, ru.wikipedia, Semantic Scholar, GitHub code search). The pipeline runs them unchanged once a seed file with
+    provenance is added.'
+  commit: 929b0f0
+  wall_time_s: null
+- id: p2-ysign-rules-six
+  kind: hypothesis
+  phase: 2
+  target: freelip-base-points-x6-y-sign
+  target_capacity_bits: 6
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: sign bit s_i = [published Gy == alpha^((p+1)/4)] for the six FreeLIP points; rules predict y bit-exactly from (a)
+    deterministic root conventions (canonical, negative, smaller, larger, even, odd, X9.62 D.1.4 Algorithm 3 Lucas with P
+    = 1,2,3,...), (b) Algorithm 3 with P = zrandomb(p) or zrandom(RADIX) drawn after x, (c) 13 single bits (state low bit
+    / limb top bit at draws 1, 7, 8 and the draw after x; x, x_raw, k, seed, c parity) x 4 mappings (canonical iff bit, y
+    parity := bit, both polarities)
+  transforms: []
+  parameter_ranges: 61 rules fixed in preregistration.yaml task_a (9 deterministic/Lucas + 13 x 4 bit-keyed)
+  search_bits: 5.93
+  search_bits_basis: log2 61
+  era: FreeLIP 1.1 SINGLE_MUL (NBITS 26), the May-1997 base-point pass; X9.62 draft D.1.4 / D.3.1
+  tags:
+  - exploratory
+  controls:
+    planted_trials: 61
+    planted_recovered: 61
+    null_trials: 1000
+    null_hits: 604
+  source: phases/p2/basepoints/preregistration.yaml task_a; results.json['task_a']; PROPOSAL Phase 2b y-sign bullet; lip.c
+    zsqrtmod (sha256 46dc2047…206d)
+  provenance: repo
+  status: noise
+  match_bits: 6
+  margin: 0.07
+  tier: noise
+  result: '2 of 61 rules reach 6/6: f10-m1 (canonical iff seed even — the pilot lead, reproduced) and f5-m1 (canonical iff
+    the low bit of the zseed state at draw 7 is 0; coincides with seed parity on these six seeds). Histogram 0:2 1:4 2:11
+    3:26 4:11 5:5 6:2. Null: 604/1000 random sign vectors have >= 1 rule at 6/6 — the family saturates a 6-bit target, so
+    a survivor is the chance expectation; margin 0.07 bits. Deterministic conventions: canonical 3/6 (FreeLIP zsqrtmod would
+    give 6/6 if used unchanged — it was not), negative 3/6, smaller 4/6, Lucas first-P 5/6, Lucas with stream P 3/6. No confirmation
+    artefact exists (the NIST four have no FreeLIP stream); the lead stays a logged observation, never a rule.'
+  commit: 57cf9e5
+  wall_time_s: 2
+  confirmation_test: 'none available: both survivors key on the FreeLIP stream/seed of a point, and no later point is a FreeLIP
+    output (p2-freelip-seeded-sweep-nist-xg, p2-freelip-state-xg-*)'
+- id: p2-ysign-nist-consistency
+  kind: observation
+  phase: 2
+  target:
+  - p224-base-point-y-sign
+  - p256-base-point-y-sign
+  - p384-base-point-y-sign
+  - p521-base-point-y-sign
+  target_capacity_bits: 4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: stream-free rules D1-D7 and the x-parity mappings applied to the published (Gx, Gy) of P-224/256/384/521; for P-224
+    (p = 1 mod 8) the FreeLIP root is the zsqrtmod Tonelli-Shanks output (smallest prime non-residue)
+  transforms: []
+  parameter_ranges: 11 stream-free rules (D1-D7, f7-m1..m4), fixed before evaluation
+  search_bits: 3.46
+  search_bits_basis: log2 11
+  era: as p2-ysign-rules-six
+  tags: []
+  controls: null
+  source: phases/p2/basepoints/results.json['task_a']['nist_consistency']
+  provenance: repo
+  status: noise
+  match_bits: 4
+  margin: 0.54
+  tier: noise
+  result: 'P-256, P-384, P-521: published y is alpha^((p+1)/4) (D1 3/3; the pilot''s 3/3 reproduced). P-224: published y is
+    NOT FreeLIP zsqrtmod''s root (D1 fails, D2 holds). Lucas first-P rule D7 gives the published y for P-224 (P = 5), P-256
+    (P = 1), P-521 (P = 1), not P-384 (P = 8): 3/4. No rule is 4/4 on the NIST four together with 6/6 on the six. lip.c fact
+    recorded: zsqrtmod does not terminate on a non-residue when p = 1 mod 4 (the m == r guard cannot fire), so any FreeLIP
+    D.3.1 for P-224 tested zjacobi first.'
+  commit: 57cf9e5
+  wall_time_s: 1
+- id: p2-freelip-seeded-sweep-nist-xg
+  kind: hypothesis
+  phase: 2
+  target:
+  - p224-base-point-x
+  - p256-base-point-x
+  - p384-base-point-x
+  - p521-base-point-x
+  target_capacity_bits: 521
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: zrstarts(s); D single-limb discards; x = zrandomb(p) (L = limbs(p)+1 limbs at NBITS, most-significant first, mod
+    p), each rejected candidate exactly L limbs, until x^3-3x+b is a residue; P-224 additionally under X9.62 D.1.4 Algorithm
+    3 with P = zrandomb(p) draws (variable consumption, simulated exactly); hit = accepted x == Gx
+  transforms: []
+  parameter_ranges: seeds [0, 2^20) + 154,885 structured (8-digit dates 1997-1999; the ten srand48 timestamps under t, t/2,
+    2t, +-3600 s) = 1,203,461; D in {0, 7, 14, 50, 57, 100}; NBITS in {26, 30, 62}; 4 targets (+ P-224 second sub-model)
+  search_bits: 26.76
+  search_bits_basis: 'registered: log2(1,267,891 x 6 x 3 x 5) = 26.76 (actual seed count 1,203,461 gives 26.69; the registered
+    upper bound is charged)'
+  era: FreeLIP 1.1 builds SINGLE_MUL (26) / default (30) / ALPHA (62), 1997-08 .. 1998-04, the program that made the six May-1997
+    points
+  tags: []
+  controls:
+    planted_trials: 120
+    planted_recovered: 120
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p2/basepoints/preregistration.yaml task_b H-B1; results.json['task_b']; research/mechanism.md M1c (7-draw
+    primality accounting)
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '0 hits on the four Gx. Controls: the six X9.62 points are reported by the same pipeline at their seeds with D =
+    7, NBITS 26 (6/6, candidate indices 1/4/0/2/1/0 as known); 120 planted targets (random seed, NBITS, D, curve, P-224 sub-model)
+    recovered 120/120 with the generating (D, sub-model) among the consistent readings; 1000 random x: 0 hits at any position/layout.
+    NBITS-62 rejection events: 0 of 6.2e8 draws. At NBITS 26 the sweep is a subset of the state-complete CVP negative (solvers/test_report_full.json);
+    NBITS 30 and 62, the discard model and the Lucas model are new. CPU 1,912 s, two workers.'
+  commit: 57cf9e5
+  wall_time_s: 960
+  generator_verified_by: gens/test_vectors.py (six base points at NBITS 26; compiled lip.c at NBITS 62)
+- id: p2-freelip-position-free-scan-nist-xg
+  kind: hypothesis
+  phase: 2
+  target:
+  - p224-base-point-x
+  - p256-base-point-x
+  - p384-base-point-x
+  - p521-base-point-x
+  target_capacity_bits: 521
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: any window of L in {limbs(p), limbs(p)+1} consecutive limbs, top-first or bottom-first, reduced mod p, anywhere
+    in the first 512 draws after zrstarts(s); NBITS in {26, 30, 62}
+  transforms: []
+  parameter_ranges: same 1,203,461 seeds; ~500 positions; 4 layouts; 3 NBITS; 4 targets
+  search_bits: 34.8
+  search_bits_basis: 'registered: log2(2^20.27 x 3 x 4 x 4 x ~500) = 34.8 (actual 34.76)'
+  era: as p2-freelip-seeded-sweep-nist-xg; covers any discard count, any number of rejected candidates, any per-candidate
+    draw consumption (Lucas P, single-limb P, non-residue searches)
+  tags:
+  - exploratory
+  controls:
+    planted_trials: 120
+    planted_recovered: 120
+    null_trials: 1000
+    null_hits: 0
+  source: preregistration.yaml task_b H-B2; results.json['task_b']['H-B2']
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 0 hits. 48,567 anchor-stage survivors (26-62-bit field matches) over 1.2 M seeds, none verifies. Planted 120/120
+    at the generating position; null 0/1000.
+  commit: 57cf9e5
+  wall_time_s: 960
+- id: p2-freelip-default-stream-nist-xg
+  kind: hypothesis
+  phase: 2
+  target:
+  - p224-base-point-x
+  - p256-base-point-x
+  - p384-base-point-x
+  - p521-base-point-x
+  target_capacity_bits: 521
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: the unseeded stream zrstarts(7157891), position-free scan (as p2-freelip-position-free-scan-nist-xg) over the first
+    2^22 draws
+  transforms: []
+  parameter_ranges: 1 seed; 2^22 positions; 4 layouts; 3 NBITS; 4 targets
+  search_bits: 27.58
+  search_bits_basis: log2(2^22 x 3 x 4 x 4)
+  era: a FreeLIP program that never called zrstart/zrstarts, 1997-98
+  tags:
+  - exploratory
+  - implausible
+  controls:
+    planted_trials: 120
+    planted_recovered: 120
+    null_trials: 1000
+    null_hits: 0
+  source: preregistration.yaml task_b H-B3; results.json['task_b']['H-B3']
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: '0 hits in 2^22 draws (332 anchor survivors, none verifies); same scanner and controls as the seeded scan. NBITS-62
+    rejection: none in 2^22 draws.'
+  commit: 57cf9e5
+  wall_time_s: 10
+- id: p2-freelip-known-six-pipeline-regression
+  kind: regression
+  phase: 2
+  target:
+  - prime192v1-Gx
+  - prime192v2-Gx
+  - prime192v3-Gx
+  - prime239v1-Gx
+  - prime239v2-Gx
+  - prime239v3-Gx
+  target_capacity_bits: 239
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: as p2-freelip-seeded-sweep-nist-xg at NBITS 26
+  transforms: []
+  parameter_ranges: seeds [0, 2^20) (the six seeds are inside); D in {0, 7, 14, 50, 57, 100}
+  search_bits: 24.4
+  search_bits_basis: log2(2^20.2 x 6 x 6 targets) — a regression, not scored
+  era: FreeLIP 1.1 SINGLE_MUL, May 1997
+  tags: []
+  controls: null
+  source: results.json['task_b']['controls']['known_six']; gens/test_vectors.py
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: The Task B pipeline reports all six points at seeds 20000/20512/20517/20420/20507/20509 with D = 7, NBITS 26, candidate
+    index c = 1/4/0/2/1/0 (research/solvers.md §5 table), and at no other seed, NBITS, D or position in 1.2 M seeds x 512
+    draws — the rule-8(a) planted-style control for the four NIST negatives.
+  commit: 57cf9e5
+  wall_time_s: 960
+- id: p2-b163-s1a-small-seed-sweep
+  kind: hypothesis
+  phase: 2
+  target:
+  - b163-seed
+  - nist-binary-seeds-b233-b283-b409-b571
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator:
+  - rand48.lrand48
+  - rand48.mrand48
+  - rand48.mrand48-long64
+  - rand48.drand48-byte
+  - rand48.drand48-16
+  - rand48.lrand48-15top
+  - rand48.lrand48-lo16
+  - rand48.lrand48-lo15
+  - rand48.lrand48-lo8
+  - rand48.mrand48-lo16
+  - rand48.mrand48-lo8
+  - java.util.Random.next32
+  - rand.ansi_c
+  - rand.bsd43
+  - rand.msvc
+  - rand.borland
+  - rand.borland_lrand
+  - delphi.Random x3
+  - lcg.vax
+  - lcg.minstd0
+  - lcg.minstd
+  - lcg.randu
+  - pari23.rand31
+  - pari23.chunk16
+  - lcg.borosh13
+  - gmp.lc2exp-64
+  - mt19937.2002
+  - mt19937.1998
+  - mt19937.1999
+  - cpython.random
+  - bsd_random.type3-glibc2
+  - bsd_random.type3-bsd
+  - gmp2.random-glue-glibc3
+  - gmp2.random-glue-bsd3
+  - freelip.zrandom-26/30/62 (Python
+  - 2^12 x 2^12)
+  generator_verified: true
+  slicing: 'stage S1a of preregistration.yaml: seeds 0..65535 x positions 0..65535 per class; rolling 64-bit window of consecutive
+    fields (1x64 / 2x32 / 4x16 / 8x8 bits) looked up in a hash table of every 64-bit window of every target at every byte
+    offset, both field endiannesses, both word orders; a hit is extended over the rest of the target. FreeLIP: zrandomb-style
+    limb concatenation mod 2^160, 160-bit equality.'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  - java-scramble
+  parameter_ranges: seed in [0, 2^16), position in [0, 2^16), 36 C classes, 780 (target, layout, offset) windows over the
+    5 targets; FreeLIP seeds/positions 2^12 x 2^12 x 3 radices
+  search_bits: 46.8
+  search_bits_basis: log2(36) + 16 + 16 + log2(780) = 5.2 + 32 + 9.6; FreeLIP part log2(3 x 2^24 x 5) = 27.9 (separate entry
+    fl_small in results.json)
+  era: 'NIST/NSA 1998-99: SunOS/Solaris, HP-UX, Irix, Alpha OSF/1, Linux glibc 2.0, Windows NT (MSVC/Borland/Delphi), Java
+    1.1, PARI 2.0, GMP 2.0, FreeLIP; MT 2002 / CPython MT / GMP-LC / RANDU / Borosh tagged implausible'
+  tags:
+  - implausible
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p2/b163/sweep.py run-S1a; results/S1a_*.jsonl; results/py_fl_small.json; results.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -46.8
+  tier: noise
+  result: '0 hits on B-163 or any sibling at the 64-bit-window threshold (expected false hits 2^(46.8-64)). 100/100 planted
+    (class, seed, position, layout) windows found; 0/1000 null. FreeLIP small sweep: 0 hits, 100/100 planted, 0/1000 null.
+    Wall ~15 min per half on 2 processes + 43 s Python.'
+  commit: 3b56358
+  wall_time_s: 1800
+- id: p2-b163-s1b-clock-seed-sweep-large-state
+  kind: hypothesis
+  phase: 2
+  target:
+  - b163-seed
+  - nist-binary-seeds-b233-b283-b409-b571
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator:
+  - mt19937.2002
+  - mt19937.1998
+  - mt19937.1999
+  - cpython.random
+  - bsd_random.type3-glibc2
+  - bsd_random.type3-bsd
+  - gmp2.random-glue-glibc3
+  - gmp2.random-glue-bsd3
+  generator_verified: true
+  slicing: 'stage S1b: same window table as S1a; seeds = Unix times t in [1997-01-01 - 14h, 1999-01-01 + 14h) (the +-14h =
+    every whole-hour timezone) as t and floor(t/k), k = 2..16 (k = 2 is the halved clock of the sibling runs): 213,017,678
+    seeds in 14 disjoint intervals; positions 0..1023 (pre-registered reduction from 2^16)'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  - clock-raw
+  - clock-div-k-2..16
+  - timezone-pad-14h
+  parameter_ranges: 8 classes x 2.13e8 seeds x 2^10 positions x 780 windows
+  search_bits: 50.3
+  search_bits_basis: 'log2(8) + log2(213 017 678) + 10 + log2(780) = 3 + 27.7 + 10 + 9.6 (computed from the 112 chunk summaries:
+    1 704 141 424 seeds swept = 8 x 213 017 678)'
+  era: as above; every <= 64-bit LCG, Java and FreeLIP are covered for ALL clock seeds and positions by the any-state row
+    (p2-b163-any-state-window-consistency) and were not re-run here
+  tags:
+  - implausible
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p2/b163/sweep.py run-S1b; results/S1b_<class>_<lo>.jsonl (112 chunks, resumable); results.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -50.3
+  tier: noise
+  result: '0 hits on B-163 or any sibling at the 64-bit-window threshold over all 112 chunks (1 704 141 424 (class, seed)
+    streams x 1024 positions). 100/100 planted (class, clock seed, position < 2^10, layout) windows found; 0/1000 null. 15
+    548 s CPU on 2 processes (the two background chains hit a 2 h session limit once each and were resumed chunk-wise; no
+    chunk was double-counted: each is one file ending in its summary line).'
+  commit: 3b56358
+  wall_time_s: 15548
+- id: p2-b163-default-streams
+  kind: hypothesis
+  phase: 2
+  target:
+  - b163-seed
+  - nist-binary-seeds-b233-b283-b409-b571
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: 'rand48 unseeded SysV 0x1234ABCD330E and glibc 0 (lrand48, mrand48, mrand48-long64, byte, 16-bit); rand() rows
+    at 1; Delphi 0 (x3); VAX/minstd0/minstd/RANDU/PARI23 (x2)/Borosh at 1; GMP-LC64 at 0; MT 4357 (1998, 1999) and 5489 (2002);
+    random() srandom(1) glibc2/bsd and their GMP-2 glue (39 C streams); Python: FreeLIP 7157891 (26/30/62 limb concat mod
+    2^160), Maple 1 (rand(2^160) base-10^12 chain of 5), GMP-MT 5489, PARI xorgens setrand(1)'
+  generator_verified: true
+  slicing: 'stage D: each documented unseeded stream walked to position 2^24 (C) / 2^20 (FreeLIP, Maple: 160-bit equality)
+    / 2^22 words (GMP-MT, xorgens: 64-bit windows)'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: 39 + 6 streams x <= 2^24 positions x 780 windows
+  search_bits: 39.1
+  search_bits_basis: log2(45) + 24 + log2(780) = 5.5 + 24 + 9.6 (C part); Python part 31.0
+  era: the 'forgot to seed' class on every platform above
+  tags:
+  - implausible
+  controls:
+    planted_trials: 200
+    planted_recovered: 200
+    null_trials: 2000
+    null_hits: 0
+  source: phases/p2/b163/sweep.py run-D; results/D.jsonl; run-py d_py; results/py_d_py.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -39.1
+  tier: noise
+  result: '0 real-target hits; C: 100/100 planted (positions < 2^16 from the Python ports), 0/1000 null; Python: 100/100 planted,
+    0/1000 null. The 64-bit-field window key was broken (shift by 64) in the first D run: caught by the planted control (99/100),
+    fixed, re-run (README deviation 2). 3 s + 16 s.'
+  commit: 3b56358
+  wall_time_s: 19
+- id: p2-b163-any-state-window-consistency
+  kind: hypothesis
+  phase: 2
+  target:
+  - b163-seed
+  - nist-binary-seeds-b233-b283-b409-b571
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: rand48 family windows (17,31) lrand48; (16,32) mrand48 = jrand48 with explicit Xsubi = java.util.Random.next(32)
+    (any 48-bit state); (16,32) sign-extended into a 64-bit long; (0,48) the Xsubi array; (17,16)/(17,15)/(17,8) lrand48 &
+    mask; (16,16)/(16,8) mrand48 & mask; (40,8) drand48 byte; (32,16) drand48*65536; (33,15) lrand48>>16; erand48/drand48
+    as IEEE doubles; rand.ansi_c/bsd43/msvc/borland/borland_lrand; Delphi 32/16/8; VAX; minstd0; minstd; RANDU; PARI23 rand31
+    and 16-bit chunks; Borosh; GMP-LC 2^64 (32,32); FreeLIP zrandom 26/30/62-bit limbs (107-bit odd modulus)
+  generator_verified: true
+  slicing: 'stage S2: fields of f bits at every BIT offset 0..160-f*nf_min (nf_min = 1 + ceil(64/f)), in order or reversed,
+    byteswapped or not; the hidden state bits below the first field''s window are recovered (C sorted-table solver mod 2^(shift+width);
+    solvers/lcg_lattice for 32-40 hidden bits and the FreeLIP odd modulus), every later field must be the next output; threshold
+    >= 64 target bits beyond the first field. FreeLIP: the whole 160-bit window (partial limbs included) must be reproduced,
+    alignments 0..w-1 (deviation 1 in README: the registered threshold was unsound for a 107-bit state and the null control
+    caught it).'
+  transforms:
+  - bit-offset-sliding
+  - reversed-field-order
+  - byteswap
+  - sign-extension
+  - ieee-double
+  parameter_ranges: 'whole state space of each generator; tests over the 5 real targets: 10 240 (48-bit C rows) + 890/1620/1620
+    (lattice rand48 windows) + 1300 (GMP) + 52/60/124 (FreeLIP) + 100 (doubles); 16 010 (32-bit rows); 6 840 (31-bit rows)'
+  search_bits: 61.3
+  search_bits_basis: 48 + log2(10 240) = 61.3 for the C rand48 rows; lattice rand48 windows 57.8/58.7/58.7; doubles 48 + log2(100)
+    = 54.6; GMP 64 + log2(1300) = 74.3; FreeLIP 107 + log2(52/60/124 x ... ) = 115.0/115.2/116.3; 32-bit rows 45.8; 31-bit
+    rows 43.7 (per-class values in results.json)
+  era: as above (any state = any seed, any position, any clock transform for these generators; a hit would be decoded with
+    solvers/rewind.py afterwards)
+  tags:
+  - implausible
+  controls:
+    planted_trials: 3100
+    planted_recovered: 3100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p2/b163/sweep.py run-F2 / run-py f2_lattice / run-py doubles; results/F2.jsonl, results/F2_real.jsonl, results/py_f2_lattice_*.json,
+    results/py_doubles.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -61.3
+  tier: noise
+  result: '0 hits on B-163 in any row. Live positive control: the four siblings recovered as lrand48 / 32-bit fields / bit
+    offset 0 / in order (5 of 5 fields, 129 match bits) plus the expected echoes of the same stream (lrand48 at bit offsets
+    32 and 64, mrand48 at bit offset 1). All 23 C rows 100/100 planted and 0/1000 null; all 7 lattice windows and the doubles
+    100/100 and 0/1000. Wall: C 11 min (3405 targets), lattice 26 min, doubles < 1 s.'
+  commit: 3b56358
+  wall_time_s: 2300
+- id: p2-b163-public-negatives-reverified
+  kind: regression
+  phase: 2
+  target: b163-seed
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator:
+  - rand48 family (all windows
+  - any state)
+  - freelip.zrandom (26/30/62-bit limbs
+  - any state)
+  - rand/random rows seeded with the 1997-98 clock (any-state for the LCG rows; S1b clock sweep for random())
+  generator_verified: true
+  slicing: 'the re-verification sample of prior_art.yaml b163-public-negatives: ''not five 31-bit lrand48 words'' (top bits
+    1,0,1,0,1: observation row), ''drand48 family all shifts/windows'' (S2 rows), ''FreeLIP limbs'' (S2 lattice), ''glibc/BSD/SysV/MSVC
+    rand/random with the 1997-98 timestamps and halves'' (S2 any-state covers rand(); S1b covers random())'
+  transforms: []
+  parameter_ranges: as the rows above
+  search_bits: 0
+  search_bits_basis: 'no new hypotheses: a status change of an imported claim (the search_bits are charged in the rows above)'
+  era: n/a
+  tags: []
+  controls:
+    planted_trials: 3100
+    planted_recovered: 3100
+    null_trials: 1000
+    null_hits: 0
+  source: registry/prior_art.yaml b163-public-negatives; this directory
+  provenance: repo
+  status: reproduced
+  supersedes: b163-public-negatives
+  match_bits: 0
+  margin: 0.0
+  tier: noise
+  result: 'Every public negative re-run with verified generators and rule-8 controls: all negative. The top-bit observation
+    is confirmed (1,0,1,0,1 vs 0,0,0,0,0 for the siblings).'
+  commit: 3b56358
+  wall_time_s: 0
+- id: p2-b163-same-stream-as-siblings
+  kind: hypothesis
+  phase: 2
+  target:
+  - b163-seed
+  - nist-binary-seeds-b233-b283-b409-b571
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator:
+  - rand48.lrand48
+  - rand48.mrand48
+  - rand48.drand48-byte
+  generator_verified: true
+  slicing: 'stage S3 (C stage R): the ten 1997-98 srand48 streams (seeds/runs.py: 6 prime runs with t, 4 binary runs with
+    t/2) each read as lrand48 words, mrand48 words and drand48 bytes, positions 0..2^20 (200 000 five-word candidates: any
+    index before/after the published 155/32/60/73; the prime streams as 31-bit words; B-163 as a lrand48>>23 byte stream),
+    against the 780-window table'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: 10 streams x 3 slicings x 2^20 positions x 780 windows
+  search_bits: 34.5
+  search_bits_basis: log2(30) + 20 + log2(780)
+  era: the 1998-04-17 session that produced the siblings, and the 1997-98 prime sessions
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p2/b163/sweep.py run-R; results/R.jsonl
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -34.5
+  tier: noise
+  result: 'B-163 is not a block of any of the ten streams in any slicing or layout at any position < 2^20. Positive control:
+    B-233/283/409/571 found at word positions 770/155/295/360 (= 5 x (index - 1)) of their own streams with all 5 fields matched
+    (and as the mrand48 / byte echoes of the same windows). 0.2 s.'
+  commit: 3b56358
+  wall_time_s: 1
+- id: p2-b163-two-source-mix
+  kind: hypothesis
+  phase: 2
+  target:
+  - b163-seed
+  - nist-binary-seeds-b233-b283-b409-b571
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator:
+  - rand48.lrand48
+  - rand48.drand48-byte
+  generator_verified: true
+  slicing: 'stage S4 (C stage X): target = op(stream(s1) at p1, stream(s2) at p2) field by field; lrand48 words (5 x 32-bit
+    BE; xor, add mod 2^31, add mod 2^32) and drand48 bytes (20; xor, add mod 256); first field by meet-in-the-middle table,
+    every later field must match'
+  transforms:
+  - xor
+  - add-mod-2^31
+  - add-mod-2^32
+  - add-mod-256
+  parameter_ranges: '20 seed windows (10 sessions x {raw t +- 86400, halved t/2 +- 43200}), positions 0..15 each side: 1.91e14
+    ordered (entry, entry) pairs summed over windows and classes'
+  search_bits: 51.1
+  search_bits_basis: log2(1.91e14 x 2.5 ops x 5 targets); the add ops are degenerate for equal positions (affine in the seed),
+    so this overcounts them
+  era: a tool mixing two libc streams at the 1997-98 sessions
+  tags:
+  - exploratory
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p2/b163/sweep.py run-X; results/X_real.jsonl, X_planted_*.jsonl, X_null.jsonl
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -51.1
+  tier: noise
+  result: 0 hits on any real target (all 5 words / 20 bytes required). 100/100 planted mixes found (each against its own window),
+    0/1000 null targets against two windows. ~25 min.
+  commit: 3b56358
+  wall_time_s: 1500
+- id: p2-b163-structured-seed-hashes
+  kind: hypothesis
+  phase: 2
+  target:
+  - b163-seed
+  - nist-binary-seeds-b233-b283-b409-b571
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: 'stage S5: exact 160-bit equality with SHA-1 of counters 0..2^20 (4-byte BE, LE, decimal ASCII), SHA-1 of the 14
+    other seeds and seed+i (|i| <= 16), SHA-1 chains of depth 1..4 (incl. B-163''s own), the 14 seeds +- i (|i| <= 2^16),
+    SHA-1 of 96 dictionary strings x 4 forms, SHA-1 of the session times / srand48 arguments (BE/LE/ASCII)'
+  transforms:
+  - sha1
+  - sha1-chain
+  - add-small-counter
+  parameter_ranges: 4 981 371 distinct hypotheses
+  search_bits: 24.6
+  search_bits_basis: log2(4 981 371 x 5 targets)
+  era: a 1998 tool deriving a seed from a counter, a name, or an earlier seed
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p2/b163/sweep.py run-py s5; results/py_s5.json; DICT in sweep.py
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -24.6
+  tier: noise
+  result: 0 hits on B-163 (the siblings match only themselves, 'seed+0', trivially). 5 s.
+  commit: 3b56358
+  wall_time_s: 5
+- id: p2-b163-top-bits-observation
+  kind: observation
+  phase: 2
+  target:
+  - b163-seed
+  - nist-binary-seeds-b233-b283-b409-b571
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: top bit of each of the five big-endian 32-bit words
+  transforms: []
+  parameter_ranges: none
+  search_bits: 0
+  search_bits_basis: observation, registered before computing
+  era: n/a
+  tags: []
+  controls: null
+  source: phases/p2/b163/sweep.py run-py obs; results/py_obs.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: 0.0
+  tier: noise
+  result: 'B-163: 1,0,1,0,1; B-233/283/409/571: 0,0,0,0,0 each (consistent with the public remark; five zero top bits have
+    chance 2^-5 per sibling, so the four siblings'' pattern is itself the lrand48 signature).'
+  commit: 3b56358
+  wall_time_s: 0
+  notes: '
+
+    LEAD: tier set to ''noise'' per validator (observation row, margin 0; the top-bit pattern is a descriptive fact, not evidence).'

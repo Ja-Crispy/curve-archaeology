@@ -1,0 +1,147 @@
+# phases/p2/b163/preregistration.yaml — Phase 2a: the B-163 seed (builder key b163)
+# Written 2026-12-25 BEFORE any search (CLAUDE.md rules 2, 3, 8, 9; PROPOSAL §2 rule 1).
+# The SHA-256 of this file as frozen before the first run is recorded in
+# research/b163.md §0 and in results.json["preregistration_sha256"]. Nothing below is
+# changed after the runs; anything learned afterwards goes in results.json / README.md /
+# research/b163.md and is tagged exploratory.
+
+version: 1
+date: 2026-12-25
+phase: 2a
+key: b163
+branch_head_at_registration: 929b0f0
+
+# ---------------------------------------------------------------- target and siblings
+target:
+  id: b163_seed
+  value_source: "data/params/nist_binary.json: fips186-2/163/curves/B-163/seed/hex (cross-checked by script at
+    build time against nistrecur-1999 and fips186-4 in the same file and sec2-v1/sec2-v2 sect163r2 in
+    data/params/secg.json; the sweep refuses to run if any copy differs). Never retyped."
+  capacity_bits: 160           # a genuine SHA-1 input of unknown origin (registry p0-b163-seed-is-genuine); treated as uniform
+  best_reachable_tier: A
+  known_negatives_imported: "registry/prior_art.yaml b163-public-negatives (claimed-negative-unverified): not five
+    31-bit lrand48 words (top bits of the five big-endian 32-bit words are 1,0,1,0,1); drand48 family (all
+    shifts/windows), FreeLIP limbs, glibc/BSD/SysV/MSVC rand/random seeded with the 1997-98 timestamps and
+    their halves. Re-run here as part of S1/S2/S3 (the re-verification sample of that row)."
+siblings:                       # rule 5: same standard, same era; scanned in the same table (search_bits count 5 targets)
+  - {id: b233_seed, source: "data/params/nist_binary.json fips186-2/233/curves/B-233/seed"}
+  - {id: b283_seed, source: "data/params/nist_binary.json fips186-2/283/curves/B-283/seed"}
+  - {id: b409_seed, source: "data/params/nist_binary.json fips186-2/409/curves/B-409/seed"}
+  - {id: b571_seed, source: "data/params/nist_binary.json fips186-2/571/curves/B-571/seed"}
+  note: "The four siblings are settled (five lrand48 words each after srand48(t/2), seeds/runs.py; PROPOSAL §1).
+    They are in the table as LIVE POSITIVE CONTROLS: S2 must recover each as lrand48/32-bit-field/bit-offset-0
+    and S3 must find each at its published block index (155/32/60/73) in its own stream. Those hits are expected
+    and are not scored as discoveries; any OTHER hit on a sibling is reported like a B-163 hit."
+free_observation:
+  id: top_bits_of_be32_words
+  what: "top bit of each of the five big-endian 32-bit words of every target (the public 1,0,1,0,1 remark); search_bits 0 (observation)"
+
+# ---------------------------------------------------------------- generators (all from gens/, verified rows unless tagged)
+# A C transcription of every stream class is checked against the gens/ Python ports (test_sweep.py,
+# 8 seeds x 40 outputs per class) before any run. Tags: FP fetched primary + runtime vector (verified),
+# FS single-path / secondary-source constants, implausible = post-dates 1998 or never on a 1998 workstation.
+generators:
+  lcg_windows:   # (a, c, m, shift, width w, field f, signature); S1 seeding; S2 any-state
+    - {name: lrand48,       a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 17, width: 31, field: 32, sig: zero-top, seed: "srand48(s) = (s<<16)|0x330E", default: [0x1234ABCD330E, 0]}
+    - {name: mrand48,       a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 16, width: 32, field: 32, sig: none, seed: srand48, default: [0x1234ABCD330E, 0], note: "jrand48 (explicit Xsubi) = same window from ANY 48-bit state = S2; signed int32 = same bits"}
+    - {name: mrand48_long64, a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 16, width: 32, field: 64, sig: sign-extended, note: "mrand48() stored in a 64-bit long (Alpha/LP64 1998): S2 only (2 fields in 160 bits)"}
+    - {name: drand48_byte,  a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 40, width: 8,  field: 8,  sig: none, seed: srand48, default: [0x1234ABCD330E, 0], note: "(int)(drand48()*256) = lrand48()>>23, the prime-curve slicing; S2 via lattice (40 hidden bits)"}
+    - {name: drand48_16,    a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 32, width: 16, field: 16, sig: none, note: "(int)(drand48()*65536) = lrand48()>>15; S2 lattice"}
+    - {name: lrand48_15top, a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 33, width: 15, field: 16, sig: zero-top, note: "lrand48()>>16; S2 lattice"}
+    - {name: lrand48_lo16,  a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 17, width: 16, field: 16, sig: none, note: "lrand48() & 0xffff / % 65536; S2 table"}
+    - {name: lrand48_lo15,  a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 17, width: 15, field: 16, sig: zero-top, note: "lrand48() % 32768; S2 table"}
+    - {name: lrand48_lo8,   a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 17, width: 8,  field: 8,  sig: none, note: "lrand48() & 0xff / % 256; S2 table"}
+    - {name: mrand48_lo16,  a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 16, width: 16, field: 16, sig: none, note: "mrand48() & 0xffff; S2 table"}
+    - {name: mrand48_lo8,   a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 16, width: 8,  field: 8,  sig: none, note: "mrand48() & 0xff; S2 table"}
+    - {name: xsubi48,       a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 0,  width: 48, field: 48, sig: none, note: "the Xsubi array itself written out (nrand48/jrand48 callers); S2 only, both 6-byte orders"}
+    - {name: erand48_double, a: 0x5DEECE66D, c: 0xB, m: 2^48, note: "drand48()/erand48() stored as an IEEE-754 double (8 bytes, both endiannesses, both orders): decode d, X = d*2^48 must be an integer, next double must be X' = aX+c; S2 only (Python), byte offsets 0..4"}
+    - {name: java_next32,   a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 16, width: 32, field: 32, sig: none, seed: "setSeed(s) = (s ^ 0x5DEECE66D) & (2^48-1)", default: none, note: "same window as mrand48 in S2; S1 seeds through the scramble; nextBytes = little-endian words, BigInteger(numBits) = those bytes big-endian: both are the f=4 layouts"}
+    - {name: ansi15,        a: 1103515245, c: 12345, m: 2^32, shift: 16, width: 15, field: 16, sig: zero-top, seed: "srand(s): X = s", default: 1, note: "C89 example / V7 / SysV / Watcom"}
+    - {name: bsd43_31,      a: 1103515245, c: 12345, m: 2^32, shift: 0,  width: 31, field: 32, sig: zero-top, seed: srand, default: 1}
+    - {name: msvc15,        a: 214013, c: 2531011, m: 2^32, shift: 16, width: 15, field: 16, sig: zero-top, seed: srand, default: 1, tag: FS}
+    - {name: borland15,     a: 22695477, c: 1, m: 2^32, shift: 16, width: 15, field: 16, sig: zero-top, seed: srand, default: 1, tag: FS}
+    - {name: borland31,     a: 22695477, c: 1, m: 2^32, shift: 0,  width: 31, field: 32, sig: zero-top, seed: srand, default: 1, tag: FS}
+    - {name: delphi32,      a: 134775813, c: 1, m: 2^32, shift: 0,  width: 32, field: 32, sig: none, seed: "RandSeed := s", default: 0, tag: FS}
+    - {name: delphi16,      a: 134775813, c: 1, m: 2^32, shift: 16, width: 16, field: 16, sig: none, seed: "RandSeed := s", default: 0, tag: FS}
+    - {name: delphi8,       a: 134775813, c: 1, m: 2^32, shift: 24, width: 8,  field: 8,  sig: none, seed: "RandSeed := s", default: 0, tag: FS}
+    - {name: vax32,         a: 69069, c: 1, m: 2^32, shift: 0, width: 32, field: 32, sig: none, seed: "X = s", default: 1}
+    - {name: minstd0_31,    a: 16807, c: 0, m: 2^31-1, shift: 0, width: 31, field: 32, sig: zero-top, seed: "X = s (s >= 1)", default: 1}
+    - {name: minstd_31,     a: 48271, c: 0, m: 2^31-1, shift: 0, width: 31, field: 32, sig: zero-top, seed: "X = s (s >= 1)", default: 1}
+    - {name: randu31,       a: 65539, c: 0, m: 2^31, shift: 0, width: 31, field: 32, sig: zero-top, seed: "X = 2s+1", default: 1, tag: implausible}
+    - {name: pari23_31,     a: 1000276549, c: 12347, m: 2^31, shift: 0, width: 31, field: 32, sig: zero-top, seed: "setrand(s)", default: 1}
+    - {name: pari23_chunk16, a: 1000276549, c: 12347, m: 2^31, shift: 12, width: 16, field: 16, sig: none, seed: setrand, default: 1, note: "pari_rand() 16-bit chunks (rand31>>12)&0xffff, the randomi word material (its rescaled top word is not modelled: it only costs the first field)"}
+    - {name: borosh32,      a: 1812433253, c: 0, m: 2^32, shift: 0, width: 32, field: 32, sig: none, seed: "X = 2s+1", default: 1, tag: implausible}
+    - {name: gmp_lc64,      a: 0xBAECD515DAF0B49D, c: 1, m: 2^64, shift: 32, width: 32, field: 32, sig: none, seed: "gmp_randseed_ui(s): X = s", default: 0, tag: implausible, note: "GMP 3.0-4.1 (2000-05) gmp_randinit_default = lc_2exp_size(32); urandomb chunks are 32-bit words LSB-first (the f=4 reversed layout); S2 lattice (32 hidden bits)"}
+  freelip:       # zseed <- zseed * 3^121 mod 2^107-1, limb = low NBITS bits; verified (base points + original C at NBITS 62)
+    - {name: freelip26, nbits: 26, note: "-DSINGLE_MUL x86/SPARC 1997 build (the X9.62 base points); S2 lattice (odd modulus, low window) at every bit offset, both limb orders; S1/D: zrandomb-style concatenation of ceil(160/26)+1 limbs MSB-first mod 2^160"}
+    - {name: freelip30, nbits: 30, note: "default build; as above"}
+    - {name: freelip62, nbits: 62, note: "-DALPHA; two full limbs only fit in 160 bits => (nf-1)*62 = 62 < 64: S2 logs it at a 62-bit threshold (2 bits below the standard one; a hit would be a lead, not a negative at 64); S1/D as above"}
+    - seeding: "zrstarts(s) = s (S1 small seeds, clock seeds), unseeded 7157891 (D)"
+  large_state:   # S1/D only (hash-table sweep over seeds x positions); 32- or 31-bit words
+    - {name: mt19937_2002, seed: "init_genrand(s)", default: 5489, width: 32, tag: implausible, note: "2002 seeding"}
+    - {name: mt19937_1998, seed: "sgenrand(s) (69069 multiplicative)", default: 4357, width: 32, note: "mt19937.c Jan 1998: borderline era"}
+    - {name: mt19937_1999, seed: "init_1999(s)", default: 4357, width: 32, note: "mt19937int.c 1999"}
+    - {name: cpython_mt,   seed: "init_by_array([s]) = random.seed(s), getrandbits(32) words (LSB-first = the f=4 reversed layout)", default: none, width: 32, tag: implausible, note: "CPython 2.3+ (2003)"}
+    - {name: glibc_random3, seed: "srandom(s), glibc2 fill, TYPE_3", default: 1, width: 31}
+    - {name: bsd_random3,   seed: "srandom(s), 4.3BSD fill, TYPE_3", default: 1, width: 31}
+    - {name: gmp2_glue_glibc3, seed: "srandom(s) glibc2 TYPE_3; limb = random() ^ (random() << 1) & 0xffffffff", default: 1, width: 32, note: "GMP 1.x/2.x mpz_random urandom() glue on a 32-bit Linux box; limbs LSB-first = f=4 reversed layout"}
+    - {name: gmp2_glue_bsd3,   seed: "srandom(s) 4.3BSD TYPE_3; same glue", default: 1, width: 32, note: "GMP 2.x on SunOS/BSD; the SVR4/HP-UX glue is mrand48 (= the mrand48 class); the Alpha glue mrand48|mrand48<<32 is the f=4 LE/reversed layout of mrand48"}
+    - {name: gmp_mt_5489,  seed: none, default: "randseed_mt(5489) table", width: 32, tag: implausible, note: "GMP >= 4.2 (2006) default stream only (D, Python); seeded GMP-MT not run (19937-bit modexp per seed)"}
+    - {name: pari_xorgens_1, seed: none, default: "setrand(1)", width: 64, tag: implausible, note: "PARI >= 2.5 (2011) default stream only (D, Python): rand64 words"}
+    - {name: maple_1,      seed: none, default: 1, note: "Maple <= 9.5 rand(2^160)() = irem(base-10^12 chain of 14 draws, 2^160) at each stream position (D, Python). Seeded Maple not run (no C big-int chain; stated as uncovered)"}
+  not_covered: "Wichmann-Hill (gens: unverified -> a negative would be void, rule 4); GMP-MT seeded; PARI xorgens seeded (2011+); Maple seeded; FreeBSD12 rand / glibc rand_r (post-era or composite output); GOST LCGs (Russian, not a 1998 NIST workstation); zrandomb with a bound other than 2^160; Maple ranges other than 2^160; MIRACL, LiDIA, Magma, SIMATH, KANT (no verified port)."
+
+# ---------------------------------------------------------------- layouts / consumers
+layouts:
+  S1_S3_window_table: "every 64-bit window of every target at every BYTE offset 0..12: fields f in {1,2,4,8} bytes, each field big- or little-endian (f>1), fields in order or reversed (f<8). That is 13 x (1x2 + 2x2 + 2x2 + 2x1) = 130 windows per target, 650 for the five targets. This covers: 32-bit words BE/LE in both orders (CPython getrandbits = LSB-first words; GMP urandomb = LSB-first chunks; Java nextBytes = LE words; BigInteger(numBits) = nextBytes big-endian; FreeLIP/PARI 2.3 = MSB-first), 16-bit, bytes, 64-bit sign-extended longs."
+  S2_bit_offsets: "fields of f bits at BIT offset o = 0..160-f*nf_min (nf_min = 1 + ceil(64/f) so that >= 64 target bits lie beyond the first field), fields in order or reversed, bytes of each field swapped or not (f >= 16). For FreeLIP limbs (26/30/62 bits) only the order consumer applies."
+  draw_n_ranges: "not relevant to a 160-bit seed (not run)"
+
+# ---------------------------------------------------------------- seed sets
+seed_sets:
+  small: "s in [0, 2^16)"
+  clock_window: "Unix times t in [1997-01-01T00:00Z - 14h, 1999-01-01T00:00Z + 14h) = [852026400, 915199200) (the +-14h padding IS the whole-hour timezone-offset set, UTC-12..UTC+14); transforms t (raw), floor(t/k) for k = 2..16 (k=2 is the halved clock of the binary runs). The union of the 16 ranges is 14 disjoint integer intervals, 213,017,678 seeds (3.37 x the window)."
+  sessions: "the 14 known 1997-98 srand48 arguments (seeds/runs.py: 10 prime runs raw t, 4 binary runs t/2); for S4 each session gives the seed window S +- 86400 (raw reading) and also the alternate reading (t/2 +- 43200 for prime sessions, 2t +- 86400 for binary sessions)"
+
+# ---------------------------------------------------------------- stages
+stages:
+  S1a_small_seed_sweep:
+    what: "C hot loop (sweep_core.c stage S): every stream class with a seeding (lcg_windows rows with field 1/2/4 bytes incl. gmp_lc64 and pari23_chunk16, java_next32, the 8 large_state rows with a seeding, freelip26/30/62 limb-concat streams in Python for 2^12 seeds x 2^12 positions [stated reduction: Python 107-bit arithmetic]) x seeds [0, 2^16) x positions [0, 2^16): the rolling 64-bit window of consecutive fields is looked up in the window table; a hit is extended forward over the rest of the target."
+    reporting_threshold: "64-bit window hit, then extended"
+    search_bits: "log2(classes ~36) + 16 + 16 + log2(650) ~ 5.2 + 32 + 9.3 = 46.5 (exact count written to results.json)"
+    controls: "planted 100 (class, seed, position, layout) windows -> >= 99 found; null 1000 random 8-byte windows -> 0"
+  S1b_clock_seed_sweep:
+    what: "same loop, large_state classes only (mt19937_2002/1998/1999, cpython_mt, glibc_random3, bsd_random3, gmp2_glue_glibc3, gmp2_glue_bsd3), seeds = the clock_window set (213,017,678 seeds), positions [0, 2^10). Every <= 64-bit-state LCG (rand48 family, Java, rand() rows, GMP-LC) and FreeLIP are NOT run here because S2 (any state, any position) strictly contains every (clock seed, position <= 2^16) hypothesis for them; a S2 hit is decoded through solvers/rewind.py under the same clock transforms afterwards."
+    reporting_threshold: "64-bit window hit, then extended"
+    search_bits: "log2(8) + log2(2.13e8) + 10 + log2(650) = 3 + 27.7 + 10 + 9.3 = 50.0"
+    stated_reduction: "positions 2^10 instead of 2^16 for the clock seeds (2^16 would cost ~64x = days); the first 1024 outputs cover any program that draws a seed shortly after seeding"
+    controls: "planted 100 (class, k, t, position < 2^10, layout) windows -> >= 99; null 1000 -> 0"
+  D_default_streams:
+    what: "C: each documented unseeded stream (rand48 SysV 0x1234ABCD330E and glibc 0 x 3 windows, rand() rows at 1, Delphi 0 x 3, VAX/minstd0/minstd/RANDU/PARI23(x2)/Borosh at 1, gmp_lc64 at 0, MT 4357 (1998, 1999) / 5489 (2002), random() srandom(1) glibc2/bsd and their GMP-2 glue) to position 2^24. Python: FreeLIP 7157891 (26/30/62, limb-concat mod 2^160, 2^20 positions), GMP-MT 5489 (2^22 words), PARI xorgens 1 (2^22 words), Maple 1 (2^20 positions)."
+    reporting_threshold: "64-bit window hit (C), exact 160-bit equality (Python FreeLIP/Maple), 64-bit window (Python MT/xorgens)"
+    search_bits: "log2(~30 streams) + 24 + log2(650) ~ 4.9 + 24 + 9.3 = 38.2 (Python streams add < 0.1)"
+    controls: "C: planted 100 windows at positions < 2^16 -> >= 99; null 1000 -> 0. Python: planted 100 (stream, position < 2^16) -> >= 99; null 1000 random 160-bit targets -> 0"
+  S2_any_state:
+    what: "For every lcg_windows row, every S2 layout (bit offset, order, byteswap) and every target: the hidden state bits below the first field's window are recovered (C sorted-table solver modulo 2^(shift+width) when shift <= 24 and the modulus is a power of two; direct when shift = 0; solvers/lcg_lattice.recover lattice in Python for drand48_byte (40 hidden), drand48_16 (32), lrand48_15top (33), gmp_lc64 (32) and the FreeLIP odd-modulus low windows), then every later field must be the next output (free high bits above the window never matter). Includes: jrand48/nrand48 with explicit Xsubi (= any 48-bit state), mrand48 signed words (same bits; plus the sign-extended 64-bit long), erand48 mantissas (IEEE doubles), the Java scramble (any state), 'sliding scan at every bit offset 0..160'."
+    reporting_threshold: "match_bits >= 64 beyond the first field: matched fields nf with (nf-1)*f >= 64 (FreeLIP62: 62)"
+    search_bits: "per state size: 48 + log2(N48) for the rand48/Java rows, 107 + log2(N_fl), 64 + log2(N_gmp), 32 + log2(N32), 31 + log2(N31) where N = (window, layout, offset) tests summed over the 5 targets; expected N48 ~ 5 x 160 x 14 x 3 ~ 3.4e4 -> ~63 bits (exact counts in results.json)"
+    controls: "per (row, path): 100 planted 20-byte targets (random state, random bit offset in the row's range, random layout, random padding bits) -> >= 99 recovered at the threshold by the same loop; null: the same 1000 random 20-byte targets through every row -> 0 hits at the threshold. Live positive control: the four sibling seeds must be found as lrand48/32-bit/bit offset 0/in order/no byteswap with 5 fields."
+  S3_same_stream:
+    what: "C: the ten 1997-98 srand48 streams (seeds/runs.py), each read three ways (lrand48 words in 32-bit fields, mrand48 words, drand48 bytes), positions [0, 2^20) (= 200,000 five-word candidates, covering 'index 1..20,000 before or after the published indices'; the prime streams as 31-bit words; B-163 as a lrand48>>23 byte stream at any position), against the window table (every layout)."
+    reporting_threshold: "64-bit window hit, then extended"
+    search_bits: "log2(10 x 3 x 2^20 x 650) = 3.3 + 1.6 + 20 + 9.3 = 34.2"
+    controls: "the four siblings at their published indices (positive); planted 100 windows copied from the ten streams at random positions < 2^20 and random layouts -> >= 99; null 1000 -> 0"
+  S4_two_source_mix:
+    what: "C meet-in-the-middle: target = op(stream(s1) at position p1, stream(s2) at position p2) field by field, same class for both sources. Classes: lrand48 words (five 32-bit BE fields; ops xor, add mod 2^31, add mod 2^32) and drand48 bytes (20 bytes; ops xor, add mod 256). Seeds: for each of the 14 sessions and both clock readings, s in [S-86400, S+86400] (raw) / [S-43200, S+43200] (halved); positions p1, p2 in [0, 16). The first field (word, or the first 4 bytes) is matched by table lookup, every later field must match."
+    reporting_threshold: "all 5 words / all 20 bytes"
+    search_bits: "log2(28 seed windows x 3 ops x (172801 x 16)^2 x 2 classes x 5 targets) ~ 4.8 + 1.6 + 42.8 + 1 + 2.3 = 52.5 (the halved windows are half-size; exact count in results.json)"
+    controls: "planted 100 synthesized mixes (session, s1, s2, p1, p2, op, class) -> >= 99; null 1000 random 20-byte targets -> 0"
+  S5_structured_seeds:
+    what: "Python, exact 160-bit equality of the target with: SHA-1 of counters 0..2^20 as 4-byte BE, 4-byte LE, decimal ASCII; SHA-1 of each of the 14 other seeds (20-byte BE) and of seed+i, i in [-16, 16]; SHA-1 chains of depth 1..4 of every seed incl. B-163's own (SHA-1(SHA-1(...))); the 14 seeds +- i for |i| <= 2^16 (seed = another seed + small counter); SHA-1 of a dictionary of short ASCII strings tied to the standard (listed in sweep.py DICT, ~80 entries x {as is, +newline, lower, upper}); SHA-1 of the 32-bit words of the known srand48 arguments and the session times (BE/LE/decimal)."
+    reporting_threshold: "exact 160-bit equality (match 160)"
+    search_bits: "log2(~2^21.6 + 2^8.9 + 2^20.8 + 2^8.3 + ...) ~ 22.5 (exact count in results.json)"
+    controls: "planted 100 (random dictionary member / counter -> its SHA-1 used as the target) -> >= 99; null 1000 random 160-bit values -> 0"
+
+era_plausibility: "NIST/NSA, Gaithersburg/Fort Meade, 1998-04..1999-07 (B-163 first appears in the July 1999 NIST recommendation; the four siblings were drawn 1998-04-17). Plausible hosts: SunOS/Solaris, HP-UX, Irix, Alpha OSF/1, Linux glibc 2.0, Windows NT (MSVC/Borland/Delphi), Java 1.1, PARI 2.0, Maple V, GMP 2.0, FreeLIP 1.1, LIP. Tagged implausible: MT 2002 seeding, CPython MT, GMP-LC (2000), GMP-MT (2006), PARI xorgens (2011), RANDU, Borosh."
+total_search_bits_rule: "per target the stages are summed as hypotheses: log2(2^46.5 + 2^50 + 2^38.2 + 2^63 + 2^34.2 + 2^52.5 + 2^22.5) ~ 63 (the S2 48-bit rows dominate); a hit's margin is match_bits minus the search_bits of ITS stage and state-size class plus log2(number of stages that could have reported it) — both numbers are reported."
+compute: "<= 2 processes, nohup, every C stage writes one JSONL per (stage, chunk) and sweep.py skips chunks whose file ends with a summary line (checkpoint/resume)."

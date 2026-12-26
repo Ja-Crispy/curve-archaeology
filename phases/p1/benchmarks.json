@@ -1,0 +1,282 @@
+{
+ "generated_utc": "2026-12-24T21:15:41Z",
+ "note": "CPU seconds (time.process_time) per PARI call in one worker process; 'full_count' = ellsea(E,1) calls that did not abort (they return the full order); 'ellcard' = the audit's plain full counts",
+ "per_run": {
+  "prime239": {
+   "bits": 239,
+   "candidates": 8000,
+   "sea_cpu_s_per_candidate_with_b": {
+    "n": 4065,
+    "avg": 0.1181,
+    "median": 0.0005,
+    "max": 3.5488,
+    "sum": 480.1
+   },
+   "sea_cpu_s_per_candidate_all": 0.06001,
+   "early_abort_only_cpu_s": {
+    "n": 3828,
+    "avg": 0.0146,
+    "median": 0.0005,
+    "max": 2.0377,
+    "sum": 55.89
+   },
+   "full_count_cpu_s": {
+    "n": 237,
+    "avg": 1.7899,
+    "median": 1.6458,
+    "max": 3.5488,
+    "sum": 424.2
+   },
+   "isprime_cpu_s": {
+    "n": 237,
+    "avg": 0.0036,
+    "median": 0.0006,
+    "max": 0.0607,
+    "sum": 0.85
+   },
+   "total_sea_cpu_s": 480.1,
+   "projected_10000_candidates_cpu_s": 600.1,
+   "share_with_b": 0.5081,
+   "share_full_among_b": 0.0583
+  },
+  "prime192": {
+   "bits": 192,
+   "candidates": 8000,
+   "sea_cpu_s_per_candidate_with_b": {
+    "n": 4076,
+    "avg": 0.0508,
+    "median": 0.0004,
+    "max": 1.6231,
+    "sum": 207.17
+   },
+   "sea_cpu_s_per_candidate_all": 0.0259,
+   "early_abort_only_cpu_s": {
+    "n": 3857,
+    "avg": 0.0081,
+    "median": 0.0004,
+    "max": 0.9023,
+    "sum": 31.14
+   },
+   "full_count_cpu_s": {
+    "n": 219,
+    "avg": 0.8038,
+    "median": 0.7333,
+    "max": 1.6231,
+    "sum": 176.03
+   },
+   "isprime_cpu_s": {
+    "n": 219,
+    "avg": 0.0044,
+    "median": 0.0005,
+    "max": 0.0489,
+    "sum": 0.96
+   },
+   "total_sea_cpu_s": 207.2,
+   "projected_10000_candidates_cpu_s": 259.0,
+   "share_with_b": 0.5095,
+   "share_full_among_b": 0.0537
+  },
+  "P-256": {
+   "bits": 256,
+   "candidates": 8000,
+   "sea_cpu_s_per_candidate_with_b": {
+    "n": 4028,
+    "avg": 0.1726,
+    "median": 0.0005,
+    "max": 5.8759,
+    "sum": 695.27
+   },
+   "sea_cpu_s_per_candidate_all": 0.08691,
+   "early_abort_only_cpu_s": {
+    "n": 3754,
+    "avg": 0.0291,
+    "median": 0.0005,
+    "max": 3.5536,
+    "sum": 109.36
+   },
+   "full_count_cpu_s": {
+    "n": 274,
+    "avg": 2.1384,
+    "median": 2.0484,
+    "max": 5.8759,
+    "sum": 585.91
+   },
+   "isprime_cpu_s": {
+    "n": 274,
+    "avg": 0.0018,
+    "median": 0.0006,
+    "max": 0.037,
+    "sum": 0.49
+   },
+   "total_sea_cpu_s": 695.3,
+   "projected_10000_candidates_cpu_s": 869.1,
+   "share_with_b": 0.5035,
+   "share_full_among_b": 0.068
+  },
+  "P-224": {
+   "bits": 224,
+   "candidates": 8000,
+   "sea_cpu_s_per_candidate_with_b": {
+    "n": 4035,
+    "avg": 0.1004,
+    "median": 0.0005,
+    "max": 2.8364,
+    "sum": 405.09
+   },
+   "sea_cpu_s_per_candidate_all": 0.05064,
+   "early_abort_only_cpu_s": {
+    "n": 3748,
+    "avg": 0.0136,
+    "median": 0.0005,
+    "max": 1.2736,
+    "sum": 50.99
+   },
+   "full_count_cpu_s": {
+    "n": 287,
+    "avg": 1.2338,
+    "median": 1.1665,
+    "max": 2.8364,
+    "sum": 354.1
+   },
+   "isprime_cpu_s": {
+    "n": 287,
+    "avg": 0.0014,
+    "median": 0.0004,
+    "max": 0.034,
+    "sum": 0.41
+   },
+   "total_sea_cpu_s": 405.1,
+   "projected_10000_candidates_cpu_s": 506.4,
+   "share_with_b": 0.5044,
+   "share_full_among_b": 0.0711
+  },
+  "P-384": {
+   "bits": 384,
+   "candidates": 5500,
+   "sea_cpu_s_per_candidate_with_b": {
+    "n": 2773,
+    "avg": 0.8565,
+    "median": 0.0011,
+    "max": 42.0071,
+    "sum": 2375.04
+   },
+   "sea_cpu_s_per_candidate_all": 0.43182,
+   "early_abort_only_cpu_s": {
+    "n": 2644,
+    "avg": 0.0686,
+    "median": 0.0011,
+    "max": 18.2684,
+    "sum": 181.36
+   },
+   "full_count_cpu_s": {
+    "n": 129,
+    "avg": 17.0053,
+    "median": 15.8957,
+    "max": 42.0071,
+    "sum": 2193.68
+   },
+   "isprime_cpu_s": {
+    "n": 129,
+    "avg": 0.0152,
+    "median": 0.0008,
+    "max": 0.289,
+    "sum": 1.96
+   },
+   "total_sea_cpu_s": 2375.0,
+   "projected_10000_candidates_cpu_s": 4318.2,
+   "share_with_b": 0.5042,
+   "share_full_among_b": 0.0465
+  },
+  "P-521": {
+   "bits": 521,
+   "candidates": 1400,
+   "sea_cpu_s_per_candidate_with_b": {
+    "n": 724,
+    "avg": 3.5476,
+    "median": 0.0022,
+    "max": 112.6703,
+    "sum": 2568.45
+   },
+   "sea_cpu_s_per_candidate_all": 1.83461,
+   "early_abort_only_cpu_s": {
+    "n": 688,
+    "avg": 0.329,
+    "median": 0.0022,
+    "max": 28.9052,
+    "sum": 226.36
+   },
+   "full_count_cpu_s": {
+    "n": 36,
+    "avg": 65.0581,
+    "median": 58.0,
+    "max": 112.6703,
+    "sum": 2342.09
+   },
+   "isprime_cpu_s": {
+    "n": 36,
+    "avg": 0.0139,
+    "median": 0.0014,
+    "max": 0.2305,
+    "sum": 0.5
+   },
+   "total_sea_cpu_s": 2568.5,
+   "projected_10000_candidates_cpu_s": 18346.1,
+   "share_with_b": 0.5171,
+   "share_full_among_b": 0.0497
+  }
+ },
+ "ellcard_from_audit": {
+  "P-224": {
+   "n": 50,
+   "avg": 1.3267,
+   "median": 1.2428,
+   "max": 2.4826,
+   "sum": 66.33
+  },
+  "P-256": {
+   "n": 50,
+   "avg": 1.6499,
+   "median": 1.4194,
+   "max": 4.2995,
+   "sum": 82.49
+  },
+  "P-384": {
+   "n": 15,
+   "avg": 11.8516,
+   "median": 11.7837,
+   "max": 17.4346,
+   "sum": 177.77
+  },
+  "P-521": {
+   "n": 6,
+   "avg": 63.4493,
+   "median": 58.0198,
+   "max": 88.9893,
+   "sum": 380.7
+  },
+  "prime192": {
+   "n": 60,
+   "avg": 0.4693,
+   "median": 0.4256,
+   "max": 0.7857,
+   "sum": 28.16
+  },
+  "prime239": {
+   "n": 50,
+   "avg": 1.0701,
+   "median": 0.9972,
+   "max": 1.8372,
+   "sum": 53.5
+  }
+ },
+ "pari": {
+  "datadir": "/home/user/curve-archaeology/.paridata/data",
+  "version": [
+   2,
+   15,
+   4
+  ],
+  "seadata": true,
+  "parisizemax": 2000000000
+ }
+}

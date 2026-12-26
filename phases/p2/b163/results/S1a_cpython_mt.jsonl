@@ -1,0 +1,4 @@
+{"stage":"S1a","gen":"cpython_mt","tag":"FP-implausible","seed":12690,"position":44563,"target":"plantedS1a_63","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"cpython_mt","tag":"FP-implausible","seed":34008,"position":38885,"target":"plantedS1a_84","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"cpython_mt","tag":"FP-implausible","seed":39414,"position":30560,"target":"plantedS1a_55","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

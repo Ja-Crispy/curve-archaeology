@@ -1,0 +1,1 @@
+{"kind": "main", "index": 40, "n_seeds": 16384, "first": 655360, "last": 671743, "hits": [{"target": "planted-096", "seed": 662696, "nbits": 30, "L": 9, "top_first": true, "pos": 9, "x_raw": "0x227a51a757ecd95a43a9ba8a8d867c0edc2a7f0e9128b552741450c7368903e8e94a"}], "survivors": 689, "rejection_seeds": 0, "wall_s": 27.5}

@@ -1,0 +1,241 @@
+# phases/p2/b163/registry_rows.yaml — rows for registry/hypotheses.yaml (lead merges; this agent did not edit registry/).
+# Produced 2026-12-25 by Phase 2a (builder key b163; research/b163.md). Commit hash: fill at merge.
+# Pre-registration: phases/p2/b163/preregistration.yaml, sha256 b99d0936158a6d318912a96b359c0381faa63964fe632ae6985417a932916f70 (frozen before the first run).
+# budget.yaml: b163-seed spent entries = the search_bits below; cumulative per-target log2-sum ≈ 117 (FreeLIP 107-bit rows dominate;
+#   the rand48/Java rows alone are 61.3). prior_art.yaml b163-public-negatives: status -> reproduced (row p2-b163-public-negatives-reverified).
+# Targets: b163-seed (160 bits, best tier A); the four siblings nist-binary-seeds-b233-b283-b409-b571 are in every row as positive controls.
+
+- id: p2-b163-s1a-small-seed-sweep
+  kind: hypothesis
+  phase: 2
+  target: [b163-seed, nist-binary-seeds-b233-b283-b409-b571]
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: [rand48.lrand48, rand48.mrand48, rand48.mrand48-long64, rand48.drand48-byte, rand48.drand48-16, rand48.lrand48-15top, rand48.lrand48-lo16, rand48.lrand48-lo15, rand48.lrand48-lo8, rand48.mrand48-lo16, rand48.mrand48-lo8, java.util.Random.next32, rand.ansi_c, rand.bsd43, rand.msvc, rand.borland, rand.borland_lrand, delphi.Random x3, lcg.vax, lcg.minstd0, lcg.minstd, lcg.randu, pari23.rand31, pari23.chunk16, lcg.borosh13, gmp.lc2exp-64, mt19937.2002, mt19937.1998, mt19937.1999, cpython.random, bsd_random.type3-glibc2, bsd_random.type3-bsd, gmp2.random-glue-glibc3, gmp2.random-glue-bsd3, freelip.zrandom-26/30/62 (Python, 2^12 x 2^12)]
+  generator_verified: true          # every C class bit-exact against gens/ (test_sweep.py: 385 checks); Delphi/MSVC/Borland rows are [FS] (single-path constants)
+  slicing: "stage S1a of preregistration.yaml: seeds 0..65535 x positions 0..65535 per class; rolling 64-bit window of consecutive fields (1x64 / 2x32 / 4x16 / 8x8 bits) looked up in a hash table of every 64-bit window of every target at every byte offset, both field endiannesses, both word orders; a hit is extended over the rest of the target. FreeLIP: zrandomb-style limb concatenation mod 2^160, 160-bit equality."
+  transforms: [identity, byteswap, reversed-word-order, java-scramble]
+  parameter_ranges: "seed in [0, 2^16), position in [0, 2^16), 36 C classes, 780 (target, layout, offset) windows over the 5 targets; FreeLIP seeds/positions 2^12 x 2^12 x 3 radices"
+  search_bits: 46.8
+  search_bits_basis: "log2(36) + 16 + 16 + log2(780) = 5.2 + 32 + 9.6; FreeLIP part log2(3 x 2^24 x 5) = 27.9 (separate entry fl_small in results.json)"
+  era: "NIST/NSA 1998-99: SunOS/Solaris, HP-UX, Irix, Alpha OSF/1, Linux glibc 2.0, Windows NT (MSVC/Borland/Delphi), Java 1.1, PARI 2.0, GMP 2.0, FreeLIP; MT 2002 / CPython MT / GMP-LC / RANDU / Borosh tagged implausible"
+  tags: [implausible-members]
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p2/b163/sweep.py run-S1a; results/S1a_*.jsonl; results/py_fl_small.json; results.json"
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: "0 hits on B-163 or any sibling at the 64-bit-window threshold (expected false hits 2^(46.8-64)). 100/100 planted (class, seed, position, layout) windows found; 0/1000 null. FreeLIP small sweep: 0 hits, 100/100 planted, 0/1000 null. Wall ~15 min per half on 2 processes + 43 s Python."
+  commit: null
+  wall_time_s: 1800
+
+- id: p2-b163-s1b-clock-seed-sweep-large-state
+  kind: hypothesis
+  phase: 2
+  target: [b163-seed, nist-binary-seeds-b233-b283-b409-b571]
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: [mt19937.2002, mt19937.1998, mt19937.1999, cpython.random, bsd_random.type3-glibc2, bsd_random.type3-bsd, gmp2.random-glue-glibc3, gmp2.random-glue-bsd3]
+  generator_verified: true
+  slicing: "stage S1b: same window table as S1a; seeds = Unix times t in [1997-01-01 - 14h, 1999-01-01 + 14h) (the +-14h = every whole-hour timezone) as t and floor(t/k), k = 2..16 (k = 2 is the halved clock of the sibling runs): 213,017,678 seeds in 14 disjoint intervals; positions 0..1023 (pre-registered reduction from 2^16)"
+  transforms: [identity, byteswap, reversed-word-order, clock-raw, clock-div-k-2..16, timezone-pad-14h]
+  parameter_ranges: "8 classes x 2.13e8 seeds x 2^10 positions x 780 windows"
+  search_bits: 50.3
+  search_bits_basis: "log2(8) + log2(213 017 678) + 10 + log2(780) = 3 + 27.7 + 10 + 9.6 (computed from the 112 chunk summaries: 1 704 141 424 seeds swept = 8 x 213 017 678)"
+  era: "as above; every <= 64-bit LCG, Java and FreeLIP are covered for ALL clock seeds and positions by the any-state row (p2-b163-any-state-window-consistency) and were not re-run here"
+  tags: [implausible-members]
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p2/b163/sweep.py run-S1b; results/S1b_<class>_<lo>.jsonl (112 chunks, resumable); results.json"
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: "0 hits on B-163 or any sibling at the 64-bit-window threshold over all 112 chunks (1 704 141 424 (class, seed) streams x 1024 positions). 100/100 planted (class, clock seed, position < 2^10, layout) windows found; 0/1000 null. 15 548 s CPU on 2 processes (the two background chains hit a 2 h session limit once each and were resumed chunk-wise; no chunk was double-counted: each is one file ending in its summary line)."
+  commit: null
+  wall_time_s: 15548
+
+- id: p2-b163-default-streams
+  kind: hypothesis
+  phase: 2
+  target: [b163-seed, nist-binary-seeds-b233-b283-b409-b571]
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: "rand48 unseeded SysV 0x1234ABCD330E and glibc 0 (lrand48, mrand48, mrand48-long64, byte, 16-bit); rand() rows at 1; Delphi 0 (x3); VAX/minstd0/minstd/RANDU/PARI23 (x2)/Borosh at 1; GMP-LC64 at 0; MT 4357 (1998, 1999) and 5489 (2002); random() srandom(1) glibc2/bsd and their GMP-2 glue (39 C streams); Python: FreeLIP 7157891 (26/30/62 limb concat mod 2^160), Maple 1 (rand(2^160) base-10^12 chain of 5), GMP-MT 5489, PARI xorgens setrand(1)"
+  generator_verified: true
+  slicing: "stage D: each documented unseeded stream walked to position 2^24 (C) / 2^20 (FreeLIP, Maple: 160-bit equality) / 2^22 words (GMP-MT, xorgens: 64-bit windows)"
+  transforms: [identity, byteswap, reversed-word-order]
+  parameter_ranges: "39 + 6 streams x <= 2^24 positions x 780 windows"
+  search_bits: 39.1
+  search_bits_basis: "log2(45) + 24 + log2(780) = 5.5 + 24 + 9.6 (C part); Python part 31.0"
+  era: "the 'forgot to seed' class on every platform above"
+  tags: [implausible-members]
+  controls: {planted_trials: 200, planted_recovered: 200, null_trials: 2000, null_hits: 0}
+  source: "phases/p2/b163/sweep.py run-D; results/D.jsonl; run-py d_py; results/py_d_py.json"
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: "0 real-target hits; C: 100/100 planted (positions < 2^16 from the Python ports), 0/1000 null; Python: 100/100 planted, 0/1000 null. The 64-bit-field window key was broken (shift by 64) in the first D run: caught by the planted control (99/100), fixed, re-run (README deviation 2). 3 s + 16 s."
+  commit: null
+  wall_time_s: 19
+
+- id: p2-b163-any-state-window-consistency
+  kind: hypothesis
+  phase: 2
+  target: [b163-seed, nist-binary-seeds-b233-b283-b409-b571]
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: "rand48 family windows (17,31) lrand48; (16,32) mrand48 = jrand48 with explicit Xsubi = java.util.Random.next(32) (any 48-bit state); (16,32) sign-extended into a 64-bit long; (0,48) the Xsubi array; (17,16)/(17,15)/(17,8) lrand48 & mask; (16,16)/(16,8) mrand48 & mask; (40,8) drand48 byte; (32,16) drand48*65536; (33,15) lrand48>>16; erand48/drand48 as IEEE doubles; rand.ansi_c/bsd43/msvc/borland/borland_lrand; Delphi 32/16/8; VAX; minstd0; minstd; RANDU; PARI23 rand31 and 16-bit chunks; Borosh; GMP-LC 2^64 (32,32); FreeLIP zrandom 26/30/62-bit limbs (107-bit odd modulus)"
+  generator_verified: true
+  slicing: "stage S2: fields of f bits at every BIT offset 0..160-f*nf_min (nf_min = 1 + ceil(64/f)), in order or reversed, byteswapped or not; the hidden state bits below the first field's window are recovered (C sorted-table solver mod 2^(shift+width); solvers/lcg_lattice for 32-40 hidden bits and the FreeLIP odd modulus), every later field must be the next output; threshold >= 64 target bits beyond the first field. FreeLIP: the whole 160-bit window (partial limbs included) must be reproduced, alignments 0..w-1 (deviation 1 in README: the registered threshold was unsound for a 107-bit state and the null control caught it)."
+  transforms: [bit-offset-sliding, reversed-field-order, byteswap, sign-extension, ieee-double]
+  parameter_ranges: "whole state space of each generator; tests over the 5 real targets: 10 240 (48-bit C rows) + 890/1620/1620 (lattice rand48 windows) + 1300 (GMP) + 52/60/124 (FreeLIP) + 100 (doubles); 16 010 (32-bit rows); 6 840 (31-bit rows)"
+  search_bits: 61.3
+  search_bits_basis: "48 + log2(10 240) = 61.3 for the C rand48 rows; lattice rand48 windows 57.8/58.7/58.7; doubles 48 + log2(100) = 54.6; GMP 64 + log2(1300) = 74.3; FreeLIP 107 + log2(52/60/124 x ... ) = 115.0/115.2/116.3; 32-bit rows 45.8; 31-bit rows 43.7 (per-class values in results.json)"
+  era: "as above (any state = any seed, any position, any clock transform for these generators; a hit would be decoded with solvers/rewind.py afterwards)"
+  tags: [implausible-members]
+  controls: {planted_trials: 3100, planted_recovered: 3100, null_trials: 1000, null_hits: 0}   # 100 planted per (row, path), the same 1000 null targets through every row (per-row counts in results.json)
+  source: "phases/p2/b163/sweep.py run-F2 / run-py f2_lattice / run-py doubles; results/F2.jsonl, results/F2_real.jsonl, results/py_f2_lattice_*.json, results/py_doubles.json"
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: "0 hits on B-163 in any row. Live positive control: the four siblings recovered as lrand48 / 32-bit fields / bit offset 0 / in order (5 of 5 fields, 129 match bits) plus the expected echoes of the same stream (lrand48 at bit offsets 32 and 64, mrand48 at bit offset 1). All 23 C rows 100/100 planted and 0/1000 null; all 7 lattice windows and the doubles 100/100 and 0/1000. Wall: C 11 min (3405 targets), lattice 26 min, doubles < 1 s."
+  commit: null
+  wall_time_s: 2300
+
+- id: p2-b163-public-negatives-reverified
+  kind: regression
+  phase: 2
+  target: b163-seed
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: [rand48 family (all windows, any state), freelip.zrandom (26/30/62-bit limbs, any state), rand/random rows seeded with the 1997-98 clock (any-state for the LCG rows; S1b clock sweep for random())]
+  generator_verified: true
+  slicing: "the re-verification sample of prior_art.yaml b163-public-negatives: 'not five 31-bit lrand48 words' (top bits 1,0,1,0,1: observation row), 'drand48 family all shifts/windows' (S2 rows), 'FreeLIP limbs' (S2 lattice), 'glibc/BSD/SysV/MSVC rand/random with the 1997-98 timestamps and halves' (S2 any-state covers rand(); S1b covers random())"
+  transforms: []
+  parameter_ranges: "as the rows above"
+  search_bits: 0
+  search_bits_basis: "no new hypotheses: a status change of an imported claim (the search_bits are charged in the rows above)"
+  era: n/a
+  tags: []
+  controls: {planted_trials: 3100, planted_recovered: 3100, null_trials: 1000, null_hits: 0}
+  source: "registry/prior_art.yaml b163-public-negatives; this directory"
+  provenance: repo
+  status: reproduced
+  supersedes: b163-public-negatives
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: "Every public negative re-run with verified generators and rule-8 controls: all negative. The top-bit observation is confirmed (1,0,1,0,1 vs 0,0,0,0,0 for the siblings)."
+  commit: null
+  wall_time_s: 0
+
+- id: p2-b163-same-stream-as-siblings
+  kind: hypothesis
+  phase: 2
+  target: [b163-seed, nist-binary-seeds-b233-b283-b409-b571]
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: [rand48.lrand48, rand48.mrand48, rand48.drand48-byte]
+  generator_verified: true
+  slicing: "stage S3 (C stage R): the ten 1997-98 srand48 streams (seeds/runs.py: 6 prime runs with t, 4 binary runs with t/2) each read as lrand48 words, mrand48 words and drand48 bytes, positions 0..2^20 (200 000 five-word candidates: any index before/after the published 155/32/60/73; the prime streams as 31-bit words; B-163 as a lrand48>>23 byte stream), against the 780-window table"
+  transforms: [identity, byteswap, reversed-word-order]
+  parameter_ranges: "10 streams x 3 slicings x 2^20 positions x 780 windows"
+  search_bits: 34.5
+  search_bits_basis: "log2(30) + 20 + log2(780)"
+  era: "the 1998-04-17 session that produced the siblings, and the 1997-98 prime sessions"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p2/b163/sweep.py run-R; results/R.jsonl"
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: "B-163 is not a block of any of the ten streams in any slicing or layout at any position < 2^20. Positive control: B-233/283/409/571 found at word positions 770/155/295/360 (= 5 x (index - 1)) of their own streams with all 5 fields matched (and as the mrand48 / byte echoes of the same windows). 0.2 s."
+  commit: null
+  wall_time_s: 1
+
+- id: p2-b163-two-source-mix
+  kind: hypothesis
+  phase: 2
+  target: [b163-seed, nist-binary-seeds-b233-b283-b409-b571]
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: [rand48.lrand48, rand48.drand48-byte]
+  generator_verified: true
+  slicing: "stage S4 (C stage X): target = op(stream(s1) at p1, stream(s2) at p2) field by field; lrand48 words (5 x 32-bit BE; xor, add mod 2^31, add mod 2^32) and drand48 bytes (20; xor, add mod 256); first field by meet-in-the-middle table, every later field must match"
+  transforms: [xor, add-mod-2^31, add-mod-2^32, add-mod-256]
+  parameter_ranges: "20 seed windows (10 sessions x {raw t +- 86400, halved t/2 +- 43200}), positions 0..15 each side: 1.91e14 ordered (entry, entry) pairs summed over windows and classes"
+  search_bits: 51.1
+  search_bits_basis: "log2(1.91e14 x 2.5 ops x 5 targets); the add ops are degenerate for equal positions (affine in the seed), so this overcounts them"
+  era: "a tool mixing two libc streams at the 1997-98 sessions"
+  tags: [exploratory-structure-note]
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p2/b163/sweep.py run-X; results/X_real.jsonl, X_planted_*.jsonl, X_null.jsonl"
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: "0 hits on any real target (all 5 words / 20 bytes required). 100/100 planted mixes found (each against its own window), 0/1000 null targets against two windows. ~25 min."
+  commit: null
+  wall_time_s: 1500
+
+- id: p2-b163-structured-seed-hashes
+  kind: hypothesis
+  phase: 2
+  target: [b163-seed, nist-binary-seeds-b233-b283-b409-b571]
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: "stage S5: exact 160-bit equality with SHA-1 of counters 0..2^20 (4-byte BE, LE, decimal ASCII), SHA-1 of the 14 other seeds and seed+i (|i| <= 16), SHA-1 chains of depth 1..4 (incl. B-163's own), the 14 seeds +- i (|i| <= 2^16), SHA-1 of 96 dictionary strings x 4 forms, SHA-1 of the session times / srand48 arguments (BE/LE/ASCII)"
+  transforms: [sha1, sha1-chain, add-small-counter]
+  parameter_ranges: "4 981 371 distinct hypotheses"
+  search_bits: 24.6
+  search_bits_basis: "log2(4 981 371 x 5 targets)"
+  era: "a 1998 tool deriving a seed from a counter, a name, or an earlier seed"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p2/b163/sweep.py run-py s5; results/py_s5.json; DICT in sweep.py"
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: "0 hits on B-163 (the siblings match only themselves, 'seed+0', trivially). 5 s."
+  commit: null
+  wall_time_s: 5
+
+- id: p2-b163-top-bits-observation
+  kind: observation
+  phase: 2
+  target: [b163-seed, nist-binary-seeds-b233-b283-b409-b571]
+  target_capacity_bits: 160
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: "top bit of each of the five big-endian 32-bit words"
+  transforms: []
+  parameter_ranges: none
+  search_bits: 0
+  search_bits_basis: "observation, registered before computing"
+  era: n/a
+  tags: []
+  controls: null
+  source: "phases/p2/b163/sweep.py run-py obs; results/py_obs.json"
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: n/a
+  result: "B-163: 1,0,1,0,1; B-233/283/409/571: 0,0,0,0,0 each (consistent with the public remark; five zero top bits have chance 2^-5 per sibling, so the four siblings' pattern is itself the lrand48 signature)."
+  commit: null
+  wall_time_s: 0

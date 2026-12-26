@@ -1,0 +1,4 @@
+{"stage":"S1a","gen":"drand48_byte","tag":"FP","seed":27667,"position":37038,"target":"plantedS1a_31","off":0,"f":1,"e":0,"rev":0,"matched_fields":8,"match_bits":64}
+{"stage":"S1a","gen":"drand48_byte","tag":"FP","seed":30961,"position":53836,"target":"plantedS1a_79","off":0,"f":1,"e":0,"rev":0,"matched_fields":8,"match_bits":64}
+{"stage":"S1a","gen":"drand48_byte","tag":"FP","seed":47441,"position":63374,"target":"plantedS1a_1","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

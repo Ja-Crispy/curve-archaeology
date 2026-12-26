@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+*.o
+*.so
+a.out
+# large/ephemeral downloads are pinned by hash in data/params, not stored
+data/raw/
+.paridata/
+phases/p1/binary/results_extended.jsonl
+phases/p5/results/sweep_*.json
+/phases/p5/siblings/results/stageF.jsonl
+/phases/p2/b163/results/X_planted_55.jsonl

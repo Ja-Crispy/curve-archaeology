@@ -1,0 +1,5 @@
+{"stage":"S","gen":"gost16_c0x123","tag":"FP","seed":7501,"position":43372,"target":"plantedSD_18","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S","gen":"gost16_c0x123","tag":"FP","seed":25741,"position":26507,"target":"plantedSD_3","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S","gen":"gost16_c0x123","tag":"FP","seed":37546,"position":64591,"target":"plantedSD_6","off":0,"f":2,"e":1,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S","gen":"gost16_c0x123","tag":"FP","seed":48168,"position":28143,"target":"plantedSD_91","off":0,"f":2,"e":0,"rev":1,"matched_fields":4,"match_bits":64}
+{"summary":"S","classes":1,"seeds":65536,"positions":65536,"windows":16420,"targets":1122,"note":"class 21 (gost16_c0x123) re-run alone; only the exact planted (seed, position) lines are kept here (every planted window recurs for all 65536 seeds: 262144 lines in the full output)"}

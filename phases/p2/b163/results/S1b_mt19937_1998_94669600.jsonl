@@ -1,0 +1,2 @@
+{"stage":"S1b","gen":"mt19937_1998","tag":"FP","seed":95167121,"position":334,"target":"plantedS1b_26","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"S1b","classes":1,"seed_lo":94669600,"seed_hi":101688800,"seeds":7019200,"positions":1024,"windows":13980,"targets":1105}

@@ -1,0 +1,31 @@
+{
+ "_provenance": {
+  "source": "Maplesoft help pages RandomTools/LinearCongruence (recurrence), RandomTools/LinearCongruence/SetState, .../GenerateInteger, .../NewGenerator (example outputs)",
+  "urls": [
+   "https://www.maplesoft.com/support/help/Maple/view.aspx?path=RandomTools/LinearCongruence",
+   "https://www.maplesoft.com/support/help/Maple/view.aspx?path=RandomTools/LinearCongruence/SetState",
+   "https://www.maplesoft.com/support/help/Maple/view.aspx?path=RandomTools/LinearCongruence/GenerateInteger",
+   "https://www.maplesoft.com/support/help/Maple/view.aspx?path=RandomTools/LinearCongruence/NewGenerator"
+  ],
+  "fetched": "2026-12-24",
+  "sha256_files_in": "research/gens.md",
+  "note": "Values copied from the fetched page text (12-digit numbers; the 32-digit value copied verbatim). The help page states this is the algorithm rand used in Maple <= 9.5. A mis-copy can only make a test fail, never pass.",
+  "kind": "spec"
+ },
+ "recurrence": {"a": 427419669081, "m": 999999999989, "default_state": 1},
+ "from_state_1": [427419669081, 321110693270, 343633073697, 474256143563, 558458718976],
+ "from_state_1234567": [218604127385, 665262624842, 52899550817, 984396582721, 705317627386],
+ "newgenerator_examples": {
+  "note": "NewGenerator page: fresh session (state 1). M := NewGenerator(range=1..6): M() -> 4 then seq(M(), i=1..10) -> 3,4,6,5,3,6,3,2,2,2; then M := NewGenerator(range=10^10): M() -> 75487163; seq(M(), i=1..5) -> 7179490457, 9169594160, 8430571674, 498834085, 2920457916; Float(M(), -10) -> 0.3747019461; seq(Float(M(),-10), i=1..5) -> 0.4031395307, 0.0624947349, 0.1053530086, 0.6486307198, 0.5590763466; then M := NewGenerator(range=10^32): M() -> 92673709525428510973272600608981",
+  "range_1_6": [4, 3, 4, 6, 5, 3, 6, 3, 2, 2, 2],
+  "range_1e10": [75487163, 7179490457, 9169594160, 8430571674, 498834085, 2920457916],
+  "range_1e10_as_float_x1e10": [3747019461, 4031395307, 624947349, 1053530086, 6486307198, 5590763466],
+  "range_1e32": "92673709525428510973272600608981"
+ },
+ "generateinteger_examples": {
+  "note": "GenerateInteger page, fresh session: GenerateInteger() -> 427419669081, 321110693270; seq(.., i=1..10) -> 343633073697 ... 310075487163; GenerateInteger(range=1000..2000) -> 1350, 1697; seq(.., i=1..5) -> 1445,1791,1567,1736,1300; seq(Float(GenerateInteger(range=10^10), -10), i=1..5) -> 0.0624947349, 0.1053530086, 0.6486307198, 0.5590763466, 0.9392673709",
+  "first12": [427419669081, 321110693270, 343633073697, 474256143563, 558458718976, 746753830538, 32062222085, 722974121768, 604305613921, 745580037409, 259811952655, 310075487163],
+  "range_1000_2000": [1350, 1697, 1445, 1791, 1567, 1736, 1300],
+  "range_1e10_x1e10": [624947349, 1053530086, 6486307198, 5590763466, 9392673709]
+ }
+}
