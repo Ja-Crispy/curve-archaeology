@@ -135,8 +135,11 @@ targets:
       - rows: [p3-k1-family-halfpoint-core]
         search_bits: 2
         note: "halving survey across 4 k1 curves"
-    cumulative_search_bits: 2
-    notes: "The G/2 observation is public and confirmed; the target is the stored strings and the last-digit rule."
+      - rows: [p3-residue-rs-seed-position, p3-residue-rd-default-streams, p3-residue-rf2-any-state, p3-residue-rm-maple-chain, p3-residue-rh-structured-hashes, p3-residue-ra-minghuaqu-seeds, p3-stored-strings-digit-texture]
+        search_bits: 64.1
+        note: "Phase 3 residue sweep (d0ae004): log2-sum over the eight stage rows per target; the secp256k1 core is one of the 66 strings"
+    cumulative_search_bits: 64.1
+    notes: "The G/2 observation is public and confirmed; the target is the stored strings and the last-digit rule. Residue negative at 64 bits (rule-8 controls pass); remaining headroom ≈ 102 bits."
   secg-base-points-all:
     description: "all SEC 2 base points (k1 and r1, 112–521 bits, prime and binary): preimages under [h] and small [k]"
     capacity_bits: 112
@@ -145,8 +148,41 @@ targets:
       - rows: [p3-brainpool-sm2-halfpoint-survey]
         search_bits: 4
         note: "Brainpool + SM2 G/2 survey (not SECG, but the same pipeline)"
-    cumulative_search_bits: 4
+      - rows: [p3-secg-x962-census, p3-secg-reuse-graph, p3-onb-curves-generated-in-printed-f-pb]
+        search_bits: 26.8
+        note: "Phase 3 census (d0ae004): 691 808 preimage coordinates × 11 features, plus the reuse-graph pairing; the three rows share one scan"
+    cumulative_search_bits: 26.8
     notes: "capacity listed for the smallest field; per curve = field size."
+  secg-stored-strings:
+    description: "the 66 short stored values / reused strings behind structured SEC 2 and X9.62 base points (the k1-family core, the 'cabe' string, sect193 / sect131 / secp128r2 / secp112r2 reuses, c2tnb359v1, c2tnb239v3)"
+    capacity_bits: 116
+    best_reachable_tier: A
+    spent:
+      - rows: [p3-residue-rs-seed-position, p3-residue-rd-default-streams, p3-residue-rf2-any-state, p3-residue-rm-maple-chain, p3-residue-rh-structured-hashes, p3-residue-ra-minghuaqu-seeds, p3-stored-strings-digit-texture]
+        search_bits: 64.1
+        note: "Phase 3 residue sweep (d0ae004), log2-sum per target"
+    cumulative_search_bits: 64.1
+    notes: "capacity = bits of each string, 116–240; the shortest string sets the floor. Negative across seed×position, default streams, any-state, Maple chain, structured hashes, last-digit/y-sign, MinghuaQu decode. Not covered: MIRACL, Crypto++, Security Builder, time-seeded Java, Maple ≥ 10, two-source mixes."
+  secg-last-digit-rule:
+    description: "the 'bump the last hex digit until valid / y-sign' rule applied to the stored strings (one hex digit + one sign bit ≈ 8 bits)"
+    capacity_bits: 8
+    best_reachable_tier: accounting-only
+    spent:
+      - rows: [p3-residue-rx-last-digit-ysign]
+        search_bits: 3.17
+        note: "Phase 3 (d0ae004): 'bumped from a zeroed start' refuted 0/8; y-sign rule no better than chance"
+    cumulative_search_bits: 3.17
+    notes: "accounting-only (capacity < 20); the rule is a documented observation, not a generator claim."
+  sect113-base-points:
+    description: "sect113r1 / sect113r2 G (112 / 113 bits)"
+    capacity_bits: 112
+    best_reachable_tier: A
+    spent:
+      - rows: [p3-sect113-smallest-x-canonical]
+        search_bits: 23.9
+        note: "Phase 3 census scan that surfaced x(G/2) = 3 and x(R) = 2"
+    cumulative_search_bits: 23.9
+    notes: "Explained: G = 2 × lift(smallest x ≥ 1) with ỹ = 0, forward bit-exact on both siblings (Tier A, margin 88)."
 
   # ── Phase 4-DualEC ───────────────────────────────────────────────────────────────────────────────────────
   dualec-q-p256:

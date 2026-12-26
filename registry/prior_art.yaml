@@ -79,12 +79,14 @@ entries:
     → × cofactor (even where h = 1)'' structure for their base points; the stored value is a short number or reused string,
     sometimes the base point of an earlier curve; the stored strings and the last-digit rule remain unexplained. Also: RC2
     PITABLE solved (Fisher–Yates on digits of π; RFC 2268, 828 π-digits, 21 discards each).'
-  status: claimed-positive-unverified
+  status: reproduced
   reverify: true
   reverify_sample: 'Phase 3 bullet 1: reproduce the census with independent code for every SEC 2 curve (preimages of G under
     [h] and small [k], torsion translates included), confirm or refute each of the 25 claims, report exact bit lengths. Pilot
     reproduced the k1-family core (hypotheses: p3-k1-family-halfpoint-core). RC2/MD2 tables: Phase 0 shuffle-tooling regression.'
   notes: Phase 3 is 'largely scooped' by this; the G/2 observation is not to be relitigated (Gate 3).
+  reproduced_by: phases/p3 @ d0ae004 (independent census over 59 curves; 25 of the 57 distinct SEC 2 / X9.62 curves here are structured — short stored value or reused string — confirming the count; the write-up's own per-curve list is unreachable (url null), so the per-curve list is this census's, research/secg.md §1–2; 'bumped last digit' rule refuted 0/8; RC2/MD2 part not re-run)
+
 - id: independent-port-order-cache
   reference: An independent port with a committed 11,042-line order cache
   url: null
@@ -135,10 +137,12 @@ entries:
   - 3
   covers: 'K-163: 2R = G has x(R) = 23E21D60 19E1211F 6BD47EC1 80256E97 — only 126 of 163 bits (≈37 leading zero bits, chance
     ≈ 2⁻³⁶); the binary analogue of the secp256k1 structure; evidence the K-curve points came through Certicom.'
-  status: claimed-positive-unverified
+  status: reproduced
   reverify: true
   reverify_sample: One halving on the pinned K-163 G (cheap); fold into the Phase 3 census.
   notes: ''
+  reproduced_by: phases/p3 @ d0ae004 (x(G/2) of sect163k1 = 23e21d6019e1211f6bd47ec180256e97, 126 bits, census row p3-secg-x962-census)
+
 - id: freelip-zprobprime-seven-draws-lead
   reference: Public lead on FreeLIP draw accounting (Phase 2b text)
   url: null
