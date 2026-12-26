@@ -1,0 +1,676 @@
+{
+ "_note": "Phase 1 Step 6 archive track, 2026-12-26. Every URL tried, with outcome and sha256 of what was obtained. Downloads live outside the repo (scratch dl_archive_<n>/, untrusted); re-fetch and compare the hash before use. HTML digests are of the raw response body on the fetch date and will drift.",
+ "fetched_utc": "2026-12-26",
+ "sandbox_blocks": [
+  "web.archive.org (connection reset)",
+  "archive.org/wayback/available (429)",
+  "eprint.iacr.org (403)",
+  "citeseerx (reset)",
+  "link.springer.com (503)",
+  "github.com page/API for repositories not attached (403)",
+  "mailarchive.ietf.org search (403; browse works)",
+  "nsa.gov (403)",
+  "just.edu.jo (WAF)",
+  "corpora.tika.apache.org (502)",
+  "timetravel.mementoweb.org (502)"
+ ],
+ "documents": [
+  {
+   "id": "x962-1997-11-17-pdf",
+   "kind": "ANSI X9.62 working draft",
+   "date_on_document": "1997-11-17",
+   "url": "https://archive.org/download/x962-11-17-97/x962-11-17-97.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "bytes": 591731,
+   "sha256": "0c231d5176fcf0b239b44732213d281b518a0e16cc6f13f7bd4039ec99807b6e",
+   "sha1_archive_org": "db9d96010f8de91fad49ca56d1bce570dbdb0643",
+   "local": "/tmp/claude-0/s/503358631545/scratchpad/dl_archive_1/x962-11-17-97.pdf",
+   "fetched_utc": "2026-12-26",
+   "pdf_metadata": {
+    "Title": "Microsoft Word - X9-62-11-24-–",
+    "CreationDate": "D:19971211170910",
+    "Producer": "Acrobat Distiller 3.01 for Windows",
+    "Creator": "Windows NT 4.0"
+   },
+   "pages": 103,
+   "cover": "Accredited Standards Committee X9 November 17, 1997 ... Working Draft AMERICAN NATIONAL STANDARD X9.62-199x",
+   "contents": "Appendix H: H.4 20 binary-field sample curves (14 seeded + 6 \"seed = NO\"), H.5 seven prime-field sample curves (3x192, 3x239, 1x256) with seed, r, a, b, G, n, h; F.3.2 selection criteria; F.3.3/F.3.4 seed-to-curve and verification. Parsed table: phases/p1/archive/x962-1997-11-17_curves.json",
+   "decides": "The example-curve list of 1997-11-17 is identical (seed sets and, for the seven prime-field curves, p/seed/r/a/b/n/G) to the 1998-09-20 draft; no dropped candidate; the only census hits are the seven published seeds. F.3.3.b formula identical to 1998 A.3.3.2.",
+   "note": "archive.org item metadata: creator \"American National Standards Institute\", date 1997-11-17, uploaded 2017-06-25 by a private uploader (community collection). The Word source file name in the PDF title suggests an 11-24-97 revision distilled 1997-12-11."
+  },
+  {
+   "id": "x962-1997-11-17-metadata",
+   "kind": "archive.org item metadata",
+   "url": "https://archive.org/metadata/x962-11-17-97",
+   "outcome": "obtained",
+   "http": 200,
+   "bytes": 4202,
+   "sha256": "56012347f5fc4296b81435b2045a5193f7d827e3151cf2488cd4f686850df4a6",
+   "local": "/tmp/claude-0/s/503358631545/scratchpad/dl_archive_1/out.8c5aa249"
+  },
+  {
+   "id": "x962-1997-11-17-ocr",
+   "kind": "archive.org OCR text (ABBYY) of the same item",
+   "url": "https://archive.org/download/x962-11-17-97/x962-11-17-97_djvu.txt",
+   "outcome": "obtained",
+   "http": 200,
+   "bytes": 235601,
+   "sha256": "c2f4544e7fcb84582f2f60105ca285a16ae89cea10ac29a7178249ca5a02c9ea",
+   "local": "/tmp/claude-0/s/503358631545/scratchpad/dl_archive_1/x962-11-17-97_djvu.txt",
+   "note": "Used only to cross-read the F.3.3.b formula (OCR renders t = ceil(log2 p), s = floor((t-1)/160), h = t - 160 s; \"Let W0 ... setting the leftmost bit of c0 to 0\")."
+  },
+  {
+   "id": "x962-1998-09-20-pdf-safecurves",
+   "kind": "ANSI X9.62 working draft (pinned in data/params/SOURCES.json)",
+   "date_on_document": "1998-09-20",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-09-20-98.pdf",
+   "outcome": "obtained (re-verified)",
+   "http": 200,
+   "bytes": 761099,
+   "sha256": "6cb44495bf816008afc11cc6cf65124b484654b2d260559dab6dde55e2609da7",
+   "local": "/tmp/claude-0/s/503358631545/scratchpad/dl_x962_1/x9-62-09-20-98.pdf",
+   "contents": "J.4 20 binary sample curves, J.5 seven prime sample curves; A.3.2/A.3.3.2."
+  },
+  {
+   "id": "x962-1998-09-20-ps-safecurves",
+   "kind": "PostScript source of the same draft (not previously pinned)",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-09-20-98.ps",
+   "outcome": "obtained",
+   "http": 200,
+   "bytes": 2742827,
+   "sha256": "9399a905a369c44cc77bbf902a3fb464ec889a3fc21981745b45abfe4a9c48cd",
+   "local": "/tmp/claude-0/s/503358631545/scratchpad/dl_archive_1/x9-62-09-20-98.ps",
+   "note": "%%Title: Microsoft Word - x9-62-09-20-; %%Creator: Windows NT 4.0; %%CreationDate: 15:27 1/12/1999 (same day as the PDF)."
+  },
+  {
+   "id": "x962-1998-09-20-pdf-waybackscene",
+   "kind": "second public copy of the 1998 draft",
+   "url": "https://waybackscene.github.io/archives/damn.to/files/PDFs/x9-62-09-20-98.pdf",
+   "outcome": "obtained; byte-identical to the pinned copy",
+   "http": 200,
+   "bytes": 761099,
+   "sha256": "6cb44495bf816008afc11cc6cf65124b484654b2d260559dab6dde55e2609da7",
+   "local": "/tmp/claude-0/s/503358631545/scratchpad/dl_archive_5/x9-62-09-20-98-waybackscene.pdf"
+  },
+  {
+   "id": "x962-1998-09-20-pdf-citeseerx",
+   "kind": "third public copy of the 1998 draft",
+   "url": "https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.202.2977&rep=rep1&type=pdf",
+   "outcome": "FAILED: connection reset by peer (proxy)",
+   "http": 0
+  },
+  {
+   "id": "x962-1996-06-21",
+   "kind": "ANSI X9.62 working draft (not obtained)",
+   "date_on_document": "1996-06-21",
+   "url": null,
+   "outcome": "NOT OBTAINED; existence attested by citation",
+   "attested_by": {
+    "doc": "NIST SP 800-15 (MISPC v1, Jan 1998) references, printed p. 4-2",
+    "text": "[X9.62] Working Draft American National Standard X9.62-199x, Public Key Cryptography for the Financial Services Industry: The Elliptic Curve Digital Signature Algorithm, June 21, 1996",
+    "sha256_of_citing_pdf": "10a545bd6f21dd6f8e39ad6ee92fe7862b27145c098a6964bd1e639cab197568"
+   }
+  },
+  {
+   "id": "x962-1997-01-15",
+   "kind": "ANSI X9.62 working draft (not obtained)",
+   "date_on_document": "1997-01-15",
+   "url": null,
+   "outcome": "NOT OBTAINED; existence attested by citation",
+   "attested_by": {
+    "doc": "USPS IBIP Performance Criteria for Information-Based Indicia and Security Architecture for Open IBI Postage Evidencing Systems, draft 02/23/00 (Berkeley course mirror)",
+    "text": "\"ANSI X9.62, Elliptic Curve Digital Signature Algorithm Standard (ECDSA),\" Working Draft, January 15, 1997.",
+    "url": "https://people.eecs.berkeley.edu/~tygar/papers/IBIP/Open_Performance_Criteria.pdf",
+    "sha256_of_citing_pdf": "c25566c68cc641a6297993a95fd0f1e939b919e0fe5e3f18b8166f3976ed888b"
+   }
+  },
+  {
+   "id": "x962-1997-06-11",
+   "kind": "ANSI X9.62 working draft (not obtained)",
+   "date_on_document": "1997-06-11",
+   "url": null,
+   "outcome": "NOT OBTAINED; existence attested only second-hand",
+   "attested_by": {
+    "doc": "De Win, Mister, Preneel, Wiener, \"On the performance of signature schemes based on elliptic curves\", ANTS-III 1998, LNCS 1423, ref. [A97] (per the public agent-study PR summary, not verified here)",
+    "springer_url": "https://link.springer.com/content/pdf/10.1007/BFb0054867.pdf",
+    "springer_outcome": "HTTP 503"
+   }
+  },
+  {
+   "id": "x962-1998-06-18",
+   "kind": "ANSI X9.62 working draft (not obtained)",
+   "date_on_document": "1998-06-18",
+   "url": null,
+   "outcome": "NOT OBTAINED; existence attested by citation",
+   "attested_by": {
+    "doc": "draft-ietf-openpgp-ecc (Aug 1998) as archived at mhonarc.org",
+    "text": "[X9.62] ANSI X9.62 Working Draft, June 18, 1998. / [P1363] IEEE P1363 Working Draft, July, 1998. / [X9.63] ANSI X9.63 Working Draft, July 5, 1998.",
+    "url": "https://www.mhonarc.org/archive/html/ietf-openpgp/1998-08/txts3Rueb1qgC.txt",
+    "sha256": "ae299d4f7d382e0f114d87076a52738b295ce4d6f4dc9b9706d51eb7a5b8f3fd"
+   }
+  },
+  {
+   "id": "x962-1997-11-17-citation-cryptsoft",
+   "kind": "citation of the 1997-11-17 draft",
+   "url": "https://www.cryptsoft.com/pkcs11doc/v210/group__SEC__3__REFERENCES.html",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "f2c907c96ad9494f10b1488e73e168fe288def70f0ba04fa792a6e3e12245655",
+   "text": "ANSI X9.62 ... Working draft, November 17, 1997."
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-11-17-97.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-11-17-97.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/X9-62-11-24-97.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/X9-62-11-24-97.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-11-24-97.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-11-24-97.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-06-11-97.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-06-11-97.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-01-15-97.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-01-15-97.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-08-31-96.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-08-31-96.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-06-21-96.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-06-21-96.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-11-17-98.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-11-17-98.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-1998.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-1998.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-63-draft.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-63-draft.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/P1363-D13.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/P1363-D13.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/P1363-D9.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/P1363-D9.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/P1363-D1.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/P1363-D1.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/P1363-draft.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/P1363-draft.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/P1363-D13.ps",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/P1363-D13.ps",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:P1363/draft.html",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/P1363/draft.html",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:P1363/P1363-D13.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/P1363/P1363-D13.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-07-11-97.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-07-11-97.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-10-10-97.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-10-10-97.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/x9-62-draft.pdf",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-draft.pdf",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:private/",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-mirror-probe:index.html",
+   "kind": "filename guess on the safecurves.cr.yp.to mirror of grouper.ieee.org/groups/1363",
+   "url": "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/index.html",
+   "outcome": "404 (only x9-62-09-20-98.pdf/.ps exist on the mirror)",
+   "http": 404
+  },
+  {
+   "id": "safecurves-refs",
+   "kind": "SafeCurves reference list (which grouper.ieee.org URLs it cites)",
+   "url": "https://safecurves.cr.yp.to/refs.html",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "10a03a31ab21bbd71feeda5ea41395cbcf5fb4c2da7625daf2850621fc496805",
+   "note": "cites http://grouper.ieee.org/groups/1363/P1363/draft.html, .../Research/Other.html, .../Research/contributions/attackEC.ps and the 1998 X9.62 draft; none of the P1363 pages are mirrored."
+  },
+  {
+   "id": "grouper-ieee-1363",
+   "kind": "original IEEE P1363 site",
+   "url": "https://grouper.ieee.org/groups/1363/",
+   "outcome": "404 (site removed); also 404 for P1363/draft.html and private/",
+   "http": 404
+  },
+  {
+   "id": "wayback-grouper",
+   "kind": "Wayback Machine",
+   "url": "https://web.archive.org/web/2000/http://grouper.ieee.org/groups/1363/",
+   "outcome": "FAILED: connection reset by the proxy (web.archive.org blocked from this sandbox); CDX endpoint same",
+   "http": 0
+  },
+  {
+   "id": "wayback-available-api",
+   "kind": "archive.org availability API",
+   "url": "https://archive.org/wayback/available?url=grouper.ieee.org/groups/1363/P1363/draft.html",
+   "outcome": "HTTP 429 Too Many Requests (twice, 20 s apart)",
+   "http": 429
+  },
+  {
+   "id": "memento-aggregator",
+   "kind": "Memento TimeTravel",
+   "url": "https://timetravel.mementoweb.org/api/json/19990601/http://grouper.ieee.org/groups/1363/",
+   "outcome": "FAILED: proxy CONNECT 502",
+   "http": 0
+  },
+  {
+   "id": "arquivo-pt-cdx",
+   "kind": "Arquivo.pt (Portuguese web archive) CDX index for grouper.ieee.org/groups/1363/*",
+   "url": "https://arquivo.pt/wayback/cdx?url=grouper.ieee.org/groups/1363/*&output=json&limit=5000",
+   "outcome": "obtained: 47 captures, 7 with status 200, all 2011 or later (P1363.3 material); no 1997-2000 content; replay of P1363/draft.html at 1999/2000/2001 returns 307",
+   "http": 200,
+   "sha256": "5ac8ecfa39688229337bcb5cbdb7653c23d261999eb13614526270b7629fcde9"
+  },
+  {
+   "id": "archive-org-search",
+   "kind": "archive.org full-text/metadata search",
+   "url": "https://archive.org/advancedsearch.php?q=...",
+   "outcome": "queries \"x9.62\", \"ANSI X9.62\", \"P1363\", \"IEEE P1363 draft\", \"X9F1\", \"X9.63 draft\", \"standard specifications for public key cryptography\": only x962-11-17-97 and RFC items are relevant; no other X9.62 or P1363 draft is on archive.org",
+   "http": 200
+  },
+  {
+   "id": "p1363-d9-annexA",
+   "kind": "IEEE P1363 / D9 Annex A (Number-Theoretic Background), 1999-02-08",
+   "url": "https://delta.cs.cinvestav.mx/~francisco/cripto/p1363-a-2-08-99.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "bytes": 368269,
+   "sha256": "33b559f563403a1adc7d0c6a72a0346b9ac10bea85fd5bd57baea26bfd70843e",
+   "local": "/tmp/claude-0/s/503358631545/scratchpad/dl_archive_2/p1363-d9-annexA-cinvestav.pdf",
+   "pages": 10,
+   "contents": "Annex A excerpt only (pp. 76-85 of D9); no SEED, no example curves. The same server path ECDSA_P136399.pdf serves byte-identical content."
+  },
+  {
+   "id": "p1363-d13-annexA-just",
+   "kind": "IEEE P1363 / D13 Annex A, 1999-11-12 (course mirror)",
+   "url": "https://www.just.edu.jo/~tawalbeh/cpe776/notes/IEEE_DRAFT.pdf",
+   "outcome": "FAILED: WAF \"Request Rejected\" HTML (244 bytes)",
+   "http": 200
+  },
+  {
+   "id": "p1363-jablon-2001",
+   "kind": "IEEE P1363 overview (NIST Key Management Workshop 2001): project timeline",
+   "url": "https://csrc.nist.gov/csrc/media/events/key-management-workshop-2001/documents/p1363.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "377bfd5f274cabfafdc9c1381b31da16f0042bfa578bff64754f3c0ccce6fdd9",
+   "text": "First meeting January 1994; 1997: project split into P1363 & P1363a; first balloted early 1999, approved January 2000; call for more submissions April 1998."
+  },
+  {
+   "id": "p1363-wikipedia",
+   "kind": "Wikipedia IEEE P1363 (secondary)",
+   "url": "https://en.wikipedia.org/wiki/IEEE_P1363",
+   "outcome": "obtained on retry (first attempt 429); no draft-by-draft history",
+   "http": 200,
+   "sha256": "e9da1be3e7b609a9db00839d76770eb40f7a4deae5346bbe19a294d3d246c01a"
+  },
+  {
+   "id": "p1363-mailing-list",
+   "kind": "stds-p1363 mailing-list archive",
+   "url": null,
+   "outcome": "NOT LOCATED: no public archive found by search; the list archive lived on grouper.ieee.org (gone)"
+  },
+  {
+   "id": "x9-org",
+   "kind": "ASC X9 web site",
+   "url": "https://x9.org/standards/",
+   "outcome": "obtained; standards catalogue only; members-only portal (members.x9.org) for documents; no public X9F1 minutes or draft register",
+   "http": 200,
+   "sha256": "016cf8aa71aed1a66c809c5fc494e7257e4109850f921f83b34d6038a073a5c6"
+  },
+  {
+   "id": "x9-62-page",
+   "url": "https://www.x9.org/standards/x9-62/",
+   "outcome": "404",
+   "http": 404
+  },
+  {
+   "id": "x9-history",
+   "url": "https://x9.org/history-of-x9/",
+   "outcome": "obtained; institutional history only",
+   "http": 200,
+   "sha256": "48e78190d7148c49cf291afbe90fcc5b97d8ac65b74f1a4b4c200aa67990a1dd"
+  },
+  {
+   "id": "ansi-webstore",
+   "url": "https://webstore.ansi.org/",
+   "outcome": "403 (sells X9.62-1998/2005 only)",
+   "http": 403
+  },
+  {
+   "id": "johnson-nissc-1997",
+   "kind": "Don B. Johnson (Certicom), \"ANSI X9.F.1 Cryptographic Standards\", 20th NISSC, October 1997 (NIST-hosted slides)",
+   "url": "https://csrc.nist.gov/files/pubs/conference/1997/10/10/proceedings-of-the-20th-nissc-1997/final/docs/761slides.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "06a7284cc53e6e05eb68758e375d9680c0f8fcc168702d6b30e1d64db4a3210e",
+   "text": "\"X9.62 ECDSA - Elliptic Curve Digital Signature Algorithm (ballot)\"; \"Government - NSA, NIST, CSE\" among X9.F.1 members; \"Optional seeded hash method of generating arbitrary system parameters\"."
+  },
+  {
+   "id": "certicom-code-and-cipher-v1i4",
+   "kind": "Certicom \"Code and Cipher\" vol.1 no.4: Development of core ECC standards by ANSI",
+   "url": "https://www.certicom.com/content/dam/certicom/images/pdfs/cc_vol1_iss4.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "5393d36836246438a02b92695339997cbbc782b96778a7617f49285abea17ab4",
+   "text": "\"the first ECC standard developed by an accredited standards body was ANSI X9.62 ... in 1999\"; \"ANSI was interested in Elliptic Curve Cryptography as far back as 1995\"."
+  },
+  {
+   "id": "ietf-ipsec-1998-03-08",
+   "kind": "IETF ipsec list, \"ANSI X9.62 Groups\", 1998-03-08 (Certicom)",
+   "url": "https://mailarchive.ietf.org/arch/msg/ipsec/7OkMIs5Ee5Avt7DtT40u3z_VPaU/",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "1516a1e7fef929bf6bed6eb9d4f6fe6f46c43dcbfd60a5344fd2bfe5978426fa",
+   "text": "\"The curves found in X9.62 are examples listed in an informative appendix. The curves that I posted earlier are none of these.\""
+  },
+  {
+   "id": "ietf-mailarchive-search",
+   "url": "https://mailarchive.ietf.org/arch/search/?q=%22X9.62%22&start_date=1997-01-01&end_date=1999-12-31",
+   "outcome": "403 (search blocked; message/browse pages work)",
+   "http": 403
+  },
+  {
+   "id": "draft-ietf-pkix-ipki-ecdsa-02",
+   "kind": "PKIX ECDSA profile I-D (NIST authors), 1999-10-21",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-pkix-ipki-ecdsa-02.txt",
+   "outcome": "obtained; cites X9.62-1999 (approved standard); no curves",
+   "http": 200,
+   "sha256": "89f1b1cb3980347b5b79ecc0010fcc9e9e9c5cb253140fc017a9c11c0aaac02b"
+  },
+  {
+   "id": "solinas-corr-99-39",
+   "kind": "Solinas, Generalized Mersenne Numbers, CACR CORR 99-39 (the NIST primes)",
+   "url": "https://cacr.uwaterloo.ca/techreports/1999/corr99-39.pdf",
+   "outcome": "obtained; text layer is font-encoded (unreadable by pypdf), not quoted",
+   "http": 200,
+   "sha256": "9138ecda835210aef9ecbfff23e49f1737f6aef4b1892173fd6df144da0258cd"
+  },
+  {
+   "id": "nist-1999-recommended-curves",
+   "kind": "NIST \"Recommended Elliptic Curves for Federal Government Use\", July 1999 (pinned as nistrecur-1999)",
+   "url": "(see data/params/SOURCES.json)",
+   "outcome": "pinned earlier; re-read",
+   "sha256": "5920a161d9706d399a6b3b17505fe515d7ee0bbcb2b7b3d8cdad034b5ffecf1c",
+   "text": "Section 1.4 \"Choice of Curves\": \"Pseudo-random curves are those whose coefficients are generated from the output of a seeded cryptographic hash. If the seed value is given along with the coefficients, it can be verified easily that the coefficients were indeed generated by that method. ... The pseudo-random curves are generated via the SHA-1 based method given in the ANSI X9.62 and IEEE P1363 standards.\" No statement on how many seeds were tried or who ran the generation."
+  },
+  {
+   "id": "nist-csrc-1999-announcement",
+   "kind": "NIST CSRC \"Federal standards\" page as of 1999-2000 (third-party mirror csrc.nist.rip)",
+   "url": "https://csrc.nist.rip/csrc/fedstandards.html",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "c426471c814e246a9c4dd9f206dae6e02eecec201d41e9676eacf3e05bf55a91",
+   "text": "\"Elliptic Curves. August 1999 - NIST recommends (but does not require) the following set of Elliptic Curves for Federal government use. These curves have been generated and reviewed by the government and include key sizes that are commensurate with the AES...\""
+  },
+  {
+   "id": "fips186-2",
+   "kind": "FIPS 186-2 (pinned)",
+   "sha256": "7384ae9ddbf8e36e20ce0150b71d8b51b6ff4e75a52ed335ca0c456ee192c7ee",
+   "outcome": "pinned earlier; re-read: App. 6 repeats the 1999 text verbatim (\"Pseudo-random curves are those whose coefficients are generated from the output of a seeded cryptographic hash\"); no selection history."
+  },
+  {
+   "id": "sp800-186",
+   "kind": "SP 800-186 (pinned)",
+   "sha256": "53c7cf3340528aaa0a7bbeaef947f2099568192367d4341a7d4abceb55f78432",
+   "outcome": "pinned earlier; re-read: Appendix C.2.1.1",
+   "text": "\"The NIST prime curves were generated using the procedure in Appendix C.3.1 with hdigest = 160 and SHA-1 hash function. 1. The parameter a was set to a = -3 mod p ... 2. The parameter b was derived in a hard-to-invert way using the procedure in Appendix C.3.1 from a pseudorandom Seed value so that the following conditions were satisfied simultaneously: a. 4a^3 + 27b^2 != 0 in GF(p); b. The curve has prime order n, which implies that h = 1; and c. The curve satisfies the cryptographic criteria in Appendix C.1. 3. Select a base point G = (Gx, Gy) of order n.\" No history section on the 1997-99 selection."
+  },
+  {
+   "id": "moody-cov-2014-slides",
+   "kind": "NIST (D. Moody), \"Development of FIPS 186: Digital Signatures (and Elliptic Curves)\", briefing to the Committee of Visitors, 2014-05-29",
+   "url": "https://csrc.nist.gov/CSRC/media/Projects/Crypto-Standards-Development-Process/documents/FIPS_186_and_Elliptic_Curves_052914.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "da87c4202058c715904706ac1dc8abdfdaac78a31408c619916ee8a98094ab47",
+   "text": "\"Curve Selection. In general, a pseudorandom curve was chosen by: 1) Select a seed and generate the elliptic curve 2) Check if curve is secure against known attacks. If vulnerable, go to step 1 and repeat. Note: Very likely need to choose many seeds. The curves were generated by the NSA. The seeds and curve parameters are published.\""
+  },
+  {
+   "id": "vcat-2014-report",
+   "kind": "NIST VCAT, Report on NIST Cryptographic Standards and Guidelines Development Process (July 2014) incl. COV meeting summary",
+   "url": "https://www.nist.gov/system/files/documents/2017/05/09/VCAT-Report-on-NIST-Cryptographic-Standards-and-Guidelines-Process.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "d22e14c8a668e2c806483e3b002f6d9d7cd71657c111f445a475cc470280ec4e",
+   "text": "\"the NIST Curves, a set of 15 recommended elliptic curves generated by NSA ... The NIST curves were generated from a seed using a one-way function (SHA-1), following an algorithm described in ANS X9.62. NIST has verified that this is how the parameters were generated. ... While NIST could not say how many seeds were attempted during the generation process, the presenter noted that the research community is still not aware of any sufficiently large class of weak curves to make this practical.\""
+  },
+  {
+   "id": "cov-briefing-book",
+   "kind": "NIST Briefing Book to the COV (2014)",
+   "url": "https://csrc.nist.gov/CSRC/media/Projects/Crypto-Standards-Development-Process/documents/Briefing_Book_to_COV.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "c157114053a6cf37c1e79282fd4708c62d5022660106eeb61ccb3fd9df828692",
+   "text": "\"NIST needed to specify elliptic curves ... three sets of curves generated using the algorithms in the ANS X9.62 and IEEE P1363 standards. However, the provenance of the curves was not fully specified, leading to recent public concerns...\""
+  },
+  {
+   "id": "cov-background",
+   "url": "https://csrc.nist.gov/CSRC/media/Projects/Crypto-Standards-Development-Process/documents/Background_CryptoReview_COV.pdf",
+   "outcome": "obtained; Dual_EC only",
+   "http": 200,
+   "sha256": "43f1c7cdcbae083931c80be5c084fa6df6036dc84d827ef6638b727161f3648e"
+  },
+  {
+   "id": "nist-foia-cov-release",
+   "kind": "NIST FOIA release to the COV (5 zip files, 228 MB)",
+   "url": "https://csrc.nist.gov/CSRC/media/Projects/Crypto-Standards-Development-Process/documents/FOIA-COV-Files-{1..5}.zip",
+   "outcome": "obtained; 110 PDFs, ALL about ANSI X9.82 / SP 800-90 / Dual_EC_DRBG (2003-2007); nothing on 1997-99 curve selection (file list in research/archive.md); relevant to Phase 4-DualEC only",
+   "sha256": {
+    "1": "e0da0504a78837f258f49e40a79d83df9c92d6dc392db0b8a931012534e4471c",
+    "2": "ea2f3e5a1345516bcc578ff305bf9c7b371eb8c4cc36676e4d8178b93054f994",
+    "3": "1ff4b1fb27ccc297b3e6b83095dc8206e5ab52ee8716fb5c00f54d401a32a1fe",
+    "4": "57de6fc19d2c95e8a8190accb6976e622f1ba0d716352a23ec478efb1238593a",
+    "5": "4d1a8d5100ce7550740c2b805e0f99187e74abddc63bd12d0f17511a70dfe5b7"
+   },
+   "local": "/tmp/claude-0/s/503358631545/scratchpad/dl_archive_4/"
+  },
+  {
+   "id": "nist-ecc-workshop-2015",
+   "kind": "NIST Workshop on ECC Standards (June 2015) pages",
+   "url": "https://www.nist.gov/news-events/events/2015/06/workshop-elliptic-curve-cryptography-standards",
+   "outcome": "obtained; agenda links to papers/presentations on old csrc.nist.gov/groups/ST/ecc-workshop-2015/ paths (not fetched)",
+   "http": 200,
+   "sha256": "3dc8188fa2fa43d48add248b3a2e1b36542daefa0aea74faa588d7895d3e5c8b",
+   "text": "\"In FIPS 186-2, NIST recommended 15 elliptic curves of varying security levels ... The provenance of the curves was not fully specified, leading to recent public concerns that there could be a hidden weakness in these curves. We remain confident in their security...\""
+  },
+  {
+   "id": "nist-csrc-ecc-project",
+   "url": "https://csrc.nist.gov/projects/elliptic-curve-cryptography",
+   "outcome": "obtained; no provenance statement",
+   "http": 200,
+   "sha256": "bf8ec1ed5fcfeb23586d72cd2cf7812ce7d6a0765aeb4ebf7bb93c41e187cf77"
+  },
+  {
+   "id": "koblitz-menezes-riddle-2015",
+   "kind": "Koblitz & Menezes, \"A Riddle Wrapped in an Enigma\", ePrint 2015/1018; IEEE S&P 14(6) 2016",
+   "url": "https://eprint.iacr.org/2015/1018.pdf",
+   "outcome": "BLOCKED: HTTP 403 (Cloudflare); author mirrors not found (math.uwaterloo.ca/~ajmeneze/anotherlook: no entry; /publications/riddle.pdf 404; sites.math.washington.edu/~koblitz: no link); IEEE version paywalled. The user can fetch it from a browser. Its content is known second-hand via the Weis post (\"the NSA representative mentioned on page 8\").",
+   "http": 403
+  },
+  {
+   "id": "weis-2023-post",
+   "kind": "S. Weis, \"How were the NIST ECDSA curve parameters generated?\" (2023, updated 2024) - carries the public statements of the X9.62 primary author and the 2014 Solinas emails",
+   "url": "https://saweis.net/posts/nist-curve-seed-origins.html",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "8218c3c2f16435884691767b6d0259bf41e25819bca91a92d688cd41d8fb4ede"
+  },
+  {
+   "id": "valsorda-bounty-2023",
+   "url": "https://words.filippo.io/seeds-bounty/",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "d0f8699bda0707a9e83c34cd43bc1e8e569c5e34a3c755083adf33d31004d83d"
+  },
+  {
+   "id": "valsorda-solved-2026",
+   "url": "https://words.filippo.io/seeds-solved/",
+   "outcome": "obtained; sha256 equals registry/prior_art.yaml valsorda-2026",
+   "http": 200,
+   "sha256": "2d85609969f0226fe991f739bd7d2885aa09e47e582c4d05c9c3a225983234e8"
+  },
+  {
+   "id": "dissect-nist",
+   "url": "https://dissect.crocs.fi.muni.cz/standards/nist",
+   "outcome": "obtained; not used",
+   "http": 200,
+   "sha256": "a63b3b20200897148180a341d0134af48a9445f01ea68a19183c7e318a0bfabf"
+  },
+  {
+   "id": "nist-foia-page",
+   "kind": "NIST FOIA office page (request procedure)",
+   "url": "https://www.nist.gov/director/freedom-information-act",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "dab13f4d9f8696dd92ce89c5bbb3442458559115a04910b69b23ad4b8f821563"
+  },
+  {
+   "id": "nsa-foia-page",
+   "url": "https://www.nsa.gov/helpful-links/nsa-foia/",
+   "outcome": "403 from this sandbox (also https://www.nsa.gov/FOIA/)",
+   "http": 403
+  },
+  {
+   "id": "foia-gov",
+   "url": "https://www.foia.gov/agency-search.html",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "a4284ab68ef4899979d335be0581ea28a3eab5df2ef5203ccf7d3e0e2c429838"
+  },
+  {
+   "id": "agent-study-pr-2530",
+   "kind": "public agent-study PR \"Audit skipped NIST seed curves and 1997 selection evidence\" (isogeny-labs/crypto-autoresearcher #2530)",
+   "url": "https://github.com/isogeny-labs/crypto-autoresearcher/pull/2530",
+   "outcome": "gh api: 403 (repository not enabled for this session); curl: 403; read via the WebFetch summariser only (secondary, unhashed)",
+   "claims_summarised": "recovered the 103-page 1997-11-17 draft and pinned it; H.5 has seven prime-field examples incl. P-256; all seven seeds match; \"the 1997 formula matches all 21 archived coefficients\" while \"the 1998 formula matches 4/10 published and 4/11 omitted\"; January 1997 and June 1996 draft texts unavailable; 2014 COV minutes \"NIST could not state how many seeds were attempted\".",
+   "our_check": "The formula claim is NOT supported by the texts: F.3.3.b (1997-11-17, PDF p. 65) and A.3.3.2 (1998-09-20) are word-for-word the same (t = ceil(log2 p), s = floor((t-1)/160), h = t - 160 s, W0 = c0 with leftmost bit cleared); the repo already showed that reading reproduces 10/10 published b (research/x962.md section 4)."
+  },
+  {
+   "id": "usps-ibip-2000",
+   "kind": "USPS IBIP Performance Criteria (draft 2000-02-23) - citing document",
+   "url": "https://people.eecs.berkeley.edu/~tygar/papers/IBIP/Open_Performance_Criteria.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "c25566c68cc641a6297993a95fd0f1e939b919e0fe5e3f18b8166f3976ed888b"
+  },
+  {
+   "id": "sp800-15",
+   "kind": "NIST SP 800-15 MISPC v1 (Jan 1998) - citing document",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-15.pdf",
+   "outcome": "obtained",
+   "http": 200,
+   "sha256": "10a545bd6f21dd6f8e39ad6ee92fe7862b27145c098a6964bd1e639cab197568"
+  },
+  {
+   "id": "govdocs-kpmg-1999",
+   "kind": "FIPS 186 docket comments Feb 1999 (KPMG/Entrust), tika govdocs1 686638",
+   "url": "https://corpora.tika.apache.org/base/docs/govdocs1/686/686638.pdf",
+   "outcome": "FAILED: proxy CONNECT 502",
+   "http": 0
+  },
+  {
+   "id": "ispab-2013-800-90",
+   "url": "https://csrc.nist.gov/csrc/media/events/ispab-december-2013-meeting/documents/nist_cryptography_800-90.pdf",
+   "outcome": "obtained; Dual_EC only; not examined further",
+   "http": 200,
+   "sha256": "3508005fee5465a9930216e2fbc5d893a19d0b5a665cbffc54fc2a38fe4da659"
+  }
+ ]
+}

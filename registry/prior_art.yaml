@@ -160,10 +160,12 @@ entries:
   - 0
   covers: The 1997 and 1998 X9.62 drafts differ in the s = ⌊(l−1)/160⌋ / W₀ formula; one variant reproduces all 21 b values,
     the other only some.
-  status: claimed-positive-unverified
+  status: refuted
   reverify: true
   reverify_sample: 'Phase 0: implement both variants in x962/ and record which the published curves use.'
   notes: ''
+  refuted_by: 'phases/p1/archive (1997-11-17 draft F.3.3.b == 1998-09-20 A.3.3.2 word-for-word; x962/results.json: the 1998
+    reading reproduces 10/10)'
 - id: tklog-biryukov-perrin-udovenko-2016-perrin-2019
   reference: Biryukov–Perrin–Udovenko (2016); Perrin (2019)
   url: null

@@ -18,4 +18,4 @@ Not run in this round. Registered for the next: `srand48(time)` under a halved c
 ## Gate 2 decision
 - [x] 2a enumerated negative space with per-stage search_bits and controls; [x] 2b y-sign accounting and the extended FreeLIP negative; [ ] 2c.
 - Tier: no row above accounting-only; one lead demoted to noise.
-- [ ] **User sign-off.** Recommendation: pass Gate 2 on 2a/2b as controlled negatives; carry 2c as an open item; next compute goes to Phase 3's residue (the Certicom stored strings) or Phase 4-DualEC under its gate, per the user's choice.
+- [x] **User sign-off 2026-12-26** ("sign off yes"). Recommendation was: pass Gate 2 on 2a/2b as controlled negatives; carry 2c as an open item; next compute goes to Phase 3's residue (the Certicom stored strings) or Phase 4-DualEC under its gate, per the user's choice.
