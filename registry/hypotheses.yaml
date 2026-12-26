@@ -1226,7 +1226,7 @@ hypotheses:
   transforms: []
   parameter_ranges: 'x0, c ∈ [0, 2³²) recovered algebraically (no enumeration): factor p−1 → chain → (y4, y5) from (p1−1)/p2
     → c = y5 − a·y4, x0 = a⁻⁴(y4 − S4·c). Found: x0 = 3, c = 0x123; unique over candidate offsets j ≤ 4096 and ≤ 4 redraws'
-  search_bits: 4
+  search_bits: 5.0
   search_bits_basis: 'measured: chain test applied to 7 distinct GOST field primes × 2 LCG word sizes (16, 32) = 14 (generator,
     target) pairs → log2 14 = 3.8 → 4; the algebraic recovery enumerates nothing'
   era: CryptoPro, GOST R 34.10-2001 parameter sets (RFC 4357, Jan 2006; sets date 2001–2005); generator = the agency's own
@@ -1245,7 +1245,7 @@ hypotheses:
   recovered_seed_bits: 64
   forward_reproduction: bit-exact
   match_bits: 256
-  margin: 188
+  margin: 187.0
   tier: B
   tier_basis: 'rule-3 algebraic: 256 − 64 (x0, c as full 32-bit words) − 4 = 188 (nominal A); alternative accountings: small-seed
     x0, c ≤ 2¹⁶ → 256 − 32 − 4 = 220; actual widths 2 + 9 bits → 241. Capped at B by rule 5 (one target: no 2001/2012 sibling
@@ -1268,6 +1268,10 @@ hypotheses:
     The §2 Tier-B corroboration requirement is met by the blind recovery of the published (x0,c) of all eight RFC 4357 GOST
     R 34.10-94 sibling primes (same vendor, same procedure, no new free parameters, margin >16 each); §2 requires the corroboration
     to be independent, not novel. Tier A would need a second unexplained GOST-2001/2012 constant.'
+  notes: '
+
+    LEAD 2026-12-26: chain-test breadth grew 14->32 (prime, word-size) pairs after phases/p5/tierA; search_bits 4->5, margin
+    187. Tier B unchanged (no sibling corroboration found).'
 - id: p5-gost-94-rfc4357-seed-recovery-control
   kind: regression
   phase: 5
@@ -3152,3 +3156,315 @@ hypotheses:
   notes: '
 
     LEAD: tier set to ''noise'' per validator (observation row, margin 0; the top-bit pattern is a descriptive fact, not evidence).'
+- id: p5-gost3-tc26-edwards-seeds-provenance
+  kind: provenance
+  phase: 5
+  supersedes: p5-gost2-tc26-edwards-seeds-fingerprint
+  target: tc26-twisted-edwards-seeds
+  target_capacity_bits: 768
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: d_256A = (last 32 bytes of Streebog-512(seed)) mod p; d_512C = Streebog-512(seed) mod p (the paper's stated rule)
+  transforms: []
+  parameter_ranges: none (published 96-byte seeds)
+  search_bits: 0
+  search_bits_basis: deterministic verification of the published seed -> d relation
+  era: CryptoPro / TC26, curves standardised in R 50.1.114-2016, seeds published 2018
+  tags: []
+  controls: null
+  source: phases/p5/tierA/seeds.json (parse_seeds.py) from Alekseev–Nikolaev–Smyshlyaev, Mat. Vopr. Kriptogr. 9:3 (2018) App.
+    C, DOI 10.4213/mvk260, PDF sha256 db09c78f3b18316f853be1bdb5308763b3cb8e778cb561f2d63b1ee05c0859cd; RFC 7836 App. A.2
+    (sha256 f92f3197…7731) for p, d; results/verify_seeds.json
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: noise
+  result: 'Both seeds obtained with provenance and parsed by script. gostcrypto 1.2.5 Streebog-512(seed) equals the paper''s
+    printed H512 byte for byte for both sets; d_256A = last32(H512) mod p and d_512C = H512 mod p equal the RFC 7836 d values;
+    the paper''s delta equals RFC d. Reproduces p5-tc26-edwards-seed-to-d with [FP] seeds. The seeds themselves are unexplained
+    random strings (fingerprinted below: all negative).'
+  commit: 048c385
+  wall_time_s: 5
+- id: p5-gost3-tc26-seeds-512test-small-seed-sweep
+  kind: hypothesis
+  phase: 5
+  target:
+  - tc26-twisted-edwards-seed-256a
+  - tc26-twisted-edwards-seed-512c
+  - gost-tc26-2012-512-test-p
+  - gost-tc26-2012-512-test-b
+  - gost-tc26-2012-512-test-x
+  target_capacity_bits: 768
+  best_reachable_tier: A
+  generator:
+  - rand48.lrand48
+  - rand48.mrand48
+  - rand48.drand48-byte
+  - java.util.Random.next32
+  - rand.ansi_c
+  - rand.bsd43
+  - rand.msvc
+  - rand.borland
+  - rand.borland_lrand
+  - delphi.Random
+  - lcg.vax
+  - lcg.minstd0
+  - lcg.minstd
+  - lcg.randu
+  - pari23.rand31
+  - lcg.borosh13
+  - gost9410-94.lcg16
+  - gost9410-94.lcg32
+  - mt19937.2002
+  - mt19937.1998
+  - mt19937.1999
+  - cpython.random
+  - bsd_random.type3-glibc2
+  - bsd_random.type3-bsd
+  generator_verified: true
+  slicing: 'stage S of phases/p5/tierA/preregistration.yaml (= gost2 stage S): seeds 0..65535 × positions 0..65535 per class;
+    rolling 64-bit window of consecutive fields (2×32 / 4×16 / 8×8 bits) looked up in a hash table of every 64-bit window
+    of every target at every byte offset, both field endiannesses, both word orders; a hit is extended over the rest of the
+    target'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: seed ∈ [0, 2^16), position ∈ [0, 2^16), 28 stream classes, 3490 (target, layout, offset) windows over
+    the 5 real targets (96/96/64/64/64 bytes); GOST LCG increments fixed to {0x123, 1, 0}
+  search_bits: 48.6
+  search_bits_basis: log2(28 classes) + 16 (seeds) + 16 (positions) + log2(3490 windows) = 4.8 + 32 + 11.8
+  era: 'seeds: CryptoPro/TC26 2012–2016 (MT19937/CPython/libc/rand48/MSVC plausible; Delphi/Borland/VAX/RANDU/Borosh/PARI-2.3
+    implausible-but-cheap); 2012-512 Test set: TC26/CryptoPro 2011–2012'
+  tags:
+  - implausible
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/tierA/run.py run-S; results/stageS.jsonl; results.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -48.6
+  tier: noise
+  result: 0 hits on any of the 5 real targets at the 64-bit-window threshold (expected false hits ≈ 2^(48.6−64)). All 100
+    planted (class, seed, position, layout) windows found by the identical loop; 0 of 1000 random 8-byte windows hit. Wall
+    728 s (1 process).
+  commit: 048c385
+  wall_time_s: 728
+- id: p5-gost3-tc26-seeds-512test-default-streams
+  kind: hypothesis
+  phase: 5
+  target:
+  - tc26-twisted-edwards-seed-256a
+  - tc26-twisted-edwards-seed-512c
+  - gost-tc26-2012-512-test-p
+  - gost-tc26-2012-512-test-b
+  - gost-tc26-2012-512-test-x
+  target_capacity_bits: 768
+  best_reachable_tier: A
+  generator: as p5-gost3-tc26-seeds-512test-small-seed-sweep (the 25 classes with a documented unseeded state; glibc-0 rand48
+    rows included)
+  generator_verified: true
+  slicing: 'stage D: the documented unseeded stream of each class, positions 0..2^24, same 64-bit window table'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: 25 streams × 2^24 positions × 3490 windows
+  search_bits: 40.4
+  search_bits_basis: log2(25) + 24 + log2(3490) = 4.6 + 24 + 11.8
+  era: as the small-seed row
+  tags:
+  - implausible
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/tierA/run.py run-D; results/stageD.jsonl; results.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -40.4
+  tier: noise
+  result: 0 hits on any real target; 100/100 planted default-stream windows found; 0/1000 null. Wall 3 s.
+  commit: 048c385
+  wall_time_s: 3
+- id: p5-gost3-tc26-seeds-512test-window-consistency
+  kind: hypothesis
+  phase: 5
+  target:
+  - tc26-twisted-edwards-seed-256a
+  - tc26-twisted-edwards-seed-512c
+  - gost-tc26-2012-512-test-p
+  - gost-tc26-2012-512-test-b
+  - gost-tc26-2012-512-test-x
+  target_capacity_bits: 768
+  best_reachable_tier: A
+  generator:
+  - rand48.lrand48
+  - rand48.mrand48
+  - rand48.drand48-byte
+  - rand.ansi_c
+  - rand.bsd43
+  - rand.msvc
+  - rand.borland
+  - rand.borland_lrand
+  - delphi.Random
+  - lcg.vax
+  - lcg.minstd0
+  - lcg.minstd
+  - lcg.randu
+  - pari23.rand31
+  - lcg.borosh13
+  - gost9410-94.lcg16
+  - gost9410-94.lcg32
+  generator_verified: true
+  slicing: 'stage F (any state): for each target, byte offset, field width (8/16/32) and consumer (in-order / reversed / byteswap
+    / both), the hidden state bits of the first field are enumerated (≤ 24 bits in C) and every later field must follow; drand48
+    byte window (40 hidden bits) via the solvers/ lattice on 10 consecutive bytes, byte-aligned starts, in-order and reversed;
+    GOST 16/32-bit LCG with ANY increment: c from the first two full words, check from the third (solvers/lcg_lattice.unknown_increment),
+    every word offset, both endiannesses, both orders'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: 26102 (generator, layout, offset) tests × state space (C stage); 678 byte-lattice starts; 2632 GOST word-sequence
+    starts with c algebraic and x0 free
+  search_bits: 62.7
+  search_bits_basis: 'C stage: 48 (rand48 state) + log2(26102) = 62.7 for 48-bit rows, 32 + 14.7 = 46.7 for 32-bit rows; byte
+    lattice: 48 + log2(678) = 57.4; GOST any-c: 32 + log2(2632) = 43.4; the row carries the largest'
+  era: as the small-seed row; the GOST any-state/any-increment test is the one that would catch CryptoPro re-using its 34.10-94
+    LCG from an arbitrary state
+  tags:
+  - implausible
+  controls:
+    planted_trials: 2000
+    planted_recovered: 2000
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/tierA/run.py run-F / run-py; results/stageF.jsonl, results/py_stage.json; results.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -62.7
+  tier: noise
+  result: 'C stage: 0 real hits, 2000/2000 planted (100 per class, 56-byte runs from random states at random offsets), 0/1000
+    null (56-byte strings); byte lattice: 0 real hits, 100/100 planted 96-byte drand48 byte runs, 0/1000 null; GOST any-c:
+    0 real hits, 100/100 planted (random x0, c), 0/1000 null 4-word sequences. Wall 705 s (C) + 605 s (lattice incl. controls).'
+  commit: 048c385
+  wall_time_s: 1310
+- id: p5-gost3-cryptopro-c-stream-continuation
+  kind: hypothesis
+  phase: 5
+  target:
+  - tc26-twisted-edwards-seed-256a
+  - tc26-twisted-edwards-seed-512c
+  - gost-tc26-2012-512-test-p
+  - gost-tc26-2012-512-test-b
+  - gost-tc26-2012-512-test-x
+  - gost-94-rfc4357-cryptopro-x0c-pairs
+  - gost-94-rfc4357-cryptopro-x0c-stream14
+  - gost-94-rfc4357-cryptopro-x0-stream
+  - gost-94-rfc4357-cryptopro-c-stream
+  - gost-94-rfc4357-cryptopro-d-values
+  - gost-2001-test-curve-b
+  - gost-cryptopro-b-256-b
+  - gost-tc26-2012-512-a-b
+  - gost-tc26-2012-512-b-b
+  - gost-tc26-2012-256-a-b
+  - gost-tc26-2012-512-c-b
+  target_capacity_bits: 768
+  best_reachable_tier: A
+  generator:
+  - gost9410-94.lcg32
+  - gost9410-94.lcg16
+  generator_verified: true
+  slicing: 'THE corroborating hypothesis: is any other GOST constant a window of the very LCG stream that produced the CryptoPro-C
+    prime? y ← 97781173·y + 0x123 mod 2^32 run forward from x0 = 3 over 2^24+64 words (covers the 14 words Procedure A′ consumed
+    and 2^24 words after the final state y14), run backward over 2^24 words (as the forward run from x_{−2^24} = 0x47000003,
+    verified), and the 16-bit Procedure-A LCG (19381, 0x123) from 3 over its full 2^16 cycle; 64-bit windows at every byte
+    offset, both endiannesses, both word orders, extended on a hit (the unchanged stage-S code with a single seed)'
+  transforms:
+  - identity
+  - byteswap
+  - reversed-word-order
+  parameter_ranges: 2 × (2^24+64) + 2^16 = 33 620 096 stream positions × 3564 32-bit-word windows over the 27 targets; no
+    free seed or increment (both fixed by the CryptoPro-C recovery)
+  search_bits: 36.8
+  search_bits_basis: log2(33 620 096) + log2(3564) = 25.0 + 11.8
+  era: CryptoPro 2001–2006, one tool generating the 2001 sets in sequence (plausible for the RFC 4357 words and b values);
+    for the 2012-era seeds / Test set it would need the same tool AND state 6–10 years later (implausible, cheap)
+  tags: []
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/tierA/run.py run-cont; results/stageC.jsonl; results.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -36.8
+  tier: noise
+  result: No window of any of the 27 targets (the two seeds, the 2012-512 Test p/b/x, the seven RFC 4357 (x0, c) pairs and
+    their three concatenations, the six d values, the six 2001/2012 b values) occurs in the CryptoPro-C LCG stream within
+    2^24 words forward of x0 = 3 or 2^24 words backward, nor in the 16-bit variant's cycle (expected false hits ≈ 2^(36.8−64)).
+    100/100 planted windows cut from the three streams at random positions in random layouts recovered; 0/1000 null. Wall
+    < 1 s. A hit would have been a direct corroboration (same procedure, zero new parameters) and lifted the CryptoPro-C row
+    to Tier A.
+  commit: 048c385
+  wall_time_s: 1
+- id: p5-gost3-curve-orders-chain-test
+  kind: hypothesis
+  phase: 5
+  target:
+  - gost-2001-test-curve-q
+  - gost-cryptopro-a-256-q
+  - gost-cryptopro-b-256-q
+  - gost-cryptopro-c-xchb-256-q
+  - gost-tc26-2012-512-a-q
+  - gost-tc26-2012-512-b-q
+  - gost-tc26-2012-256-a-q
+  - gost-tc26-2012-512-c-q
+  - gost-tc26-2012-512-test-q
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator:
+  - gost9410-94.procedure-a-prime.lcg16
+  - gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true
+  slicing: 'GOST R 34.10-94 Procedure A / A′ chain test at t = bitlen(q): q−1 must have a ⌊t/2⌋-bit prime factor recursively
+    down to 0x8003 / 0x8000000B (phases/p5/chain_recover.py, unchanged since 8f0a762); (x0, c) recovered algebraically if
+    a chain exists. Pre-run primality: every b, x, y of the 11 sets is composite, so the nine distinct curve orders are the
+    only primes the chain test had not been applied to'
+  transforms: []
+  parameter_ranges: 9 q × 2 word sizes = 18 tests; PARI factorint cap 120 s
+  search_bits: 4.2
+  search_bits_basis: log2(18); pipeline-wide chain-test breadth now 14 + 18 = 32 pairs (5.0 bits, shared with p5-gost-cryptopro-c-prime-procedure-a-repro)
+  era: a curve order is determined by the curve, not drawn from a generator — run because it is cheap
+  tags:
+  - implausible
+  controls:
+    planted_trials: 100
+    planted_recovered: 100
+    null_trials: 1000
+    null_hits: 0
+  source: phases/p5/tierA/run.py run-chain; results/chain.json; full controls phases/p5/results/controls_{A,B,C}.json (identical
+    code path) + smoke 5/5 planted, 0/50 null (14 undecided) in chain.json
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: -4.2
+  tier: noise
+  result: 'No chain for 7 of 9 q at either word size (2001 Test, CryptoPro-A/B/C, 512-A, 512-B, 2012-256-A: q−1 factored,
+    no half-size prime factor; 0–54 s each); the 510-bit q of 512-C and the 511-bit q of the 2012-512 Test set: factorint
+    timed out at 120 s for both widths → undecided (ECM-limited, as every 512-bit target in phases/p5). Undecided is never
+    a hit. Wall 609 s + controls.'
+  commit: 048c385
+  wall_time_s: 900
