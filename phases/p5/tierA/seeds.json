@@ -1,0 +1,65 @@
+{
+ "paper": {
+  "citation": "E. K. Alekseev, V. D. Nikolaev, S. V. Smyshlyaev, 'On the security properties of Russian standardized elliptic curves', Mat. Vopr. Kriptogr. 9:3 (2018) 5-32, Appendix C",
+  "doi": "10.4213/mvk260",
+  "url": "https://www.mathnet.ru/php/getFT.phtml?jrnid=mvk&paperid=260&what=fullt&option_lang=rus",
+  "sha256": "db09c78f3b18316f853be1bdb5308763b3cb8e778cb561f2d63b1ee05c0859cd",
+  "bytes": 190716,
+  "fetched": "2026-12-26",
+  "parser": "phases/p5/tierA/parse_seeds.py (pdftotext -layout)"
+ },
+ "rfc7836": {
+  "url": "https://www.rfc-editor.org/rfc/rfc7836.txt",
+  "sha256": "f92f3197751c5defd87e54b383d399d27f316761c379403af24efc8471577731",
+  "section": "Appendix A.2"
+ },
+ "sets": {
+  "id-tc26-gost-3410-2012-256-paramSetA": {
+   "seed_hex": "97b95756e059d575e605997afea246d795c684fb8774869a9b18538f13f38ac214428d871d12ca109c9a4fe6c4ddf3af26f6386d2d514cccb6d1ab82833c30d0798e9b3037fc86a3b615602ea156e12d30cd6353e67df64282d452a2033cbb03",
+   "H512_seed_hex_paper": "af83be4ec7bac6dded833c44f1d0cf6a18e7b19dea5f4e69bae3c2ccb2f99b070605f6b7c183fa81578bc39cfad518132b9df62897009af7e522c32d6dc7bffb",
+   "delta_hex_paper": "605f6b7c183fa81578bc39cfad518132b9df62897009af7e522c32d6dc7bffb",
+   "p_rfc7836": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffd97",
+   "d_rfc7836": "0x605f6b7c183fa81578bc39cfad518132b9df62897009af7e522c32d6dc7bffb",
+   "delta_paper_equals_d_rfc7836": true,
+   "H512_paper_mod_p_equals_d": false,
+   "H512_paper_last32_mod_p_equals_d": true
+  },
+  "id-tc26-gost-3410-2012-512-paramSetC": {
+   "seed_hex": "1fbb7969b91b3ea08117fb1074bfbf5549dd660763f6a5af0957775b664cb113cfcb91c4a77d279806bcf24a5677f25eaffec66776702ee2c7aa84160750da1dd150aed28c3026ac7ed6d19b97ac2cb5827c0003184713535bfa6524b3e46083",
+   "H512_seed_hex_paper": "9e4f5d8c017d8d9f13a5cf3cdf5bfe4dab402d54198e31ebde28a0621050439ca6b39e0a515c06b304e2ce43e79e369e91a0cfc2bc2a22b4ca302dbb33ee7550",
+   "delta_hex_paper": "9e4f5d8c017d8d9f13a5cf3cdf5bfe4dab402d54198e31ebde28a0621050439ca6b39e0a515c06b304e2ce43e79e369e91a0cfc2bc2a22b4ca302dbb33ee7550",
+   "p_rfc7836": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdc7",
+   "d_rfc7836": "0x9e4f5d8c017d8d9f13a5cf3cdf5bfe4dab402d54198e31ebde28a0621050439ca6b39e0a515c06b304e2ce43e79e369e91a0cfc2bc2a22b4ca302dbb33ee7550",
+   "delta_paper_equals_d_rfc7836": true,
+   "H512_paper_mod_p_equals_d": true
+  }
+ },
+ "rfc7836_edwards": {
+  "id-tc26-gost-3410-2012-256-paramSetA": {
+   "p": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffd97",
+   "a": "0xc2173f1513981673af4892c23035a27ce25e2013bf95aa33b22c656f277e7335",
+   "b": "0x295f9bae7428ed9ccc20e7c359a9d41a22fccd9108e17bf7ba9337a6f8ae9513",
+   "e": "0x1",
+   "d": "0x605f6b7c183fa81578bc39cfad518132b9df62897009af7e522c32d6dc7bffb",
+   "m": "0x1000000000000000000000000000000003f63377f21ed98d70456bd55b0d8319c",
+   "q": "0x400000000000000000000000000000000fd8cddfc87b6635c115af556c360c67",
+   "x": "0x91e38443a5e82c0d880923425712b2bb658b9196932e02c78b2582fe742daa28",
+   "y": "0x32879423ab1a0375895786c4bb46e9565fde0b5344766740af268adb32322e5c",
+   "u": "0xd",
+   "v": "0x60ca1e32aa475b348488c38fab07649ce7ef8dbe87f22e81f92b2592dba300e7"
+  },
+  "id-tc26-gost-3410-2012-512-paramSetC": {
+   "p": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdc7",
+   "a": "0xdc9203e514a721875485a529d2c722fb187bc8980eb866644de41c68e143064546e861c0e2c9edd92ade71f46fcf50ff2ad97f951fda9f2a2eb6546f39689bd3",
+   "b": "0xb4c4ee28cebc6c2c8ac12952cf37f16ac7efb6a9f69f4b57ffda2e4f0de5ade038cbc2fff719d2c18de0284b8bfef3b52b8cc7a5f5bf0a3c8d2319a5312557e1",
+   "e": "0x1",
+   "d": "0x9e4f5d8c017d8d9f13a5cf3cdf5bfe4dab402d54198e31ebde28a0621050439ca6b39e0a515c06b304e2ce43e79e369e91a0cfc2bc2a22b4ca302dbb33ee7550",
+   "m": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff26336e91941aac0130cea7fd451d40b323b6a79e9da6849a5188f3bd1fc08fb4",
+   "q": "0x3fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc98cdba46506ab004c33a9ff5147502cc8eda9e7a769a12694623cef47f023ed",
+   "x": "0xe2e31edfc23de7bdebe241ce593ef5de2295b7a9cbaef021d385f7074cea043aa27272a7ae602bf2a7b9033db9ed3610c6fb85487eae97aac5bc7928c1950148",
+   "y": "0xf5ce40d95b5eb899abbccff5911cb8577939804d6527378b8c108c3d2090ff9be18e2d33e3021ed2ef32d85822423b6304f726aa854bae07d0396e9a9addc40f",
+   "u": "0x12",
+   "v": "0x469af79d1fb1f5e16b99592b77a01e2a0fdfb0d01794368d9a56117f7b38669522dd4b650cf789eebf068c5d139732f0905622c04b2baae7600303ee73001a3d"
+  }
+ }
+}

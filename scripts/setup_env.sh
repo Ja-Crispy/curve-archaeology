@@ -11,7 +11,7 @@ ROOT="$PWD"
 if [ ! -x .venv/bin/python ]; then python3 -m venv .venv; fi
 . .venv/bin/activate
 pip install -q --upgrade pip
-pip install -q cypari gmpy2 numpy pyyaml cysignals fpylll pypdf
+pip install -q cypari gmpy2 numpy pyyaml cysignals fpylll pypdf gostcrypto
 
 # seadata: the PARI host frequently resets connections; the Debian orig tarball is the same 19.2 MB file.
 if [ ! -d .paridata/data/seadata ]; then

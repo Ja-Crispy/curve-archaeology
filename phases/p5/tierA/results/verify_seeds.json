@@ -1,0 +1,377 @@
+{
+ "gostcrypto_version": "1.2.5",
+ "sets": {
+  "id-tc26-gost-3410-2012-256-paramSetA": {
+   "seed_bytes": 96,
+   "H512_equals_paper": true,
+   "d_relation": "last32(H512) mod p == d",
+   "d_relation_holds": true,
+   "paper_delta_equals_rfc_d": true
+  },
+  "id-tc26-gost-3410-2012-512-paramSetC": {
+   "seed_bytes": 96,
+   "H512_equals_paper": true,
+   "d_relation": "H512 mod p == d",
+   "d_relation_holds": true,
+   "paper_delta_equals_rfc_d": true
+  }
+ },
+ "all_ok": true,
+ "params_crosscheck": {
+  "id-GostR3410-2001-TestParamSet": {
+   "all_cross_checked": true,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A",
+     "B",
+     "C"
+    ],
+    "a": [
+     "A",
+     "B",
+     "C"
+    ],
+    "b": [
+     "A",
+     "B",
+     "C"
+    ],
+    "q": [
+     "A",
+     "B",
+     "C"
+    ],
+    "x": [
+     "A",
+     "B",
+     "C"
+    ],
+    "y": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  },
+  "id-GostR3410-2001-CryptoPro-A-ParamSet": {
+   "all_cross_checked": true,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A",
+     "B",
+     "C"
+    ],
+    "a": [
+     "A",
+     "B",
+     "C"
+    ],
+    "b": [
+     "A",
+     "B",
+     "C"
+    ],
+    "q": [
+     "A",
+     "B",
+     "C"
+    ],
+    "x": [
+     "A",
+     "B",
+     "C"
+    ],
+    "y": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  },
+  "id-GostR3410-2001-CryptoPro-B-ParamSet": {
+   "all_cross_checked": true,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A",
+     "B",
+     "C"
+    ],
+    "a": [
+     "A",
+     "B",
+     "C"
+    ],
+    "b": [
+     "A",
+     "B",
+     "C"
+    ],
+    "q": [
+     "A",
+     "B",
+     "C"
+    ],
+    "x": [
+     "A",
+     "B",
+     "C"
+    ],
+    "y": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  },
+  "id-GostR3410-2001-CryptoPro-C-ParamSet": {
+   "all_cross_checked": true,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A",
+     "B",
+     "C"
+    ],
+    "a": [
+     "A",
+     "B",
+     "C"
+    ],
+    "b": [
+     "A",
+     "B",
+     "C"
+    ],
+    "q": [
+     "A",
+     "B",
+     "C"
+    ],
+    "x": [
+     "A",
+     "B",
+     "C"
+    ],
+    "y": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  },
+  "id-GostR3410-2001-CryptoPro-XchA-ParamSet": {
+   "all_cross_checked": false,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A"
+    ],
+    "a": [
+     "A"
+    ],
+    "b": [
+     "A"
+    ],
+    "q": [
+     "A"
+    ],
+    "x": [
+     "A"
+    ],
+    "y": [
+     "A"
+    ]
+   }
+  },
+  "id-GostR3410-2001-CryptoPro-XchB-ParamSet": {
+   "all_cross_checked": false,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A"
+    ],
+    "a": [
+     "A"
+    ],
+    "b": [
+     "A"
+    ],
+    "q": [
+     "A"
+    ],
+    "x": [
+     "A"
+    ],
+    "y": [
+     "A"
+    ]
+   }
+  },
+  "id-tc26-gost-3410-12-512-paramSetA": {
+   "all_cross_checked": true,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A",
+     "B",
+     "C"
+    ],
+    "a": [
+     "A",
+     "B",
+     "C"
+    ],
+    "b": [
+     "A",
+     "B",
+     "C"
+    ],
+    "q": [
+     "A",
+     "B",
+     "C"
+    ],
+    "x": [
+     "A",
+     "B",
+     "C"
+    ],
+    "y": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  },
+  "id-tc26-gost-3410-12-512-paramSetB": {
+   "all_cross_checked": true,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A",
+     "B",
+     "C"
+    ],
+    "a": [
+     "A",
+     "B",
+     "C"
+    ],
+    "b": [
+     "A",
+     "B",
+     "C"
+    ],
+    "q": [
+     "A",
+     "B",
+     "C"
+    ],
+    "x": [
+     "A",
+     "B",
+     "C"
+    ],
+    "y": [
+     "A",
+     "B",
+     "C"
+    ]
+   }
+  },
+  "id-tc26-gost-3410-2012-256-paramSetA": {
+   "all_cross_checked": true,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A",
+     "B"
+    ],
+    "a": [
+     "A",
+     "B"
+    ],
+    "b": [
+     "A",
+     "B"
+    ],
+    "q": [
+     "A",
+     "B"
+    ],
+    "x": [
+     "A",
+     "B"
+    ],
+    "y": [
+     "A",
+     "B"
+    ]
+   }
+  },
+  "id-tc26-gost-3410-2012-512-paramSetC": {
+   "all_cross_checked": true,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A",
+     "B"
+    ],
+    "a": [
+     "A",
+     "B"
+    ],
+    "b": [
+     "A",
+     "B"
+    ],
+    "q": [
+     "A",
+     "B"
+    ],
+    "x": [
+     "A",
+     "B"
+    ],
+    "y": [
+     "A",
+     "B"
+    ]
+   }
+  },
+  "id-tc26-gost-3410-2012-512-paramSetTest": {
+   "all_cross_checked": true,
+   "generator_on_curve": true,
+   "sources": {
+    "p": [
+     "A",
+     "B",
+     "C"
+    ],
+    "a": [
+     "B",
+     "C"
+    ],
+    "b": [
+     "B",
+     "C"
+    ],
+    "q": [
+     "B",
+     "C"
+    ],
+    "x": [
+     "B",
+     "C"
+    ],
+    "y": [
+     "B",
+     "C"
+    ]
+   }
+  }
+ }
+}
