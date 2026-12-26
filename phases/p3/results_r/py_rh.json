@@ -1,0 +1,12 @@
+{
+ "entries": 7498690,
+ "hits": [],
+ "search_bits": 38.30784896942865,
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0
+ },
+ "wall_time_s": 554.2
+}

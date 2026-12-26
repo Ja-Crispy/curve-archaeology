@@ -1,0 +1,4 @@
+{"stage":"RS","gen":"gmp_lc64","tag":"FP-implausible","seed":32793,"position":25637,"target":"plantedS_30","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"gmp_lc64","tag":"FP-implausible","seed":58488,"position":14136,"target":"plantedS_51","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"gmp_lc64","tag":"FP-implausible","seed":61637,"position":42470,"target":"plantedS_54","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

@@ -1,0 +1,2 @@
+{"stage":"RS","gen":"lrand48_lo16","tag":"FP","seed":44601,"position":45576,"target":"plantedS_20","off":0,"f":2,"e":1,"rev":0,"matched_fields":4,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

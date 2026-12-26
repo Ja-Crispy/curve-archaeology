@@ -1,0 +1,6 @@
+{"stage":"RS","gen":"glibc_random3","tag":"FP","seed":7880,"position":47879,"target":"plantedS_19","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"glibc_random3","tag":"FP","seed":11478,"position":4467,"target":"plantedS_84","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"glibc_random3","tag":"FP","seed":18497,"position":12293,"target":"plantedS_52","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"glibc_random3","tag":"FP","seed":20741,"position":53991,"target":"plantedS_44","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"glibc_random3","tag":"FP","seed":26259,"position":48391,"target":"plantedS_47","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

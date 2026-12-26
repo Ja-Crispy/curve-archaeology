@@ -1,0 +1,8 @@
+{"stage":"RS","gen":"gmp2_glue_bsd3","tag":"FP","seed":111,"position":7594,"target":"plantedS_34","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"gmp2_glue_bsd3","tag":"FP","seed":14781,"position":28043,"target":"plantedS_55","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"gmp2_glue_bsd3","tag":"FP","seed":16390,"position":30666,"target":"plantedS_10","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"gmp2_glue_bsd3","tag":"FP","seed":31119,"position":61351,"target":"plantedS_29","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"gmp2_glue_bsd3","tag":"FP","seed":49955,"position":42354,"target":"plantedS_64","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"gmp2_glue_bsd3","tag":"FP","seed":51744,"position":39831,"target":"plantedS_75","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"gmp2_glue_bsd3","tag":"FP","seed":64483,"position":55744,"target":"plantedS_31","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

@@ -1,0 +1,86 @@
+# phases/p3/preregistration.yaml — Phase 3: SECG / X9.62 base points (builder key `secg`)
+# Written 2026-12-26 BEFORE any census or residue run (CLAUDE.md rules 2, 8, 9, 10; PROPOSAL §2 rule 1).
+# The SHA-256 of this file as frozen before the first run is recorded in research/secg.md §0 and in
+# census.json["preregistration_sha256"] / results.json["preregistration_sha256"]; census.py and residue.py
+# refuse to run if the hash changes. Nothing below is edited after the runs; anything learned afterwards
+# goes in results.json / README.md / research/secg.md and is tagged exploratory.
+
+version: 1
+date: 2026-12-26
+phase: 3
+key: secg
+branch_head_at_writing: 5cd8291
+
+# ---------------------------------------------------------------- sources (rule 1)
+sources:
+  sec2_v1:  {file: data/params/secg.json["sec2-v1"], url: "https://www.secg.org/SEC2-Ver-1.0.pdf", sha256: d1b16728ad83888fd656d16b99dc71bcd5541d42d848ffd0de7c62c19010d8c3, role: "primary for the 33 SEC 2 v1.0 curves (p/a/b/G/n/h/seed); the sect field polynomials are parsed here from the same PDF's glyph-decoded text (§3.1 table + per-curve lines) because data/params did not parse them"}
+  sec2_v2:  {file: data/params/secg.json["sec2-v2"], url: "https://www.secg.org/sec2-v2.pdf", sha256: 87b8f3703364ed5b21ba8582e411cc0cbf477bcaa3f4f45e0d6580d1c00d9952, role: "second source for the 20 curves it retains (must agree bit-for-bit)"}
+  x962_1998_draft: {url: "https://safecurves.cr.yp.to/grouper.ieee.org/groups/1363/private/x9-62-09-20-98.pdf", sha256: 6cb44495bf816008afc11cc6cf65124b484654b2d260559dab6dde55e2609da7, role: "primary for the 7 J.5 prime examples (data/params/x962_examples.json) and the 20 J.4 binary examples (parsed here: phases/p3/params.py -> params_p3.json)"}
+  openssl:  {cmd: "openssl ecparam -name <curve> -param_enc explicit -text -noout (OpenSSL 3.0.x)", role: "cross-check for every curve it knows (all but c2onb191v4/v5, c2onb239v4/v5): field polynomial, a, b, G, n, h, seed"}
+  std_curves: {dir: "SCRATCH/dl_x962_2/std-curves (J08nY/std-curves, head pinned in data/params/crosscheck.json)", role: "second cross-check incl. the four c2onb curves"}
+  nist_binary: {file: data/params/nist_binary.json, role: "GNB type T and the App. 6.9 nb->pb top rows for m = 163, 233, 283, 409, 571 (the only pinned normal-basis conversions)"}
+rule_1_policy: "A curve whose primary value disagrees with any available second source is EXCLUDED from the census and listed in census.json['excluded'] (blocks the phase for that curve only). G must be on the curve and n·G = O for every curve used."
+
+# ---------------------------------------------------------------- targets and capacity (§2 rule 1)
+# Census targets: the base points G of every SEC 2 v1.0 curve (15 secp + 18 sect), the SEC 2 v2.0 copies (same
+# curves), the 7 X9.62 J.5 prime examples and the 20 X9.62 J.4 binary examples (16 polynomial-basis, 4 ONB).
+# prime192v1 = secp192r1, prime256v1 = secp256r1, sect163k1 = K-163, sect163r2 = B-163, sect233k1 = K-233, ... (duplicates
+# are kept under both names and marked same_as; search_bits counts distinct curves).
+# Capacity of a base point as a provenance target = bits of x(G) (the y is one bit): 112..571; all can reach Tier A.
+# Capacity of a "stored string" (residue target) = its own bit length after the structural cut (recorded per target in
+# census.json at the end of stage C, before stage R starts). The MinghuaQu residuals (36-52 bits per seed) are
+# ACCOUNTING-ONLY (§2 rule 7): entropy and tabulation, never a PRNG explanation.
+targets:
+  census_curves: "all curves in params_p3.json (expected 60 names, 58 distinct curves)"
+  positive_controls:
+    - {curve: secp256k1, claim: "x(G/2) = 3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63, 166 bits (prior_art secg-generator-writeup-2026; pilot row p3-k1-family-halfpoint-core)"}
+    - {curve: secp112r2, claim: "4R = G with x(R) = x(G_secp112r1) (pilot)"}
+    - {curve: sect163k1, claim: "2R = G with x(R) = 23E21D6019E1211F6BD47EC180256E97 (126 of 163 bits; prior_art k163-halfpoint-observation)"}
+  public_claims_to_confirm: "25 of 69 curves structured (18 newly observed) per the write-up; the write-up itself is not reachable from this container (prior_art url null). Each curve's verdict is reported from the census alone: confirmed / refuted / not-covered."
+
+# ---------------------------------------------------------------- stage C: the census
+census:
+  preimages: "for every curve and every k in K = {1..64} ∪ {h}: ALL solutions R of [k]R = G, i.e. R = (k^-1 mod n)·G + T for every T in H[k], where H = the cofactor subgroup of E(F_q) (|H| = h, enumerated by BFS over n·P for random P until |H| = h) and H[k] its k-torsion. n is prime and > 64 for every curve, so k^-1 mod n exists. Each R is verified by k·R == G with an independent pure-Python addition chain (x962/ec.py), not PARI."
+  representations: "prime curves: integers mod p. Binary curves: polynomial basis as published (SEC 2 / X9.62 PB curves); additionally the normal-basis string for m in {163,233,283,409,571} via the pinned FIPS 186-2 App. 6.9 conversion; the four c2onb curves are published in ONB only: arithmetic is done in PB through a computed field isomorphism (minimal polynomial of the NB generator, see params.py) and every coordinate is scored in the ONB string as published (PB string recorded, tagged non-standard)."
+  scored_values: "x(R) and y(R) of every preimage (both representations where available), plus x(G), y(G) themselves (k = 1)."
+  features:                      # each feature yields `bits` = -log2 P(feature >= observed | uniform value of the field's bit length B)
+    - {id: lz,    def: "leading zero bits: B - bitlen(v); bits = lz"}
+    - {id: tz,    def: "trailing zero bits; bits = tz"}
+    - {id: hw,    def: "Hamming weight w over B bits; bits = -log2 of the two-sided binomial tail P(|W - B/2| >= |w - B/2|)"}
+    - {id: ascii, def: "longest run L of printable ASCII bytes (0x20..0x7E) in the big-endian byte string of v at both nibble alignments (v and v<<4); bits = L*log2(256/95) - 1 for L >= 4, else 0"}
+    - {id: run,   def: "longest run L of one repeated hex digit in hex(v) (leading zeros excluded); bits = 4*(L-1) - log2(len(hex(v)))"}
+    - {id: pi, e, sqrt2 (hex), def: "longest common substring L (hex digits) between hex(v) and the first 2^18 hex digits of π, e, √2 (integer part included; digits COMPUTED here by integer arithmetic, checked against the published leading digits 3.243F6A88 / 2.B7E15162 / 1.6A09E667 in research/secg.md); bits = 4L - log2(2^18) - log2(len(hex v)) - log2(3)"}
+    - {id: pi, e, sqrt2 (dec), def: "same with the first 10^5 decimal digits and dec(v); bits = log2(10)*L - log2(10^5) - log2(len(dec v)) - log2(3)"}
+  statistic: "structure_bits(v) = max over features of bits (max, not sum: conservative)"
+  reporting_threshold: 24          # structure_bits >= 24 ⇒ the coordinate is listed as STRUCTURED (a lead-level event per coordinate before the breadth correction)
+  search_bits_basis: "log2(#coordinate values scored across all distinct curves, all k, all torsion translates, both representations) + log2(#features = 11); the per-coordinate margin = structure_bits - search_bits_census"
+  last_digit_rule_fields: "for every STRUCTURED x(R): gap_down = #consecutive x < x(R) that are not on the curve (count down from x(R)-1 to the first valid x; capped at 4096); for d in 1,2,3: S_d = x(R) with the low d hex digits zeroed, bump_d = x(R) - S_d, first_valid_from_S_d = (every x in [S_d, x(R)) is off the curve); the y-sign record of R: parity of y, y < p - y, y == α^((p+1)/4) (p ≡ 3 mod 4) / for binary the low bit of z = y/x."
+  ranking: "census.json lists every coordinate with structure_bits >= 8 ranked by structure_bits, and the top-5 per curve regardless."
+  controls:
+    null: "for each distinct curve: 20 random points per curve (1160 values, ≥1000), scored by the same pipeline; threshold 24 must give 0 hits; the maximum null structure_bits is recorded"
+    planted: "100 trials: random curve, random k in K, random planting mode in {short value (x = random 48..96-bit integer, bumped upward to the first valid x), ASCII (x = 8..16 random printable bytes, bumped), pi-digits (x = 16..32 consecutive hex digits of π at a random offset, bumped)}, random torsion translate T; G' = k·(R + T); the pipeline on G' must list R at structure_bits >= 24 and rank 1 for that curve; required ≥ 99/100"
+
+# ---------------------------------------------------------------- stage R: the residue (run only after stage C is frozen)
+residue:
+  targets: "every STRUCTURED coordinate of stage C with feature lz, ascii or const as the maximal feature, deduplicated across same_as curves; for each: T_full = the value as its minimal big-endian byte string; T_core = (value >> 4) (last hex digit dropped: the 'stored string' before the bump), as minimal big-endian bytes. Each target id names the curve, k, coordinate, representation and form. The k1 family's shared 38-digit core counts as ONE target (the four x(G/2) values share it; it is entered once as T_core of the secp256k1 value)."
+  minimum_target_bits: 72         # a window stage needs 64 bits beyond alignment; shorter stored strings are accounting-only
+  stages:
+    RS:  {what: "C stage S of phases/p2/b163/sweep_core.c (reused binary, bit-exactness retested here by phases/p2/b163/test_sweep.py): seeds 0..2^16, positions 0..2^16, every seedable class (40 classes: rand48 windows incl. Java next(32), rand() table rows, Delphi, VAX, MINSTD, RANDU, PARI ≤2.3, Borosh, GMP-LC 2^64, MT19937 ×3, CPython MT, glibc/BSD random(), GMP-2 glue), 64-bit window keys at every byte offset, field widths 1/2/4/8, both endiannesses, both orders", hit: "a 64-bit window reproduced", search_bits: "log2(classes) + 16 + 16 + log2(#window keys of the real targets)"}
+    RD:  {what: "C stage D: 39 documented unseeded streams to 2^24 positions; Python: Maple state 1 (base-10^12 chain, see RM), FreeLIP 7157891 limb concatenation (26/30/62) to 2^16, PARI xorgens setrand(1) 32/64-bit words to 2^16 (gens/core/pari.py, verified)", hit: "64-bit window", search_bits: "log2(streams) + log2(positions) + log2(#window keys)"}
+    RF2: {what: "C stage F2: any state at every BIT offset for the 23 F2-eligible LCG windows (48/32/31-bit states), both endiannesses, both orders; a hit needs the whole remaining target reproduced from one state with match_bits - state_bits >= 16", search_bits: "state_bits + log2(tests)"}
+    RM:  {what: "Maple ≤ 9.5 any-state base-10^12 chain test (gens/core/maple.py, spec vectors): for n in 2..8 draws and modulus R in {none, 2^L for L in {bits(T), 8*ceil(bits(T)/8), 128, 160, 192, 256}, 10^d for d in digits(T)..digits(T)+3} and quotient q in 0..2^12: V = T + q*R (q = 0 only for R = none) must decompose in base 10^12 as (s_1, ..., s_n) with every s_i < 10^12 and s_{i+1} = 427419669081·s_i mod 999999999989. Targets: T_full and T_core as integers, plus T_full / T_core read as DECIMAL strings of hex digits is NOT tested (digits a-f exist).", hit: "every recurrence step holds: match_bits = 40*(n-1) >= 40", search_bits: "log2(7 n × 11 R × 2^12 q × 2 forms × #targets)", note: "contains every seeded (seed, position) hypothesis for the chain consumer, so no seeded sweep is needed; the mod-R forms are covered only where chain < 2^12·R (recorded per target)"}
+    RJ:  {what: "java.util.Random / BigInteger(numBits, rnd): new Random(s) for s in 0..2^16 via class java_next32 in RS; any-state via the mrand48 window of RF2 with e=1 (BigInteger's little-endian 4-byte groups); first (masked) word is simply not matched", search_bits: "counted inside RS / RF2"}
+    RH:  {what: "structured hashes: digest(d) for d in the dictionary D below and hash in {md5, sha1, ripemd160, sha256, sha224, sha384, sha512} (SHA-2 tagged implausible for 2000), plus sha1(sha1(d)); match if hex(T) is a substring of hex(digest) or of hex(reversed digest), for T in {T_full, T_core}", hit: "full target as substring: match_bits = bits(T)", search_bits: "log2(|D| × 8 hashes × 2 directions × (digest_hex_len - target_hex_len + 1) × 2 forms × #targets)",
+          dictionary: ["integers 0..2^20: decimal ASCII, hex ASCII lower/upper (no prefix), 1-byte (0..255), 2-byte BE/LE, 4-byte BE/LE, 8-byte BE/LE",
+                       "strings S × {s, s+'\\n', s+'\\0', s.lower(), s.upper()} with S = the 60 curve names, 'secp', 'sect', 'SEC', 'SEC 2', 'SEC2', 'SECG', 'Certicom', 'Certicom Corp', 'Certicom Corp.', 'Certicom Corporation', 'Certicom Research', 'MinghuaQu', 'Minghua Qu', 'minghuaqu', 'Qu', 'Dan Brown', 'Daniel Brown', 'Daniel R. L. Brown', 'Daniel R.L. Brown', 'Scott Vanstone', 'Vanstone', 'Waterloo', 'University of Waterloo', 'Koblitz', 'Neal Koblitz', 'base point', 'basepoint', 'generator', 'G', 'seed', 'SEED', 'x', 'X', 'random', 'point', 'elliptic', 'curve', 'ECC', 'ECDSA', 'ANSI X9.62', 'X9.62', 'IEEE P1363', 'P1363', 'WTLS', 'WAP', 'Bitcoin' (implausible), '' (empty)",
+                       "every SEC 2 / X9.62 / NIST seed as 20 bytes and as hex ASCII (upper, lower); the seed's MinghuaQu prefix/suffix residual nibble strings as bytes (both alignments); seed||i for i in 0..255 (1 byte) and i as 4-byte BE (X9.62-style counters)",
+                       "the curve's own p (or f), a, b, n, h and every other curve's x(G), y(G), x(R_k) for k in {2, h} as minimal BE bytes and as hex ASCII (upper, lower)"]}
+    RX:  {what: "smallest-valid-x rule: for every residue target's R, is x(R) the least valid x >= S_d (d = 1, 2, 3)? Tabulate bump_d and first_valid_from_S_d (already computed in stage C) for every structured R; the family-level statistic = fraction of structured R with first_valid_from_S_1 true. y-sign rules D1..D6 (canonical root, non-canonical, smaller, larger, even, odd; binary: z low bit 0/1) evaluated on the structured R set", hit: "a y-sign rule at N/N over N structured points: match_bits = N, search_bits = log2(6) + log2(3 d-choices)", note: "accounting-level; cannot exceed Tier C for N < 32"}
+    RG:  {what: "reuse graph: for every ordered pair of distinct values (u from curve A, v from curve B) over the value set V = {seed, p/f, a, b, n, x(G), y(G), x(R_k), y(R_k) for k in {2, h}} of all curves (both representations): (i) u == v (exact reuse), (ii) u>>4 == v>>4 (reuse + last-digit bump), (iii) longest common hex substring >= 16 digits; edges listed", hit: "(i)/(ii) with >= 64 bits, or (iii) >= 16 digits: match_bits = shared bits", search_bits: "log2(|V|^2 × 3 tests × (#offsets for (iii)))"}
+    RA:  {what: "MinghuaQu decode: locate the nibble-aligned ASCII 'MinghuaQu' (4D696E676875615175) in every seed (SEC 2, X9.62 J.4, NIST K/B via SEC 2 copies); tabulate offset, prefix residual, suffix residual (nibble strings, bit lengths). Accounting-only tests on the residuals: 32-bit windows at every nibble offset as Unix seconds in [1996-01-01, 2001-12-31] (P = 2^-3.1 per window); residuals as consecutive/arithmetic across curves (sorted differences); residual == a 4-byte BE/LE small integer < 2^16; residuals equal across curves", hit: "none can exceed accounting-only (capacity 36-52 bits, breadth ~#seeds × #offsets); tabulated as targets for later phases"}
+  controls_per_stage: "RS/RD/RF2: planted ≥ 100 (recovered ≥ 99) and null = 1000 random byte strings of the real targets' lengths with 0 hits, planted by the same code path as phases/p2/b163 (py_stream / plant_F2) with my own RNG seed 20261226; RM: 100 planted chain values (random state, random n, random modulus/q) and 1000 random integers of the target sizes; RH: 100 planted digests from random dictionary entries (full and truncated-core forms) and 1000 random targets; RG/RX/RA: planted = 100 synthetic reuse pairs / rule-consistent sets; null = 1000 random value sets."
+  era: "Certicom Research, SEC 2 v1.0 (2000-09-20) and X9.62 (1998-09-20) example curves; tooling: Maple V-6 (Waterloo), Java 1.1-1.3, Solaris/SunOS rand48, MSVC 6 / Watcom / Borland rand(), FreeLIP/NTL, GMP 3, PARI 2.0-2.1, hashes MD5/SHA-1/RIPEMD-160 (SHA-2: implausible before 2001)"
+  not_covered: "MIRACL (unported), Crypto++ (1995+, ANSI X9.17/RandomPool — unported), Security Builder (closed), time-seeded Java (2^40 seeds), Maple ≥ 10 (MT), any two-source mix, PARI ≤2.3 randomi top-word rescale"
+
+# ---------------------------------------------------------------- prior-art sweep (rule 12), at phase start
+prior_art_sweep_2026_12_26: "web search for public work on secp256k1 G/2 and SECG base-point structure: found (a) a Sage gist computing G·(2^-1 mod n) for several SECG curves (no claim), (b) a cryptodeep/publish0x post 'structural anomalies of base points in secpxxxk1 elliptic curves' claiming the 166-bit x(G/2) (page not fetchable: HTTP 403), (c) a Medium post 'What's so special about 79be667e…' (not fetched). No new explanation of the stored strings found. Recorded in research/secg.md."

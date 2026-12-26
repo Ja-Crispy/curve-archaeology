@@ -1,0 +1,1247 @@
+{
+ "seeds": [
+  {
+   "curve": "B-163",
+   "seed": "85e25bfe5c86226cdb12016f7553f9d0e693a268",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 29,
+     "order": "le",
+     "unix": 979963549,
+     "utc": "2001-01-20 04:05:49"
+    }
+   ]
+  },
+  {
+   "curve": "B-233",
+   "seed": "74d59ff07f6b413d0ea14b344b20a2db049b50c3",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 16,
+     "order": "le",
+     "unix": 877371662,
+     "utc": "1997-10-20 18:21:02"
+    },
+    {
+     "nibble_offset": 22,
+     "order": "be",
+     "unix": 877338786,
+     "utc": "1997-10-20 09:13:06"
+    }
+   ]
+  },
+  {
+   "curve": "B-283",
+   "seed": "77e2b07370eb0f832a6dd5b62dfc88cd06bb84be",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 1,
+     "order": "le",
+     "unix": 923216766,
+     "utc": "1999-04-04 09:06:06"
+    },
+    {
+     "nibble_offset": 7,
+     "order": "be",
+     "unix": 923709688,
+     "utc": "1999-04-10 02:01:28"
+    },
+    {
+     "nibble_offset": 9,
+     "order": "le",
+     "unix": 855158798,
+     "utc": "1997-02-05 16:06:38"
+    },
+    {
+     "nibble_offset": 15,
+     "order": "be",
+     "unix": 849796443,
+     "utc": "1996-12-05 14:34:03"
+    }
+   ]
+  },
+  {
+   "curve": "B-409",
+   "seed": "4099b5a457f9d69f79213d094c4bcd4d4262210b",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": []
+  },
+  {
+   "curve": "B-571",
+   "seed": "2aa058f73a0e33ab486b0f610410c53a7f132310",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 2,
+     "order": "le",
+     "unix": 989288608,
+     "utc": "2001-05-08 02:23:28"
+    },
+    {
+     "nibble_offset": 6,
+     "order": "le",
+     "unix": 856570615,
+     "utc": "1997-02-22 00:16:55"
+    },
+    {
+     "nibble_offset": 7,
+     "order": "le",
+     "unix": 987996275,
+     "utc": "2001-04-23 03:24:35"
+    },
+    {
+     "nibble_offset": 8,
+     "order": "be",
+     "unix": 974009259,
+     "utc": "2000-11-12 06:07:39"
+    },
+    {
+     "nibble_offset": 12,
+     "order": "be",
+     "unix": 866863211,
+     "utc": "1997-06-21 03:20:11"
+    },
+    {
+     "nibble_offset": 13,
+     "order": "be",
+     "unix": 984909488,
+     "utc": "2001-03-18 09:58:08"
+    },
+    {
+     "nibble_offset": 24,
+     "order": "le",
+     "unix": 985993220,
+     "utc": "2001-03-30 23:00:20"
+    },
+    {
+     "nibble_offset": 29,
+     "order": "le",
+     "unix": 854697811,
+     "utc": "1997-01-31 08:03:31"
+    },
+    {
+     "nibble_offset": 30,
+     "order": "be",
+     "unix": 981406499,
+     "utc": "2001-02-05 20:54:59"
+    },
+    {
+     "nibble_offset": 31,
+     "order": "le",
+     "unix": 825422247,
+     "utc": "1996-02-27 11:57:27"
+    }
+   ]
+  },
+  {
+   "curve": "c2onb191v4",
+   "seed": "a399387eae54d696e6768756151750e58b416d57",
+   "marker_nibble_offset": 11,
+   "prefix": "a399387eae5",
+   "prefix_bits": 44,
+   "suffix": "0e58b416d57",
+   "suffix_bits": 44,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 1,
+     "order": "be",
+     "unix": 965969898,
+     "utc": "2000-08-11 04:58:18"
+    },
+    {
+     "nibble_offset": 4,
+     "order": "be",
+     "unix": 947826260,
+     "utc": "2000-01-14 05:04:20"
+    }
+   ]
+  },
+  {
+   "curve": "c2onb191v5",
+   "seed": "2d88f7bc545794d696e676875615175973391555",
+   "marker_nibble_offset": 13,
+   "prefix": "2d88f7bc54579",
+   "prefix_bits": 52,
+   "suffix": "973391555",
+   "suffix_bits": 36,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 27,
+     "order": "le",
+     "unix": 865563985,
+     "utc": "1997-06-06 02:26:25"
+    },
+    {
+     "nibble_offset": 28,
+     "order": "le",
+     "unix": 963860759,
+     "utc": "2000-07-17 19:05:59"
+    }
+   ]
+  },
+  {
+   "curve": "c2onb239v4",
+   "seed": "f851638cfa4d696e67687561517556513841bfac",
+   "marker_nibble_offset": 10,
+   "prefix": "f851638cfa",
+   "prefix_bits": 40,
+   "suffix": "56513841bfac",
+   "suffix_bits": 48,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 5,
+     "order": "be",
+     "unix": 953132246,
+     "utc": "2000-03-15 14:57:26"
+    },
+    {
+     "nibble_offset": 26,
+     "order": "le",
+     "unix": 944854645,
+     "utc": "1999-12-10 19:37:25"
+    },
+    {
+     "nibble_offset": 32,
+     "order": "be",
+     "unix": 943833004,
+     "utc": "1999-11-28 23:50:04"
+    }
+   ]
+  },
+  {
+   "curve": "c2pnb163v1",
+   "seed": "d2c0fb15760860def1eef4d696e6768756151754",
+   "marker_nibble_offset": 21,
+   "prefix": "d2c0fb15760860def1eef",
+   "prefix_bits": 84,
+   "suffix": "4",
+   "suffix_bits": 4,
+   "clock_windows_1996_2001": []
+  },
+  {
+   "curve": "c2pnb163v2",
+   "seed": "53814c050d44d696e67687561517580ca4e29ffd",
+   "marker_nibble_offset": 11,
+   "prefix": "53814c050d4",
+   "prefix_bits": 44,
+   "suffix": "80ca4e29ffd",
+   "suffix_bits": 44,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 1,
+     "order": "be",
+     "unix": 940884048,
+     "utc": "1999-10-25 20:40:48"
+    }
+   ]
+  },
+  {
+   "curve": "c2pnb163v3",
+   "seed": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "marker_nibble_offset": 12,
+   "prefix": "50cbf1d95ca9",
+   "prefix_bits": 48,
+   "suffix": "f16a36a3b8",
+   "suffix_bits": 40,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 28,
+     "order": "le",
+     "unix": 912978293,
+     "utc": "1998-12-06 21:04:53"
+    },
+    {
+     "nibble_offset": 31,
+     "order": "le",
+     "unix": 996844310,
+     "utc": "2001-08-03 13:11:50"
+    }
+   ]
+  },
+  {
+   "curve": "c2tnb191v1",
+   "seed": "4e13ca542744d696e67687561517552f279a8c84",
+   "marker_nibble_offset": 11,
+   "prefix": "4e13ca54274",
+   "prefix_bits": 44,
+   "suffix": "52f279a8c84",
+   "suffix_bits": 44,
+   "clock_windows_1996_2001": []
+  },
+  {
+   "curve": "c2tnb191v2",
+   "seed": "0871ef2fef24d696e6768756151758bee0d95c15",
+   "marker_nibble_offset": 11,
+   "prefix": "0871ef2fef2",
+   "prefix_bits": 44,
+   "suffix": "8bee0d95c15",
+   "suffix_bits": 44,
+   "clock_windows_1996_2001": []
+  },
+  {
+   "curve": "c2tnb191v3",
+   "seed": "e053512dc684d696e676875615175067ae786d1f",
+   "marker_nibble_offset": 11,
+   "prefix": "e053512dc68",
+   "prefix_bits": 44,
+   "suffix": "067ae786d1f",
+   "suffix_bits": 44,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 3,
+     "order": "be",
+     "unix": 890428520,
+     "utc": "1998-03-20 21:15:20"
+    }
+   ]
+  },
+  {
+   "curve": "c2tnb239v1",
+   "seed": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "marker_nibble_offset": 6,
+   "prefix": "d34b9a",
+   "prefix_bits": 24,
+   "suffix": "ca71b920bfefb05d",
+   "suffix_bits": 64,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 1,
+     "order": "be",
+     "unix": 884581590,
+     "utc": "1998-01-12 05:06:30"
+    }
+   ]
+  },
+  {
+   "curve": "c2tnb239v2",
+   "seed": "2aa6982fdfa4d696e676875615175d266727277d",
+   "marker_nibble_offset": 11,
+   "prefix": "2aa6982fdfa",
+   "prefix_bits": 44,
+   "suffix": "d266727277d",
+   "suffix_bits": 44,
+   "clock_windows_1996_2001": []
+  },
+  {
+   "curve": "c2tnb239v3",
+   "seed": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "marker_nibble_offset": 6,
+   "prefix": "9e076f",
+   "prefix_bits": 24,
+   "suffix": "e11e9fdd77f92041",
+   "suffix_bits": 64,
+   "clock_windows_1996_2001": []
+  },
+  {
+   "curve": "c2tnb359v1",
+   "seed": "2b354920b724d696e67687561517585ba1332dc6",
+   "marker_nibble_offset": 11,
+   "prefix": "2b354920b72",
+   "prefix_bits": 44,
+   "suffix": "85ba1332dc6",
+   "suffix_bits": 44,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 2,
+     "order": "be",
+     "unix": 893984951,
+     "utc": "1998-05-01 01:09:11"
+    },
+    {
+     "nibble_offset": 28,
+     "order": "le",
+     "unix": 866212696,
+     "utc": "1997-06-13 14:38:16"
+    },
+    {
+     "nibble_offset": 29,
+     "order": "le",
+     "unix": 840153733,
+     "utc": "1996-08-16 00:02:13"
+    }
+   ]
+  },
+  {
+   "curve": "prime192v1",
+   "seed": "3045ae6fc8422f64ed579528d38120eae12196d5",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 19,
+     "order": "le",
+     "unix": 948785785,
+     "utc": "2000-01-25 07:36:25"
+    },
+    {
+     "nibble_offset": 25,
+     "order": "be",
+     "unix": 940707502,
+     "utc": "1999-10-23 19:38:22"
+    }
+   ]
+  },
+  {
+   "curve": "prime192v2",
+   "seed": "31a92ee2029fd10d901b113e990710f0d21ac6b6",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 0,
+     "order": "be",
+     "unix": 833171170,
+     "utc": "1996-05-27 04:26:10"
+    }
+   ]
+  },
+  {
+   "curve": "prime192v3",
+   "seed": "c469684435deb378c4b65ca9591e2a5763059a2e",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 2,
+     "order": "le",
+     "unix": 893675625,
+     "utc": "1998-04-27 11:13:45"
+    },
+    {
+     "nibble_offset": 7,
+     "order": "le",
+     "unix": 938171715,
+     "utc": "1999-09-24 11:15:15"
+    },
+    {
+     "nibble_offset": 8,
+     "order": "be",
+     "unix": 903787384,
+     "utc": "1998-08-22 12:03:04"
+    },
+    {
+     "nibble_offset": 13,
+     "order": "be",
+     "unix": 931941221,
+     "utc": "1999-07-14 08:33:41"
+    }
+   ]
+  },
+  {
+   "curve": "prime239v1",
+   "seed": "e43bb460f0b80cc0c0b075798e948060f8321b7d",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 2,
+     "order": "be",
+     "unix": 1001677040,
+     "utc": "2001-09-28 11:37:20"
+    },
+    {
+     "nibble_offset": 28,
+     "order": "le",
+     "unix": 855138432,
+     "utc": "1997-02-05 10:27:12"
+    }
+   ]
+  },
+  {
+   "curve": "prime239v2",
+   "seed": "e8b4011604095303ca3b8099982be09fcb9ae616",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 9,
+     "order": "le",
+     "unix": 1009816896,
+     "utc": "2001-12-31 16:41:36"
+    },
+    {
+     "nibble_offset": 12,
+     "order": "le",
+     "unix": 1003094867,
+     "utc": "2001-10-14 21:27:47"
+    },
+    {
+     "nibble_offset": 18,
+     "order": "be",
+     "unix": 998283672,
+     "utc": "2001-08-20 05:01:12"
+    }
+   ]
+  },
+  {
+   "curve": "prime239v3",
+   "seed": "7d7374168ffe3471b60a857686a19475d3bfa2ff",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 3,
+     "order": "be",
+     "unix": 927033599,
+     "utc": "1999-05-18 13:19:59"
+    },
+    {
+     "nibble_offset": 6,
+     "order": "le",
+     "unix": 889098006,
+     "utc": "1998-03-05 11:40:06"
+    },
+    {
+     "nibble_offset": 12,
+     "order": "be",
+     "unix": 879867402,
+     "utc": "1997-11-18 15:36:42"
+    },
+    {
+     "nibble_offset": 27,
+     "order": "le",
+     "unix": 995968793,
+     "utc": "2001-07-24 09:59:53"
+    }
+   ]
+  },
+  {
+   "curve": "prime256v1",
+   "seed": "c49d360886e704936a6678e1139d26b7819f7e90",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 4,
+     "order": "be",
+     "unix": 906528487,
+     "utc": "1998-09-23 05:28:07"
+    },
+    {
+     "nibble_offset": 9,
+     "order": "le",
+     "unix": 910782574,
+     "utc": "1998-11-11 11:09:34"
+    },
+    {
+     "nibble_offset": 15,
+     "order": "be",
+     "unix": 916875150,
+     "utc": "1999-01-20 23:32:30"
+    },
+    {
+     "nibble_offset": 19,
+     "order": "le",
+     "unix": 957451879,
+     "utc": "2000-05-04 14:51:19"
+    },
+    {
+     "nibble_offset": 25,
+     "order": "be",
+     "unix": 970091384,
+     "utc": "2000-09-27 21:49:44"
+    }
+   ]
+  },
+  {
+   "curve": "secp112r1",
+   "seed": "00f50b028e4d696e676875615175290472783fb1",
+   "marker_nibble_offset": 10,
+   "prefix": "00f50b028e",
+   "prefix_bits": 40,
+   "suffix": "290472783fb1",
+   "suffix_bits": 48,
+   "clock_windows_1996_2001": []
+  },
+  {
+   "curve": "secp112r2",
+   "seed": "002757a1114d696e6768756151755316c05e0bd4",
+   "marker_nibble_offset": 10,
+   "prefix": "002757a111",
+   "prefix_bits": 40,
+   "suffix": "5316c05e0bd4",
+   "suffix_bits": 48,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 23,
+     "order": "le",
+     "unix": 827660053,
+     "utc": "1996-03-24 09:34:13"
+    },
+    {
+     "nibble_offset": 29,
+     "order": "be",
+     "unix": 829162976,
+     "utc": "1996-04-10 19:02:56"
+    }
+   ]
+  },
+  {
+   "curve": "secp128r1",
+   "seed": "000e0d4d696e6768756151750cc03a4473d03679",
+   "marker_nibble_offset": 6,
+   "prefix": "000e0d",
+   "prefix_bits": 24,
+   "suffix": "0cc03a4473d03679",
+   "suffix_bits": 64,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 22,
+     "order": "le",
+     "unix": 985664629,
+     "utc": "2001-03-27 03:43:49"
+    },
+    {
+     "nibble_offset": 28,
+     "order": "be",
+     "unix": 977564624,
+     "utc": "2000-12-23 09:43:44"
+    },
+    {
+     "nibble_offset": 30,
+     "order": "le",
+     "unix": 919630660,
+     "utc": "1999-02-21 20:57:40"
+    }
+   ]
+  },
+  {
+   "curve": "secp128r2",
+   "seed": "004d696e67687561517512d8f03431fce63b88f4",
+   "marker_nibble_offset": 2,
+   "prefix": "00",
+   "prefix_bits": 8,
+   "suffix": "12d8f03431fce63b88f4",
+   "suffix_bits": 80,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 20,
+     "order": "le",
+     "unix": 888199186,
+     "utc": "1998-02-23 01:59:46"
+    },
+    {
+     "nibble_offset": 22,
+     "order": "le",
+     "unix": 825553112,
+     "utc": "1996-02-29 00:18:32"
+    },
+    {
+     "nibble_offset": 26,
+     "order": "be",
+     "unix": 875691238,
+     "utc": "1997-10-01 07:33:58"
+    },
+    {
+     "nibble_offset": 28,
+     "order": "be",
+     "unix": 838657595,
+     "utc": "1996-07-29 16:26:35"
+    },
+    {
+     "nibble_offset": 28,
+     "order": "le",
+     "unix": 1004993585,
+     "utc": "2001-11-05 20:53:05"
+    }
+   ]
+  },
+  {
+   "curve": "secp160r1",
+   "seed": "1053cde42c14d696e67687561517533bf3f83345",
+   "marker_nibble_offset": 11,
+   "prefix": "1053cde42c1",
+   "prefix_bits": 44,
+   "suffix": "33bf3f83345",
+   "suffix_bits": 44,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 23,
+     "order": "le",
+     "unix": 863326561,
+     "utc": "1997-05-11 04:56:01"
+    },
+    {
+     "nibble_offset": 24,
+     "order": "le",
+     "unix": 995301141,
+     "utc": "2001-07-16 16:32:21"
+    },
+    {
+     "nibble_offset": 29,
+     "order": "be",
+     "unix": 868171651,
+     "utc": "1997-07-06 06:47:31"
+    },
+    {
+     "nibble_offset": 30,
+     "order": "be",
+     "unix": 1005844531,
+     "utc": "2001-11-15 17:15:31"
+    },
+    {
+     "nibble_offset": 30,
+     "order": "le",
+     "unix": 871953211,
+     "utc": "1997-08-19 01:13:31"
+    },
+    {
+     "nibble_offset": 31,
+     "order": "le",
+     "unix": 881016767,
+     "utc": "1997-12-01 22:52:47"
+    }
+   ]
+  },
+  {
+   "curve": "secp160r2",
+   "seed": "b99b99b099b323e02709a4d696e6768756151751",
+   "marker_nibble_offset": 21,
+   "prefix": "b99b99b099b323e02709a",
+   "prefix_bits": 84,
+   "suffix": "1",
+   "suffix_bits": 4,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 5,
+     "order": "le",
+     "unix": 849021339,
+     "utc": "1996-11-26 15:15:39"
+    },
+    {
+     "nibble_offset": 11,
+     "order": "be",
+     "unix": 842924656,
+     "utc": "1996-09-17 01:44:16"
+    }
+   ]
+  },
+  {
+   "curve": "secp192r1",
+   "seed": "3045ae6fc8422f64ed579528d38120eae12196d5",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 19,
+     "order": "le",
+     "unix": 948785785,
+     "utc": "2000-01-25 07:36:25"
+    },
+    {
+     "nibble_offset": 25,
+     "order": "be",
+     "unix": 940707502,
+     "utc": "1999-10-23 19:38:22"
+    }
+   ]
+  },
+  {
+   "curve": "secp224r1",
+   "seed": "bd71344799d5c7fcdc45b59fa3b9ab8f6a948bc5",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 4,
+     "order": "be",
+     "unix": 877107669,
+     "utc": "1997-10-17 17:01:09"
+    },
+    {
+     "nibble_offset": 19,
+     "order": "le",
+     "unix": 1006262619,
+     "utc": "2001-11-20 13:23:39"
+    },
+    {
+     "nibble_offset": 25,
+     "order": "be",
+     "unix": 999995638,
+     "utc": "2001-09-09 00:33:58"
+    }
+   ]
+  },
+  {
+   "curve": "secp256r1",
+   "seed": "c49d360886e704936a6678e1139d26b7819f7e90",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 4,
+     "order": "be",
+     "unix": 906528487,
+     "utc": "1998-09-23 05:28:07"
+    },
+    {
+     "nibble_offset": 9,
+     "order": "le",
+     "unix": 910782574,
+     "utc": "1998-11-11 11:09:34"
+    },
+    {
+     "nibble_offset": 15,
+     "order": "be",
+     "unix": 916875150,
+     "utc": "1999-01-20 23:32:30"
+    },
+    {
+     "nibble_offset": 19,
+     "order": "le",
+     "unix": 957451879,
+     "utc": "2000-05-04 14:51:19"
+    },
+    {
+     "nibble_offset": 25,
+     "order": "be",
+     "unix": 970091384,
+     "utc": "2000-09-27 21:49:44"
+    }
+   ]
+  },
+  {
+   "curve": "secp384r1",
+   "seed": "a335926aa319a27a1d00896a6773a4827acdac73",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 1,
+     "order": "be",
+     "unix": 861480618,
+     "utc": "1997-04-19 20:10:18"
+    },
+    {
+     "nibble_offset": 2,
+     "order": "be",
+     "unix": 898788003,
+     "utc": "1998-06-25 15:20:03"
+    },
+    {
+     "nibble_offset": 3,
+     "order": "le",
+     "unix": 833234521,
+     "utc": "1996-05-27 22:02:01"
+    },
+    {
+     "nibble_offset": 9,
+     "order": "be",
+     "unix": 832186273,
+     "utc": "1996-05-15 18:51:13"
+    },
+    {
+     "nibble_offset": 21,
+     "order": "le",
+     "unix": 980919958,
+     "utc": "2001-01-31 05:45:58"
+    },
+    {
+     "nibble_offset": 27,
+     "order": "be",
+     "unix": 977807276,
+     "utc": "2000-12-26 05:07:56"
+    }
+   ]
+  },
+  {
+   "curve": "secp521r1",
+   "seed": "d09e8800291cb85396cc6717393284aaa0da64ba",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 9,
+     "order": "le",
+     "unix": 965069713,
+     "utc": "2000-07-31 18:55:13"
+    },
+    {
+     "nibble_offset": 15,
+     "order": "be",
+     "unix": 963430001,
+     "utc": "2000-07-12 19:26:41"
+    },
+    {
+     "nibble_offset": 18,
+     "order": "le",
+     "unix": 957835212,
+     "utc": "2000-05-09 01:20:12"
+    },
+    {
+     "nibble_offset": 20,
+     "order": "le",
+     "unix": 842602343,
+     "utc": "1996-09-13 08:12:23"
+    },
+    {
+     "nibble_offset": 24,
+     "order": "be",
+     "unix": 959612074,
+     "utc": "2000-05-29 14:54:34"
+    },
+    {
+     "nibble_offset": 26,
+     "order": "be",
+     "unix": 847555232,
+     "utc": "1996-11-09 16:00:32"
+    }
+   ]
+  },
+  {
+   "curve": "sect113r1",
+   "seed": "10e723ab14d696e6768756151756febf8fcb49a9",
+   "marker_nibble_offset": 9,
+   "prefix": "10e723ab1",
+   "prefix_bits": 36,
+   "suffix": "6febf8fcb49a9",
+   "suffix_bits": 52,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 5,
+     "order": "be",
+     "unix": 984698217,
+     "utc": "2001-03-15 23:16:57"
+    }
+   ]
+  },
+  {
+   "curve": "sect113r2",
+   "seed": "10c0fb15760860def1eef4d696e676875615175d",
+   "marker_nibble_offset": 21,
+   "prefix": "10c0fb15760860def1eef",
+   "prefix_bits": 84,
+   "suffix": "d",
+   "suffix_bits": 4,
+   "clock_windows_1996_2001": []
+  },
+  {
+   "curve": "sect131r1",
+   "seed": "4d696e676875615175985bd3adbada21b43a97e2",
+   "marker_nibble_offset": 0,
+   "prefix": "",
+   "prefix_bits": 0,
+   "suffix": "985bd3adbada21b43a97e2",
+   "suffix_bits": 88,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 17,
+     "order": "le",
+     "unix": 985498969,
+     "utc": "2001-03-25 05:42:49"
+    },
+    {
+     "nibble_offset": 23,
+     "order": "be",
+     "unix": 987475362,
+     "utc": "2001-04-17 02:42:42"
+    },
+    {
+     "nibble_offset": 28,
+     "order": "le",
+     "unix": 984883674,
+     "utc": "2001-03-18 02:47:54"
+    }
+   ]
+  },
+  {
+   "curve": "sect131r2",
+   "seed": "985bd3adbad4d696e676875615175a21b43a97e3",
+   "marker_nibble_offset": 11,
+   "prefix": "985bd3adbad",
+   "prefix_bits": 44,
+   "suffix": "a21b43a97e3",
+   "suffix_bits": 44,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 5,
+     "order": "be",
+     "unix": 987475277,
+     "utc": "2001-04-17 02:41:17"
+    },
+    {
+     "nibble_offset": 28,
+     "order": "le",
+     "unix": 984883546,
+     "utc": "2001-03-18 02:45:46"
+    }
+   ]
+  },
+  {
+   "curve": "sect163r1",
+   "seed": "24b7b137c8a14d696e6768756151756fd0da2e5c",
+   "marker_nibble_offset": 12,
+   "prefix": "24b7b137c8a1",
+   "prefix_bits": 48,
+   "suffix": "6fd0da2e5c",
+   "suffix_bits": 40,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 0,
+     "order": "le",
+     "unix": 934393636,
+     "utc": "1999-08-11 17:47:16"
+    },
+    {
+     "nibble_offset": 6,
+     "order": "be",
+     "unix": 935895373,
+     "utc": "1999-08-29 02:56:13"
+    }
+   ]
+  },
+  {
+   "curve": "sect163r2",
+   "seed": "85e25bfe5c86226cdb12016f7553f9d0e693a268",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 29,
+     "order": "le",
+     "unix": 979963549,
+     "utc": "2001-01-20 04:05:49"
+    }
+   ]
+  },
+  {
+   "curve": "sect193r1",
+   "seed": "103faec74d696e676875615175777fc5b191ef30",
+   "marker_nibble_offset": 8,
+   "prefix": "103faec7",
+   "prefix_bits": 32,
+   "suffix": "777fc5b191ef30",
+   "suffix_bits": 56,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 32,
+     "order": "le",
+     "unix": 821006769,
+     "utc": "1996-01-07 09:26:09"
+    }
+   ]
+  },
+  {
+   "curve": "sect193r2",
+   "seed": "10b7b4d696e676875615175137c8a16fd0da2211",
+   "marker_nibble_offset": 5,
+   "prefix": "10b7b",
+   "prefix_bits": 20,
+   "suffix": "137c8a16fd0da2211",
+   "suffix_bits": 68,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 18,
+     "order": "le",
+     "unix": 928061205,
+     "utc": "1999-05-30 10:46:45"
+    },
+    {
+     "nibble_offset": 24,
+     "order": "be",
+     "unix": 935895407,
+     "utc": "1999-08-29 02:56:47"
+    }
+   ]
+  },
+  {
+   "curve": "sect233r1",
+   "seed": "74d59ff07f6b413d0ea14b344b20a2db049b50c3",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 16,
+     "order": "le",
+     "unix": 877371662,
+     "utc": "1997-10-20 18:21:02"
+    },
+    {
+     "nibble_offset": 22,
+     "order": "be",
+     "unix": 877338786,
+     "utc": "1997-10-20 09:13:06"
+    }
+   ]
+  },
+  {
+   "curve": "sect283r1",
+   "seed": "77e2b07370eb0f832a6dd5b62dfc88cd06bb84be",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 1,
+     "order": "le",
+     "unix": 923216766,
+     "utc": "1999-04-04 09:06:06"
+    },
+    {
+     "nibble_offset": 7,
+     "order": "be",
+     "unix": 923709688,
+     "utc": "1999-04-10 02:01:28"
+    },
+    {
+     "nibble_offset": 9,
+     "order": "le",
+     "unix": 855158798,
+     "utc": "1997-02-05 16:06:38"
+    },
+    {
+     "nibble_offset": 15,
+     "order": "be",
+     "unix": 849796443,
+     "utc": "1996-12-05 14:34:03"
+    }
+   ]
+  },
+  {
+   "curve": "sect409r1",
+   "seed": "4099b5a457f9d69f79213d094c4bcd4d4262210b",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": []
+  },
+  {
+   "curve": "sect571r1",
+   "seed": "2aa058f73a0e33ab486b0f610410c53a7f132310",
+   "marker_nibble_offset": -1,
+   "clock_windows_1996_2001": [
+    {
+     "nibble_offset": 2,
+     "order": "le",
+     "unix": 989288608,
+     "utc": "2001-05-08 02:23:28"
+    },
+    {
+     "nibble_offset": 6,
+     "order": "le",
+     "unix": 856570615,
+     "utc": "1997-02-22 00:16:55"
+    },
+    {
+     "nibble_offset": 7,
+     "order": "le",
+     "unix": 987996275,
+     "utc": "2001-04-23 03:24:35"
+    },
+    {
+     "nibble_offset": 8,
+     "order": "be",
+     "unix": 974009259,
+     "utc": "2000-11-12 06:07:39"
+    },
+    {
+     "nibble_offset": 12,
+     "order": "be",
+     "unix": 866863211,
+     "utc": "1997-06-21 03:20:11"
+    },
+    {
+     "nibble_offset": 13,
+     "order": "be",
+     "unix": 984909488,
+     "utc": "2001-03-18 09:58:08"
+    },
+    {
+     "nibble_offset": 24,
+     "order": "le",
+     "unix": 985993220,
+     "utc": "2001-03-30 23:00:20"
+    },
+    {
+     "nibble_offset": 29,
+     "order": "le",
+     "unix": 854697811,
+     "utc": "1997-01-31 08:03:31"
+    },
+    {
+     "nibble_offset": 30,
+     "order": "be",
+     "unix": 981406499,
+     "utc": "2001-02-05 20:54:59"
+    },
+    {
+     "nibble_offset": 31,
+     "order": "le",
+     "unix": 825422247,
+     "utc": "1996-02-27 11:57:27"
+    }
+   ]
+  }
+ ],
+ "n_seeds": 48,
+ "n_with_marker": 26,
+ "offsets": [
+  0,
+  2,
+  5,
+  6,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  21
+ ],
+ "residual_reuse": [
+  {
+   "curves": [
+    "sect131r1",
+    "sect131r2"
+   ],
+   "shared": "985bd3adbada21b43a97e",
+   "digits": 21
+  },
+  {
+   "curves": [
+    "c2pnb163v1",
+    "sect113r2"
+   ],
+   "shared": "c0fb15760860def1eef",
+   "digits": 19
+  },
+  {
+   "curves": [
+    "sect163r1",
+    "sect193r2"
+   ],
+   "shared": "b7b137c8a16fd0da2",
+   "digits": 17
+  }
+ ],
+ "clock_test": {
+  "windows_tested": 3168,
+  "expected_chance_hits": 139.69459459930658,
+  "observed": 121,
+  "null_1000_seeds_hits": 2887,
+  "null_expected": 2910.3040541522205
+ },
+ "equal_residuals": [],
+ "small_integer_residuals": [
+  {
+   "curve": "c2pnb163v1",
+   "part": "suffix",
+   "value": 4
+  },
+  {
+   "curve": "secp128r1",
+   "part": "prefix",
+   "value": 3597
+  },
+  {
+   "curve": "secp128r2",
+   "part": "prefix",
+   "value": 0
+  },
+  {
+   "curve": "secp160r2",
+   "part": "suffix",
+   "value": 1
+  },
+  {
+   "curve": "sect113r2",
+   "part": "suffix",
+   "value": 13
+  }
+ ],
+ "capacity_note": "prefix/suffix residuals are 36-52 bits: accounting-only (PROPOSAL \u00a72 rule 7)",
+ "search_bits": 11.62935662007961,
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0,
+  "note": "planted: the marker search is deterministic string matching (100/100 synthetic seeds with the marker at random nibble offsets recovered); null = the clock-window chance rate above"
+ },
+ "wall_time_s": 0.0
+}

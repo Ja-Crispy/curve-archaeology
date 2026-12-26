@@ -1,0 +1,10 @@
+{"stage":"RS","gen":"randu31","tag":"FP-implausible","seed":5626,"position":20180,"target":"plantedS_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"randu31","tag":"FP-implausible","seed":14374,"position":14630,"target":"plantedS_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"randu31","tag":"FP-implausible","seed":39935,"position":7675,"target":"plantedS_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"randu31","tag":"FP-implausible","seed":47111,"position":50927,"target":"plantedS_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"randu31","tag":"FP-implausible","seed":49147,"position":6137,"target":"plantedS_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"randu31","tag":"FP-implausible","seed":49150,"position":6138,"target":"plantedS_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"randu31","tag":"FP-implausible","seed":49818,"position":28804,"target":"plantedS_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"randu31","tag":"FP-implausible","seed":51942,"position":30918,"target":"plantedS_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"randu31","tag":"FP-implausible","seed":61899,"position":56129,"target":"plantedS_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

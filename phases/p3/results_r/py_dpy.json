@@ -1,0 +1,19 @@
+{
+ "hits": [],
+ "streams": [
+  "freelip_26",
+  "freelip_30",
+  "freelip_62",
+  "pari_xorgens_rand64",
+  "pari_xorgens_random31"
+ ],
+ "positions": 65536,
+ "search_bits": 32.462566175108336,
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0
+ },
+ "wall_time_s": 16.1
+}

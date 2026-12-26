@@ -1,0 +1,1722 @@
+{
+ "preregistration_sha256": "aede3537c7cc6ae8007961ddcbf59d638445d7832a3bf77b92cc0603a9e580e7",
+ "threshold": 24.0,
+ "null": {
+  "trials": 2920,
+  "hits": 0,
+  "max_structure_bits": 13.3,
+  "histogram": {
+   "0": 1196,
+   "4": 1605,
+   "8": 116,
+   "12": 3
+  },
+  "per_curve_points": 20
+ },
+ "planted": {
+  "trials": 100,
+  "recovered": 100,
+  "rows": [
+   {
+    "curve": "c2tnb191v1",
+    "k": 24,
+    "mode": "pi",
+    "base_bits": 104,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 87.0,
+    "rank1": true,
+    "top": {
+     "k": 24,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 87.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb239v1",
+    "k": 52,
+    "mode": "short",
+    "base_bits": 50,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 189.0,
+    "rank1": true,
+    "top": {
+     "k": 52,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 189.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb431r1",
+    "k": 10080,
+    "mode": "ascii",
+    "base_bits": 103,
+    "bump": 1,
+    "torsion": true,
+    "structure_bits": 328.0,
+    "rank1": true,
+    "top": {
+     "k": 10080,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 328.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect113r1",
+    "k": 51,
+    "mode": "pi",
+    "base_bits": 95,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 67.83,
+    "rank1": true,
+    "top": {
+     "k": 51,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 67.83,
+     "feature": "pi_hex"
+    }
+   },
+   {
+    "curve": "c2tnb359v1",
+    "k": 76,
+    "mode": "pi",
+    "base_bits": 76,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 283.0,
+    "rank1": true,
+    "top": {
+     "k": 76,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 283.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp160r1",
+    "k": 36,
+    "mode": "ascii",
+    "base_bits": 110,
+    "bump": 3,
+    "torsion": false,
+    "structure_bits": 50.0,
+    "rank1": true,
+    "top": {
+     "k": 36,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 50.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb208w1",
+    "k": 65096,
+    "mode": "ascii",
+    "base_bits": 78,
+    "bump": 2,
+    "torsion": true,
+    "structure_bits": 130.0,
+    "rank1": true,
+    "top": {
+     "k": 65096,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 130.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp192k1",
+    "k": 20,
+    "mode": "pi",
+    "base_bits": 116,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 87.56,
+    "rank1": true,
+    "top": {
+     "k": 20,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 87.56,
+     "feature": "pi_hex"
+    }
+   },
+   {
+    "curve": "sect163r1",
+    "k": 51,
+    "mode": "pi",
+    "base_bits": 80,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 83.0,
+    "rank1": true,
+    "top": {
+     "k": 51,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 83.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb191v1",
+    "k": 56,
+    "mode": "ascii",
+    "base_bits": 87,
+    "bump": 1,
+    "torsion": true,
+    "structure_bits": 104.0,
+    "rank1": true,
+    "top": {
+     "k": 56,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 104.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224k1",
+    "k": 59,
+    "mode": "pi",
+    "base_bits": 112,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 112.0,
+    "rank1": true,
+    "top": {
+     "k": 59,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 112.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb191v2",
+    "k": 54,
+    "mode": "pi",
+    "base_bits": 90,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 101.0,
+    "rank1": true,
+    "top": {
+     "k": 54,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 101.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224k1",
+    "k": 42,
+    "mode": "short",
+    "base_bits": 63,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 161.0,
+    "rank1": true,
+    "top": {
+     "k": 42,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 161.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb191v2",
+    "k": 60,
+    "mode": "pi",
+    "base_bits": 63,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 128.0,
+    "rank1": true,
+    "top": {
+     "k": 60,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 128.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect233r1",
+    "k": 55,
+    "mode": "short",
+    "base_bits": 53,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 180.0,
+    "rank1": true,
+    "top": {
+     "k": 55,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 180.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb176w1",
+    "k": 65390,
+    "mode": "pi",
+    "base_bits": 84,
+    "bump": 3,
+    "torsion": true,
+    "structure_bits": 92.0,
+    "rank1": true,
+    "top": {
+     "k": 65390,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 92.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "prime192v2",
+    "k": 25,
+    "mode": "pi",
+    "base_bits": 119,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 95.51,
+    "rank1": true,
+    "top": {
+     "k": 25,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 95.51,
+     "feature": "pi_hex"
+    }
+   },
+   {
+    "curve": "sect163r1",
+    "k": 1,
+    "mode": "ascii",
+    "base_bits": 63,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 100.0,
+    "rank1": true,
+    "top": {
+     "k": 1,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 100.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect131r2",
+    "k": 53,
+    "mode": "pi",
+    "base_bits": 120,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 91.51,
+    "rank1": true,
+    "top": {
+     "k": 53,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 91.51,
+     "feature": "pi_hex"
+    }
+   },
+   {
+    "curve": "c2pnb208w1",
+    "k": 65096,
+    "mode": "ascii",
+    "base_bits": 95,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 113.0,
+    "rank1": true,
+    "top": {
+     "k": 65096,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 113.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp256k1",
+    "k": 63,
+    "mode": "short",
+    "base_bits": 70,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 186.0,
+    "rank1": true,
+    "top": {
+     "k": 63,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 186.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect239k1",
+    "k": 52,
+    "mode": "ascii",
+    "base_bits": 119,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 120.0,
+    "rank1": true,
+    "top": {
+     "k": 52,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 120.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb191v2",
+    "k": 26,
+    "mode": "ascii",
+    "base_bits": 103,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 88.0,
+    "rank1": true,
+    "top": {
+     "k": 26,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 88.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb431r1",
+    "k": 10080,
+    "mode": "ascii",
+    "base_bits": 118,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 313.0,
+    "rank1": true,
+    "top": {
+     "k": 10080,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 313.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb163v1",
+    "k": 9,
+    "mode": "short",
+    "base_bits": 61,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 102.0,
+    "rank1": true,
+    "top": {
+     "k": 9,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 102.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect163r1",
+    "k": 14,
+    "mode": "short",
+    "base_bits": 49,
+    "bump": 1,
+    "torsion": true,
+    "structure_bits": 114.0,
+    "rank1": true,
+    "top": {
+     "k": 14,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 114.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2onb191v5",
+    "k": 30,
+    "mode": "short",
+    "base_bits": 93,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 98.0,
+    "rank1": true,
+    "top": {
+     "k": 30,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 98.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "prime192v3",
+    "k": 15,
+    "mode": "short",
+    "base_bits": 57,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 135.0,
+    "rank1": true,
+    "top": {
+     "k": 15,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 135.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb359v1",
+    "k": 76,
+    "mode": "short",
+    "base_bits": 53,
+    "bump": 1,
+    "torsion": true,
+    "structure_bits": 306.0,
+    "rank1": true,
+    "top": {
+     "k": 76,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 306.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224k1",
+    "k": 12,
+    "mode": "pi",
+    "base_bits": 115,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 109.0,
+    "rank1": true,
+    "top": {
+     "k": 12,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 109.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect571r1",
+    "k": 34,
+    "mode": "short",
+    "base_bits": 63,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 508.0,
+    "rank1": true,
+    "top": {
+     "k": 34,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 508.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb163v1",
+    "k": 57,
+    "mode": "ascii",
+    "base_bits": 118,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 45.0,
+    "rank1": true,
+    "top": {
+     "k": 57,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 45.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect113r2",
+    "k": 53,
+    "mode": "pi",
+    "base_bits": 68,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 45.0,
+    "rank1": true,
+    "top": {
+     "k": 53,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 45.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb163v2",
+    "k": 36,
+    "mode": "short",
+    "base_bits": 74,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 89.0,
+    "rank1": true,
+    "top": {
+     "k": 36,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 89.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb191v2",
+    "k": 22,
+    "mode": "ascii",
+    "base_bits": 63,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 128.0,
+    "rank1": true,
+    "top": {
+     "k": 22,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 128.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp384r1",
+    "k": 23,
+    "mode": "short",
+    "base_bits": 62,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 322.0,
+    "rank1": true,
+    "top": {
+     "k": 23,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 322.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp384r1",
+    "k": 34,
+    "mode": "pi",
+    "base_bits": 100,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 284.0,
+    "rank1": true,
+    "top": {
+     "k": 34,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 284.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp112r2",
+    "k": 12,
+    "mode": "pi",
+    "base_bits": 74,
+    "bump": 2,
+    "torsion": true,
+    "structure_bits": 48.17,
+    "rank1": true,
+    "top": {
+     "k": 12,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 48.17,
+     "feature": "pi_hex"
+    }
+   },
+   {
+    "curve": "sect163r2",
+    "k": 55,
+    "mode": "ascii",
+    "base_bits": 71,
+    "bump": 3,
+    "torsion": false,
+    "structure_bits": 92.0,
+    "rank1": true,
+    "top": {
+     "k": 55,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 92.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect233k1",
+    "k": 14,
+    "mode": "short",
+    "base_bits": 89,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 144.0,
+    "rank1": true,
+    "top": {
+     "k": 14,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 144.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224r1",
+    "k": 33,
+    "mode": "short",
+    "base_bits": 55,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 169.0,
+    "rank1": true,
+    "top": {
+     "k": 33,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 169.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb431r1",
+    "k": 10080,
+    "mode": "ascii",
+    "base_bits": 87,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 344.0,
+    "rank1": true,
+    "top": {
+     "k": 10080,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 344.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224k1",
+    "k": 36,
+    "mode": "short",
+    "base_bits": 89,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 135.0,
+    "rank1": true,
+    "top": {
+     "k": 36,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 135.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp160k1",
+    "k": 1,
+    "mode": "short",
+    "base_bits": 61,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 99.0,
+    "rank1": true,
+    "top": {
+     "k": 1,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 99.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect233r1",
+    "k": 23,
+    "mode": "pi",
+    "base_bits": 112,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 121.0,
+    "rank1": true,
+    "top": {
+     "k": 23,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 121.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb368w1",
+    "k": 65392,
+    "mode": "pi",
+    "base_bits": 119,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 249.0,
+    "rank1": true,
+    "top": {
+     "k": 65392,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 249.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect131r1",
+    "k": 8,
+    "mode": "ascii",
+    "base_bits": 103,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 28.0,
+    "rank1": true,
+    "top": {
+     "k": 8,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 28.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect163r2",
+    "k": 50,
+    "mode": "pi",
+    "base_bits": 92,
+    "bump": 1,
+    "torsion": true,
+    "structure_bits": 71.0,
+    "rank1": true,
+    "top": {
+     "k": 50,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 71.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect571r1",
+    "k": 52,
+    "mode": "short",
+    "base_bits": 70,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 501.0,
+    "rank1": true,
+    "top": {
+     "k": 52,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 501.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp256k1",
+    "k": 25,
+    "mode": "short",
+    "base_bits": 58,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 198.0,
+    "rank1": true,
+    "top": {
+     "k": 25,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 198.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect571r1",
+    "k": 48,
+    "mode": "short",
+    "base_bits": 95,
+    "bump": 1,
+    "torsion": true,
+    "structure_bits": 476.0,
+    "rank1": true,
+    "top": {
+     "k": 48,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 476.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb272w1",
+    "k": 65286,
+    "mode": "pi",
+    "base_bits": 112,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 160.0,
+    "rank1": true,
+    "top": {
+     "k": 65286,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 160.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp128r1",
+    "k": 53,
+    "mode": "ascii",
+    "base_bits": 87,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 41.0,
+    "rank1": true,
+    "top": {
+     "k": 53,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 41.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect233k1",
+    "k": 20,
+    "mode": "pi",
+    "base_bits": 103,
+    "bump": 2,
+    "torsion": true,
+    "structure_bits": 130.0,
+    "rank1": true,
+    "top": {
+     "k": 20,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 130.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect233k1",
+    "k": 25,
+    "mode": "ascii",
+    "base_bits": 103,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 130.0,
+    "rank1": true,
+    "top": {
+     "k": 25,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 130.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb163v1",
+    "k": 37,
+    "mode": "pi",
+    "base_bits": 95,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 71.83,
+    "rank1": true,
+    "top": {
+     "k": 37,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 71.83,
+     "feature": "pi_hex"
+    }
+   },
+   {
+    "curve": "c2pnb176w1",
+    "k": 65390,
+    "mode": "pi",
+    "base_bits": 80,
+    "bump": 1,
+    "torsion": true,
+    "structure_bits": 96.0,
+    "rank1": true,
+    "top": {
+     "k": 65390,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 96.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb239v3",
+    "k": 59,
+    "mode": "ascii",
+    "base_bits": 103,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 136.0,
+    "rank1": true,
+    "top": {
+     "k": 59,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 136.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb163v1",
+    "k": 51,
+    "mode": "short",
+    "base_bits": 77,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 86.0,
+    "rank1": true,
+    "top": {
+     "k": 51,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 86.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect163r2",
+    "k": 12,
+    "mode": "short",
+    "base_bits": 74,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 89.0,
+    "rank1": true,
+    "top": {
+     "k": 12,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 89.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect283r1",
+    "k": 43,
+    "mode": "short",
+    "base_bits": 83,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 200.0,
+    "rank1": true,
+    "top": {
+     "k": 43,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 200.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect239k1",
+    "k": 32,
+    "mode": "short",
+    "base_bits": 76,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 163.0,
+    "rank1": true,
+    "top": {
+     "k": 32,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 163.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect409r1",
+    "k": 4,
+    "mode": "ascii",
+    "base_bits": 126,
+    "bump": 1,
+    "torsion": true,
+    "structure_bits": 283.0,
+    "rank1": true,
+    "top": {
+     "k": 4,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 283.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp160r2",
+    "k": 51,
+    "mode": "short",
+    "base_bits": 61,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 99.0,
+    "rank1": true,
+    "top": {
+     "k": 51,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 99.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224k1",
+    "k": 36,
+    "mode": "pi",
+    "base_bits": 124,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 100.0,
+    "rank1": true,
+    "top": {
+     "k": 36,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 100.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect571r1",
+    "k": 2,
+    "mode": "short",
+    "base_bits": 80,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 491.0,
+    "rank1": true,
+    "top": {
+     "k": 2,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 491.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp160r2",
+    "k": 15,
+    "mode": "ascii",
+    "base_bits": 63,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 97.0,
+    "rank1": true,
+    "top": {
+     "k": 15,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 97.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp192r1",
+    "k": 32,
+    "mode": "ascii",
+    "base_bits": 86,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 106.0,
+    "rank1": true,
+    "top": {
+     "k": 32,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 106.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb163v2",
+    "k": 54,
+    "mode": "short",
+    "base_bits": 57,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 106.0,
+    "rank1": true,
+    "top": {
+     "k": 54,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 106.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp160k1",
+    "k": 1,
+    "mode": "pi",
+    "base_bits": 107,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 83.66,
+    "rank1": true,
+    "top": {
+     "k": 1,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 83.66,
+     "feature": "pi_hex"
+    }
+   },
+   {
+    "curve": "prime192v3",
+    "k": 23,
+    "mode": "ascii",
+    "base_bits": 71,
+    "bump": 4,
+    "torsion": false,
+    "structure_bits": 121.0,
+    "rank1": true,
+    "top": {
+     "k": 23,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 121.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect233k1",
+    "k": 44,
+    "mode": "ascii",
+    "base_bits": 87,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 146.0,
+    "rank1": true,
+    "top": {
+     "k": 44,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 146.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect571r1",
+    "k": 40,
+    "mode": "pi",
+    "base_bits": 96,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 475.0,
+    "rank1": true,
+    "top": {
+     "k": 40,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 475.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp160k1",
+    "k": 48,
+    "mode": "short",
+    "base_bits": 64,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 96.0,
+    "rank1": true,
+    "top": {
+     "k": 48,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 96.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp256r1",
+    "k": 2,
+    "mode": "short",
+    "base_bits": 53,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 203.0,
+    "rank1": true,
+    "top": {
+     "k": 2,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 203.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect193r2",
+    "k": 10,
+    "mode": "short",
+    "base_bits": 67,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 126.0,
+    "rank1": true,
+    "top": {
+     "k": 10,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 126.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb191v3",
+    "k": 36,
+    "mode": "short",
+    "base_bits": 65,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 126.0,
+    "rank1": true,
+    "top": {
+     "k": 36,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 126.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb272w1",
+    "k": 65286,
+    "mode": "short",
+    "base_bits": 90,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 182.0,
+    "rank1": true,
+    "top": {
+     "k": 65286,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 182.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect163r2",
+    "k": 46,
+    "mode": "short",
+    "base_bits": 92,
+    "bump": 2,
+    "torsion": true,
+    "structure_bits": 71.0,
+    "rank1": true,
+    "top": {
+     "k": 46,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 71.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "prime192v3",
+    "k": 28,
+    "mode": "ascii",
+    "base_bits": 70,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 122.0,
+    "rank1": true,
+    "top": {
+     "k": 28,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 122.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb163v2",
+    "k": 5,
+    "mode": "pi",
+    "base_bits": 87,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 76.0,
+    "rank1": true,
+    "top": {
+     "k": 5,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 76.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect193r1",
+    "k": 57,
+    "mode": "ascii",
+    "base_bits": 71,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 122.0,
+    "rank1": true,
+    "top": {
+     "k": 57,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 122.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp521r1",
+    "k": 57,
+    "mode": "ascii",
+    "base_bits": 63,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 458.0,
+    "rank1": true,
+    "top": {
+     "k": 57,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 458.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "prime192v2",
+    "k": 57,
+    "mode": "ascii",
+    "base_bits": 71,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 121.0,
+    "rank1": true,
+    "top": {
+     "k": 57,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 121.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224r1",
+    "k": 34,
+    "mode": "ascii",
+    "base_bits": 79,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 145.0,
+    "rank1": true,
+    "top": {
+     "k": 34,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 145.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "prime256v1",
+    "k": 26,
+    "mode": "short",
+    "base_bits": 82,
+    "bump": 2,
+    "torsion": false,
+    "structure_bits": 174.0,
+    "rank1": true,
+    "top": {
+     "k": 26,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 174.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb163v1",
+    "k": 2,
+    "mode": "short",
+    "base_bits": 61,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 102.0,
+    "rank1": true,
+    "top": {
+     "k": 2,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 102.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb191v2",
+    "k": 26,
+    "mode": "short",
+    "base_bits": 69,
+    "bump": 1,
+    "torsion": true,
+    "structure_bits": 122.0,
+    "rank1": true,
+    "top": {
+     "k": 26,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 122.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb368w1",
+    "k": 65392,
+    "mode": "pi",
+    "base_bits": 122,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 246.0,
+    "rank1": true,
+    "top": {
+     "k": 65392,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 246.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb431r1",
+    "k": 10080,
+    "mode": "ascii",
+    "base_bits": 86,
+    "bump": 0,
+    "torsion": true,
+    "structure_bits": 345.0,
+    "rank1": true,
+    "top": {
+     "k": 10080,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 345.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224r1",
+    "k": 21,
+    "mode": "pi",
+    "base_bits": 78,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 146.0,
+    "rank1": true,
+    "top": {
+     "k": 21,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 146.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect409k1",
+    "k": 50,
+    "mode": "ascii",
+    "base_bits": 110,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 299.0,
+    "rank1": true,
+    "top": {
+     "k": 50,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 299.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224r1",
+    "k": 8,
+    "mode": "short",
+    "base_bits": 83,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 141.0,
+    "rank1": true,
+    "top": {
+     "k": 8,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 141.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2pnb368w1",
+    "k": 65392,
+    "mode": "short",
+    "base_bits": 55,
+    "bump": 2,
+    "torsion": true,
+    "structure_bits": 313.0,
+    "rank1": true,
+    "top": {
+     "k": 65392,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 313.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb191v3",
+    "k": 54,
+    "mode": "pi",
+    "base_bits": 67,
+    "bump": 2,
+    "torsion": true,
+    "structure_bits": 124.0,
+    "rank1": true,
+    "top": {
+     "k": 54,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 124.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect193r2",
+    "k": 53,
+    "mode": "short",
+    "base_bits": 47,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 146.0,
+    "rank1": true,
+    "top": {
+     "k": 53,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 146.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect283r1",
+    "k": 52,
+    "mode": "ascii",
+    "base_bits": 111,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 172.0,
+    "rank1": true,
+    "top": {
+     "k": 52,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 172.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "secp224k1",
+    "k": 21,
+    "mode": "short",
+    "base_bits": 57,
+    "bump": 0,
+    "torsion": false,
+    "structure_bits": 167.0,
+    "rank1": true,
+    "top": {
+     "k": 21,
+     "coord": "x",
+     "rep": "fp",
+     "structure_bits": 167.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "sect113r2",
+    "k": 38,
+    "mode": "ascii",
+    "base_bits": 71,
+    "bump": 1,
+    "torsion": false,
+    "structure_bits": 42.0,
+    "rank1": true,
+    "top": {
+     "k": 38,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 42.0,
+     "feature": "lz"
+    }
+   },
+   {
+    "curve": "c2tnb239v2",
+    "k": 60,
+    "mode": "short",
+    "base_bits": 59,
+    "bump": 2,
+    "torsion": true,
+    "structure_bits": 180.0,
+    "rank1": true,
+    "top": {
+     "k": 60,
+     "coord": "x",
+     "rep": "pb",
+     "structure_bits": 180.0,
+     "feature": "lz"
+    }
+   }
+  ]
+ }
+}
