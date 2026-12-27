@@ -1,0 +1,7 @@
+{"stage":"S1a","gen":"mt19937_2002","tag":"FP-implausible","seed":3205,"position":7712,"target":"plantedS1a_88","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"mt19937_2002","tag":"FP-implausible","seed":28618,"position":44535,"target":"plantedS1a_54","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"mt19937_2002","tag":"FP-implausible","seed":32234,"position":30319,"target":"plantedS1a_82","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"mt19937_2002","tag":"FP-implausible","seed":42974,"position":43230,"target":"plantedS1a_22","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"mt19937_2002","tag":"FP-implausible","seed":50787,"position":12344,"target":"plantedS1a_53","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"mt19937_2002","tag":"FP-implausible","seed":63192,"position":35071,"target":"plantedS1a_46","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

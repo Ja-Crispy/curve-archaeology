@@ -1,0 +1,142 @@
+# phases/p5/registry_rows.yaml — rows for registry/hypotheses.yaml (lead merges; this agent did not edit registry/).
+# Produced 2026-12-24 by the Phase 5 GOST sub-phase (research/gost.md). Commit hash: fill at merge.
+# Also for registry/budget.yaml: gost-cryptopro-c-xchb-256-field-prime-p.spent += {rows: [p5-gost-cryptopro-c-prime-procedure-a-repro], search_bits: 4, note: "measured: 7 primes × 2 LCGs"}
+# (the pilot row's 4-bit estimate is now measured; cumulative stays 4 since the re-run supersedes the pilot row's spend).
+
+- id: p5-gost-cryptopro-c-prime-procedure-a-repro
+  kind: hypothesis
+  phase: 5
+  supersedes: p5-gost-cryptopro-c-prime-procedure-a
+  target: gost-cryptopro-c-xchb-256-field-prime-p
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true          # gens/core/gost.py: RFC 4357 Test set (A, 16-bit) + seven CryptoPro sets (B′, 32-bit), commit ebe2102
+  slicing: "GOST R 34.10-94 Procedure A′ (ceiling in step 9), t = 256: chain 0x8000000B → 64 → 128 → 256 bits; LCG words y0 = x0, y1 (level 64), y2..y5 (level 128), y6..y13 (level 256)"
+  transforms: []
+  parameter_ranges: "x0, c ∈ [0, 2³²) recovered algebraically (no enumeration): factor p−1 → chain → (y4, y5) from (p1−1)/p2 → c = y5 − a·y4, x0 = a⁻⁴(y4 − S4·c). Found: x0 = 3, c = 0x123; unique over candidate offsets j ≤ 4096 and ≤ 4 redraws"
+  search_bits: 4
+  search_bits_basis: "measured: chain test applied to 7 distinct GOST field primes × 2 LCG word sizes (16, 32) = 14 (generator, target) pairs → log2 14 = 3.8 → 4; the algebraic recovery enumerates nothing"
+  era: "CryptoPro, GOST R 34.10-2001 parameter sets (RFC 4357, Jan 2006; sets date 2001–2005); generator = the agency's own 1994 standard, used with published seeds for the 34.10-94 sets in the same RFC"
+  tags: [one-target]
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p5/ (gost_prime.py, chain_recover.py, results/); research/gost.md"
+  provenance: repo
+  status: reproduced
+  method: algebraic
+  recovered_seed_bits: 64
+  forward_reproduction: bit-exact
+  match_bits: 256
+  margin: 188
+  tier: C
+  tier_basis: "rule-3 algebraic: 256 − 64 (x0, c as full 32-bit words) − 4 = 188 (nominal A); alternative accountings: small-seed x0, c ≤ 2¹⁶ → 256 − 32 − 4 = 220; actual widths 2 + 9 bits → 241. Capped at B by rule 5 (one target: no 2001/2012 sibling prime has a chain — see p5-gost-chain-survey-siblings). Recorded as C because Tier B requires one independent corroboration and the registry's reading (pilot row) counts the 8/8 recovery of the *published* RFC 4357 34.10-94 seeds as a generator test vector, not a sibling explanation. LEAD DECISION: if that positive control (same procedure, zero new free parameters, same vendor and RFC) is accepted as corroboration, tier = B."
+  corroboration: "candidate only: p5-gost-94-rfc4357-seed-recovery-control (8/8 published seeds recovered by the identical pipeline). No pre-registered prediction."
+  result: "Forward: procedure_A(3, 0x123, 256, 32) = p bit-exact (k = 46, 62, 76 at levels 64/128/256, no redraws). Backward: p−1 = 2·17·37·113·244997·(93-bit)·p1, p1 = 0xd7d63bab0617fec577e2932e3df9eff5; p1−1 = 2²·5²·0x40a6ef5c987231b·p2, p2 = 0x88be0938c054c9df; p2−1 = 2·5·13²·43·103·613·0x8000000b. (p1−1)/p2 pins y4 = 0x0c2ffd47, y5 = 0xafac7756 → c = 0x123; y4 → 0xbdd7a214 → 0x31bc33cd → 0x117c1242 → x0 = 3. Unique. Standalone script phases/p5/gost_prime.py (81 lines) exits 0."
+  confirmation_test: "none outstanding for the reproduction itself. For the x0 = 3 choice: test whether x0 = 2's prime admits a prime-order curve with a = p−3 and b ≤ 32858 (would make x0 = 3 'first usable'; SEA sweep, not run)."
+  commit: null   # fill at merge
+  wall_time_s: 30
+
+- id: p5-gost-94-rfc4357-seed-recovery-control
+  kind: regression
+  phase: 5
+  target: [gost-94-rfc4357-testparamset-p-512, gost-94-rfc4357-cryptopro-a-q, gost-94-rfc4357-cryptopro-b-q, gost-94-rfc4357-cryptopro-c-q, gost-94-rfc4357-cryptopro-d-q, gost-94-rfc4357-cryptopro-xcha-q, gost-94-rfc4357-cryptopro-xchb-q, gost-94-rfc4357-cryptopro-xchc-q]
+  target_capacity_bits: 256
+  best_reachable_tier: n/a
+  generator: [gost9410-94.procedure-a-prime.lcg16, gost9410-94.procedure-a-prime.lcg32]
+  generator_verified: true
+  slicing: "as p5-gost-cryptopro-c-prime-procedure-a-repro; Test set is Procedure A (16-bit, t = 512), the seven CryptoPro sets are Procedure B′ whose q = A′(x0, c, 256)"
+  transforms: []
+  parameter_ranges: "none (published x0, c are the expected answer)"
+  search_bits: 0
+  search_bits_basis: "regression against published values"
+  era: "CryptoPro, RFC 4357 §11.3"
+  tags: []
+  controls: null
+  source: "phases/p5/controls.py A; results/controls_A.json"
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "8/8: the blind pipeline (factor → chain → algebraic recovery) returns exactly the published (x0, c) for the seven CryptoPro sets (11–136 s each). Test set: blind factoring of the 512-bit p−1 timed out at 120 s (N0 is a 108×134-bit product; ECM-limited), recovery run on the chain from the published seed returns (0x5ec9, 0x7341) = published."
+  commit: null
+  wall_time_s: 360
+
+- id: p5-gost-chain-survey-siblings
+  kind: hypothesis
+  phase: 5
+  target: [gost-2001-test-curve-p, gost-cryptopro-a-256-p, gost-cryptopro-b-256-p, gost-tc26-2012-512-a-p, gost-tc26-2012-512-b-p, gost-tc26-2012-512-test-p]
+  target_capacity_bits: 256
+  best_reachable_tier: A
+  generator: [gost9410-94.procedure-a-prime.lcg16, gost9410-94.procedure-a-prime.lcg32]
+  generator_verified: true
+  slicing: "GOST R 34.10-94 Procedure A / A′ chain test at t = bitlen(p): p−1 must have a ⌊t/2⌋-bit prime factor, recursively down to 0x8003 / 0x8000000B"
+  transforms: []
+  parameter_ranges: "x0, c would be recovered algebraically if a chain existed"
+  search_bits: 4
+  search_bits_basis: "shared with p5-gost-cryptopro-c-prime-procedure-a-repro (same 14-pair scan)"
+  era: "CryptoPro 2001–2006; TC26 2012+"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p5/survey.py; results/survey.json"
+  provenance: repo
+  status: negative
+  match_bits: 0
+  margin: null
+  tier: noise
+  result: "No chain for either word size: 2001 Test (2²⁵⁵+1073; p−1 factors 2,2,3,13,113,120 bits), CryptoPro-A (2²⁵⁶−617; 2,3,6,14,37,64,134), CryptoPro-B (2²⁵⁵+3225; 2,4,16,30,56,66,84), 2012-512-B (2⁵¹¹+111; 2,3,5,14,490), 2012-512 Test (511-bit, random-looking; p−1 fully factored: 2,2,9,11,18,30,62,72,84,101,126 — no 255-bit factor; cannot be t = 512 output since p < 2⁵¹¹). 2012-512-A (2⁵¹²−569): factorint timed out at 180 s → undecided (structured prime). XchA/XchB/2012-256-A/2012-512-C are the same primes as A/C/A/512-A."
+  commit: null
+  wall_time_s: 900
+
+- id: p5-gost-cryptopro-c-x0-selection
+  kind: observation
+  phase: 5
+  target: gost-cryptopro-c-xchb-256-field-prime-p
+  target_capacity_bits: 16
+  best_reachable_tier: accounting-only
+  generator: gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true
+  slicing: "c = 0x123 fixed; x0 = 0..65536; p = A′(x0, c, 256); orderings: smallest x0 with p ≡ 3 (mod 4); smallest x0 with p ≡ 3 (mod 8)"
+  transforms: []
+  parameter_ranges: "x0 ∈ [0, 2¹⁶]"
+  search_bits: 1
+  search_bits_basis: "log2(2 orderings considered)"
+  era: "as above"
+  tags: [exploratory]
+  controls: null
+  source: "phases/p5/selection_sweep.py x0; results/sweep_x0.json"
+  provenance: repo
+  status: positive
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "32 766 / 65 537 outputs have p ≡ 3 (mod 4): first x0 = 2, 3, 6, 8, 10 (x0 = 0, 1 give p ≡ 1 mod 4). x0 = 3 is rank 2 of 32 766 under 'smallest x0 with p ≡ 3 mod 4' (confirms the proposal's caveat). Under 'smallest x0 with p ≡ 3 mod 8' (x0 = 2 gives 7 mod 8) x0 = 3 is rank 1 of 16 430 — formed after seeing the target and not a GOST requirement: exploratory, logged only."
+  confirmation_test: "prime-order-curve admissibility of x0 = 2's prime with a = p−3, b ≤ 32858 (not run; SEA)"
+  commit: null
+  wall_time_s: 755
+
+- id: p5-gost-cryptopro-c-c-selection
+  kind: observation
+  phase: 5
+  target: gost-cryptopro-c-xchb-256-field-prime-p
+  target_capacity_bits: 16
+  best_reachable_tier: accounting-only
+  generator: gost9410-94.procedure-a-prime.lcg32
+  generator_verified: true
+  slicing: "x0 = 3 fixed; c = 0..65536; p = A′(3, c, 256); orderings as the x0 sweep"
+  transforms: []
+  parameter_ranges: "c ∈ [0, 2¹⁶]"
+  search_bits: 1
+  search_bits_basis: "log2(2 orderings considered)"
+  era: "as above"
+  tags: [exploratory]
+  controls: null
+  source: "phases/p5/selection_sweep.py c; results/sweep_c.json"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "c = 0x123 = 291 is rank 136 of 32 696 (p ≡ 3 mod 4) and rank 65 of 16 390 (p ≡ 3 mod 8): not first under any ordering tried. The increment remains a free ≈ 9-bit choice (a typical test constant)."
+  commit: null
+  wall_time_s: 724

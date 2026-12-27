@@ -1,0 +1,429 @@
+{
+ "p": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffd97",
+ "a": "p-3",
+ "range": [
+  1,
+  83
+ ],
+ "rows": [
+  {
+   "b": 1,
+   "status": "aborted_small_factor",
+   "s": 0.261
+  },
+  {
+   "b": 2,
+   "status": "singular",
+   "s": 0.0
+  },
+  {
+   "b": 3,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 4,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 5,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 6,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 7,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 8,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 9,
+   "status": "composite_order",
+   "order": "115792089237316195423570985008687907853346796756485129703452996458201947906189",
+   "s": 1.434
+  },
+  {
+   "b": 10,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 11,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 12,
+   "status": "aborted_small_factor",
+   "s": 0.002
+  },
+  {
+   "b": 13,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 14,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 15,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 16,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 17,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 18,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 19,
+   "status": "aborted_small_factor",
+   "s": 0.01
+  },
+  {
+   "b": 20,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 21,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 22,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 23,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 24,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 25,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 26,
+   "status": "composite_order",
+   "order": "115792089237316195423570985008687907852826601315333644125336348029285459569577",
+   "s": 1.459
+  },
+  {
+   "b": 27,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 28,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 29,
+   "status": "aborted_small_factor",
+   "s": 0.002
+  },
+  {
+   "b": 30,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 31,
+   "status": "aborted_small_factor",
+   "s": 0.1
+  },
+  {
+   "b": 32,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 33,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 34,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 35,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 36,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 37,
+   "status": "aborted_small_factor",
+   "s": 0.002
+  },
+  {
+   "b": 38,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 39,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 40,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 41,
+   "status": "aborted_small_factor",
+   "s": 0.004
+  },
+  {
+   "b": 42,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 43,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 44,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 45,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 46,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 47,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 48,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 49,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 50,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 51,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 52,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 53,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 54,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 55,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 56,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 57,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 58,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 59,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 60,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 61,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 62,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 63,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 64,
+   "status": "aborted_small_factor",
+   "s": 0.069
+  },
+  {
+   "b": 65,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 66,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 67,
+   "status": "composite_order",
+   "order": "115792089237316195423570985008687907852928889269214118017746744068319153510601",
+   "s": 1.294
+  },
+  {
+   "b": 68,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 69,
+   "status": "aborted_small_factor",
+   "s": 0.002
+  },
+  {
+   "b": 70,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 71,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 72,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 73,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 74,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 75,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 76,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 77,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 78,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 79,
+   "status": "aborted_small_factor",
+   "s": 0.002
+  },
+  {
+   "b": 80,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 81,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  },
+  {
+   "b": 82,
+   "status": "aborted_small_factor",
+   "s": 0.001
+  },
+  {
+   "b": 83,
+   "status": "aborted_small_factor",
+   "s": 0.0
+  }
+ ],
+ "wall_s": 4.7
+}

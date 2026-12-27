@@ -1,0 +1,128 @@
+{
+ "command": "python phases/p1/binary/enumerate.py",
+ "wall_seconds": 31.5,
+ "mov_B": 20,
+ "mov_scan": 1023,
+ "runs": [
+  {
+   "run": "B-233",
+   "srand48_arg": 446413329,
+   "when_utc": "1998-04-17 15:24:18",
+   "published_index": 155,
+   "limit": 186,
+   "published_seed_matches": true,
+   "published_b_nb_matches": true,
+   "published_b_pb_matches": true,
+   "published_order_is_2n": true,
+   "published_acceptable": true,
+   "published_certified": true,
+   "acceptable_indices": [
+    155
+   ],
+   "acceptable_before_published": [],
+   "acceptable_after_published": [],
+   "first_acceptable_index": 155,
+   "published_is_first_acceptable": true,
+   "n_candidates": 186,
+   "n_b_zero": 0,
+   "n_half_prime": 1,
+   "n_mov_fail": 0,
+   "n_twist_quarter_prime": 0,
+   "count_seconds_total": 3.35,
+   "all_top_bits_zero": true
+  },
+  {
+   "run": "B-283",
+   "srand48_arg": 446413432,
+   "when_utc": "1998-04-17 15:27:44",
+   "published_index": 32,
+   "limit": 39,
+   "published_seed_matches": true,
+   "published_b_nb_matches": true,
+   "published_b_pb_matches": true,
+   "published_order_is_2n": true,
+   "published_acceptable": true,
+   "published_certified": true,
+   "acceptable_indices": [
+    32
+   ],
+   "acceptable_before_published": [],
+   "acceptable_after_published": [],
+   "first_acceptable_index": 32,
+   "published_is_first_acceptable": true,
+   "n_candidates": 39,
+   "n_b_zero": 0,
+   "n_half_prime": 1,
+   "n_mov_fail": 0,
+   "n_twist_quarter_prime": 0,
+   "count_seconds_total": 1.09,
+   "all_top_bits_zero": true
+  },
+  {
+   "run": "B-409",
+   "srand48_arg": 446413509,
+   "when_utc": "1998-04-17 15:30:18",
+   "published_index": 60,
+   "limit": 72,
+   "published_seed_matches": true,
+   "published_b_nb_matches": true,
+   "published_b_pb_matches": true,
+   "published_order_is_2n": true,
+   "published_acceptable": true,
+   "published_certified": true,
+   "acceptable_indices": [
+    60
+   ],
+   "acceptable_before_published": [],
+   "acceptable_after_published": [],
+   "first_acceptable_index": 60,
+   "published_is_first_acceptable": true,
+   "n_candidates": 72,
+   "n_b_zero": 0,
+   "n_half_prime": 1,
+   "n_mov_fail": 0,
+   "n_twist_quarter_prime": 0,
+   "count_seconds_total": 4.77,
+   "all_top_bits_zero": true
+  },
+  {
+   "run": "B-571",
+   "srand48_arg": 446413564,
+   "when_utc": "1998-04-17 15:32:08",
+   "published_index": 73,
+   "limit": 88,
+   "published_seed_matches": true,
+   "published_b_nb_matches": true,
+   "published_b_pb_matches": true,
+   "published_order_is_2n": true,
+   "published_acceptable": true,
+   "published_certified": true,
+   "acceptable_indices": [
+    73
+   ],
+   "acceptable_before_published": [],
+   "acceptable_after_published": [],
+   "first_acceptable_index": 73,
+   "published_is_first_acceptable": true,
+   "n_candidates": 88,
+   "n_b_zero": 0,
+   "n_half_prime": 1,
+   "n_mov_fail": 0,
+   "n_twist_quarter_prime": 0,
+   "count_seconds_total": 16.19,
+   "all_top_bits_zero": true
+  }
+ ],
+ "all_published_first_acceptable": true,
+ "total_acceptable_skipped": 0,
+ "pari": {
+  "datadir": "/home/user/curve-archaeology/.paridata/data",
+  "version": [
+   2,
+   15,
+   4
+  ],
+  "seadata": true,
+  "parisizemax": 2000000000
+ }
+}

@@ -1,0 +1,7 @@
+{"stage":"X","class":"lrand48_words","op":1,"centre":871002724,"s1":871013234,"p1":0,"s2":871069677,"p2":3,"target":"plantedX_65","match_bits":160}
+{"stage":"X","class":"lrand48_words","op":1,"centre":871002724,"s1":870932933,"p1":3,"s2":871032250,"p2":0,"target":"plantedX_65","match_bits":160}
+{"stage":"X","class":"lrand48_words","op":1,"centre":871002724,"s1":871032250,"p1":0,"s2":870932933,"p2":3,"target":"plantedX_65","match_bits":160}
+{"stage":"X","class":"lrand48_words","op":1,"centre":871002724,"s1":871069677,"p1":3,"s2":871013234,"p2":0,"target":"plantedX_65","match_bits":160}
+{"stage":"X","class":"lrand48_words","op":1,"centre":871002724,"s1":871022742,"p1":0,"s2":871001305,"p2":3,"target":"plantedX_65","match_bits":160}
+{"stage":"X","class":"lrand48_words","op":1,"centre":871002724,"s1":871001305,"p1":3,"s2":871022742,"p2":0,"target":"plantedX_65","match_bits":160}
+{"summary":"X","tests":5,"pairs_total":1.52884e+13,"P":16,"centres":1,"targets":1}

@@ -1,0 +1,60 @@
+{
+ "files": {
+  "P-224.jsonl": {
+   "bytes": 2648266,
+   "sha256": "456fdb77c35a5c947f0df880f2de059b73ef0f8906e0d9ffeb22a8e342f65dd9"
+  },
+  "P-256.jsonl": {
+   "bytes": 2776366,
+   "sha256": "8284683177989d95809816e479bb6dca4a773c952e1b581a1c82ac82c62f189d"
+  },
+  "P-384.jsonl": {
+   "bytes": 2245280,
+   "sha256": "ae06965a5eebeff424eda822150ef2a30163a187ea2c6f38ccff6b8293d4d25d"
+  },
+  "P-521.jsonl": {
+   "bytes": 678161,
+   "sha256": "8a3b04b3e760eeb76f9a14c6007e6d693299a22f8be806d063cc3baa291e5ce4"
+  },
+  "prime192.jsonl": {
+   "bytes": 2511393,
+   "sha256": "049622db0a9721d6173c6828783edfad6943bc0aa35c94458630916e0c760d16"
+  },
+  "prime239.jsonl": {
+   "bytes": 2718685,
+   "sha256": "5c411a8882f93315fee9829a76bd8e456eef2303cab85abd3e42a619b5bda899"
+  },
+  "run_P-224.json": {
+   "bytes": 1874,
+   "sha256": "8139dfeee6635cdb9c7af2450621f7536358a2eaf3a08fec2cf0747c374330a5"
+  },
+  "run_P-256.json": {
+   "bytes": 1937,
+   "sha256": "696c85c6c1cf6f6055837942e525de69ca77a066ba7c29f77be1593d6b40ad06"
+  },
+  "run_P-384.json": {
+   "bytes": 1832,
+   "sha256": "9d667f8e62404e5ccfc4a01f3c2f223b2c36e5645090457c67b5c242f90a697e"
+  },
+  "run_P-521.json": {
+   "bytes": 1777,
+   "sha256": "93e16d499701670750dcb07af404ebe0f16cf93976e1325f1e0af6844757ad97"
+  },
+  "run_prime192.json": {
+   "bytes": 2290,
+   "sha256": "e96552f706c953db4ce24e56b37696e1bd0dcd92af43a317833e307618e1b2a3"
+  },
+  "run_prime239.json": {
+   "bytes": 2326,
+   "sha256": "f9730c97bcd2b3d6d60bfc05831ee7a1efb5b5f78f9c1e504cb3585b0ec7df56"
+  }
+ },
+ "generated_utc": "2026-12-24T21:06:28Z",
+ "git_head": "ebe21026abd540ff2882fa6dfaea8952f626f1cc",
+ "inputs": {
+  "data/params/crosscheck.json": "54b0200bbaab3f8d95bd2d3655828b73d6e1ff13e044f810214fa37b4d805d7a",
+  "data/params/prime_curves_openssl.json": "d5c415367a896e78decde6696bc1ebf05a837105c3c874e82217f0f0c8726592",
+  "phases/p1/census.py": "afa6878dcf21b20290684139aac1948872a6a1a3cfdf703e77c8324203b32175",
+  "seeds/runs.py": "bfeff8bf6c9e42c1ce5fbe35013889b6a26e82ad630f7450b6d03761955afb06"
+ }
+}

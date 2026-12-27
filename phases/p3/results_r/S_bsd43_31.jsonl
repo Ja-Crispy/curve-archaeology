@@ -1,0 +1,4 @@
+{"stage":"RS","gen":"bsd43_31","tag":"FP","seed":9174,"position":43680,"target":"plantedS_70","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"bsd43_31","tag":"FP","seed":13064,"position":62370,"target":"plantedS_8","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"bsd43_31","tag":"FP","seed":16877,"position":63533,"target":"plantedS_8","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

@@ -1,0 +1,13 @@
+OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)
+Java 21.0.13+9-1-deb13u2-Debian / SunEC version 21
+curve	digest	direction	accepted	rejected
+secp256r1	SHA256	SunEC -> OpenSSL	4	16
+secp256r1	SHA256	OpenSSL -> SunEC	4	16
+secp384r1	SHA384	SunEC -> OpenSSL	4	16
+secp384r1	SHA384	OpenSSL -> SunEC	4	16
+secp521r1	SHA512	SunEC -> OpenSSL	4	16
+secp521r1	SHA512	OpenSSL -> SunEC	4	16
+PASS
+PASS: repeated all six groups with fresh keys and identical counts
+PASS: detected simulated error fault and removed temporary files
+PASS: detected simulated accept fault and removed temporary files

@@ -1,0 +1,282 @@
+# phases/p1/mechanism/preregistration.yaml
+# Phase 1 Step 5 (mechanism track) — PRE-REGISTRATION. Written BEFORE evaluate.py was run
+# (CLAUDE.md rule 2). Its SHA-256 at registration time is recorded in research/mechanism.md and in
+# results.json; evaluate.py refuses to run if the file's hash differs from the one in results.json
+# once results exist. Each mechanism is evaluated exactly once.
+#
+# Frozen inputs (hashes in data/candidates/MANIFEST.json, git 995c453):
+#   prime labels : the 21 viable candidates <= last published index of the six prime runs
+#                  (10 published, 11 skipped) and the 17 prime-order candidates removed only by the
+#                  length rule (unlabelled w.r.t. the filter; used by draw-accounting models).
+#   binary labels: phases/p1/binary/results.jsonl — the published candidate is the first and only
+#                  acceptable candidate in every binary run (B-233 155, B-283 32, B-409 60, B-571 73).
+#
+# The three checks every mechanism must report (from the Gate-0 constraint):
+#   (i)   reproduces the 10/11 split on the prime runs (contingency on the 21 labels);
+#   (ii)  accepts 4/4 on the binary runs (the published candidate is the first acceptable one);
+#   (iii) reproduces a second artefact bit-exactly (the only route above the 18.4-bit label capacity).
+#
+# Capacity: the labels carry log2 C(21,10) = 18.4 bits (+4 bits from the binary runs if the mechanism
+# would also act there). best_reachable_tier from labels alone: accounting-only (PROPOSAL §2 rule 7).
+# Pilot spend on this track: 2,952 parameterizations (row p1-mech-random-point-replay, 11.5 bits).
+#
+# Reporting thresholds (fixed here): a mechanism "reproduces (i)" only at 21/21 on the pre-declared
+# labels; partial fits are reported as contingency tables and never called separators. For the
+# seed sweeps the threshold is 25/25 (21 prime + 4 binary), declared before running.
+
+version: 1
+registered_utc: "2026-12-25"
+git_head_at_registration: "995c453"
+labels:
+  prime_published:
+    prime239: [2185, 2320, 3048]
+    prime192: [139, 5228, 6013]
+    P-521: [1136]
+    P-256: [1842]
+    P-384: [2688]
+    P-224: [7026]
+  prime_skipped:
+    prime239: [36, 1562, 2491, 2682, 2863]
+    prime192: [2198, 5405]
+    P-521: []
+    P-256: [876]
+    P-384: []
+    P-224: [777, 1485, 5736]
+  prime_length_excluded_before_last_published:
+    prime192: [1006, 2678, 2771, 5242, 5674, 5701, 5964]
+    P-384: [1497, 1626]
+    P-224: [77, 2232, 2328, 2938, 2954, 3191, 3199, 5861]
+  binary_published_first_acceptable:
+    B-233: 155
+    B-283: 32
+    B-409: 60
+    B-571: 73
+
+mechanisms:
+
+  # ------------------------------------------------------------------ M1: prime-field-only steps
+  - id: M1a-sqrt-step
+    family: M1
+    claim: "The modular square root of -27/c (A.3.3.2 step 7 via D.1.4) fails or branches on some candidates."
+    analysis_before_running: >
+      D.1.4 Algorithm 1 (p ≡ 3 mod 4: prime239, prime192, P-521, P-256, P-384 — 18 of 21 labels) is
+      deterministic and succeeds whenever a root exists; every census candidate with b already has one.
+      Algorithm 3 (Lucas, random P) applies only to p ≡ 1 mod 4 (P-224: 3 skipped, 1 published) and is
+      Las Vegas: it cannot report "no root" for a residue. Only a *one-attempt* Lucas implementation
+      (declare failure if the first random P does not yield V^2 ≡ 4Q) fails residues, with probability
+      ~1/2, and only in the P-224 run. Such a step cannot act in the five p ≡ 3 mod 4 runs.
+    predicate: "run-level: p mod 4 == 1"
+    parameters: none
+    search_bits: 0
+    search_bits_basis: "analytic; no free parameter is fitted to the labels"
+    checks: {i: "cannot: deterministic for 18/21 labels", ii: "n/a (no square root over F_2^m)", iii: none}
+    era: "X9.62 D.1.4 as drafted 1997-98; FreeLIP zsqrtmod is deterministic Tonelli-Shanks for all p"
+    evaluate: "report p mod 4 per run and the P-224-only contingency; no fit"
+
+  - id: M1b-near-primality-trial-division
+    family: M1
+    claim: "A.2.2 trial division (lmax = 255) or the rmin check removes some prime-order candidates."
+    analysis_before_running: "deterministic; cannot fail a prime n > 2^160; the same step exists in the binary flow"
+    predicate: "n prime, n > rmin  (always true for the 21)"
+    parameters: {lmax: 255, rmin: "max(2^160, 4 sqrt(p))"}
+    search_bits: 0
+    search_bits_basis: analytic
+    checks: {i: "cannot", ii: "trivially 4/4", iii: none}
+    era: "X9.62 A.2.2"
+    evaluate: "recompute near_prime on the 21 n (x962.prime.near_prime) and report"
+
+  - id: M1c-miller-rabin-random-bases
+    family: M1
+    claim: "Miller-Rabin with random bases from a separate stream (FreeLIP zprobprime/zprime) rejects some prime n."
+    analysis_before_running: >
+      lip.c (sha256 46dc2047…, FreeLIP 1.1) zcomposite/zmcomposite implement a correct strong-pseudoprime
+      test: a prime is never declared composite whatever the base. The random base is
+      (3 + zrandom(sm)) & RADIXM with sm = (low limb of n) − 3 (or RADIXM − 3). zprobprime(n, T) consumes
+      exactly T zrandom draws on a prime n (trial division to 130·limbs, then base 2, then T random bases)
+      and 0 on almost every composite. zprime(n, T, 0) consumes T; zprime(n, T, fb≠0) consumes T−1.
+      So MR cannot be the filter; it can only shift a shared zrandom stream (used by M2 draw accounting).
+    predicate: "zprime/zprobprime(n) == 1 for all 21 n under 1000 random bases each"
+    parameters: {bases_per_n: 1000}
+    search_bits: 0
+    search_bits_basis: "analytic; the computation is a verification, not a label fit"
+    checks: {i: "cannot", ii: "cannot act differently", iii: "draw count 7 = zprobprime(·,7) is consistent with the 7 discarded draws of the six base-point seeds — recorded, not a prediction"}
+    era: "FreeLIP 1.0/1.1 zprobprime, 1997"
+    evaluate: "re-implement zcomposite in Python from lip.c and run it on the 21 n; count draws"
+
+  - id: M1d-length-rule-formulation
+    family: M1
+    claim: "The 'n fits in bitlen(p)' check was really 'trace > 0' (n < p + 1) or 'n <= p', and the sign of t separates."
+    predicate: "published iff t > 0  (and the reverse direction)"
+    parameters: none
+    search_bits: 1
+    search_bits_basis: "one continuous feature (sign of t) = 2 rules (PROPOSAL Phase 1 capacity note)"
+    checks: {i: "contingency of sign(t) on the 21 labels", ii: "sign(t) on the four binary curves (research/binary.md says 2 of each sign)", iii: none}
+    era: "any 1997 implementation comparing n with p"
+    evaluate: "count t>0 / t<0 among published and skipped; same for the binary published four"
+
+  # ------------------------------------------------------------------ M2: A.3.1 random point on a separate RNG
+  # Model: for each candidate in stream order that reaches the point step (scope below), the program
+  # consumes D_pre draws of the separate RNG (the MR bases of M1c), then draws ONE random x, forms
+  # alpha = x^3 - 3x + b and attempts a square root. A single failure ("no square roots exist") is
+  # treated as "wrong order" and the candidate is skipped; a success keeps it. The run stops at the quota.
+  # The binary analogue: x in F_2^m, beta = x + a + b x^-2, success iff Tr(beta) = 0 (D.1.6 Alg. 1/2).
+  # Predictions are compared with the labels only at the pre-declared positions.
+  - id: M2a-freelip-zrandom-structured-seeds
+    family: M2
+    claim: "The separate RNG is FreeLIP zrandom (NBITS 26) seeded per process with a structured seed."
+    predicate: "candidate kept iff x^3-3x+b is a QR (or 0) for x = zrandomb(p) drawn as above"
+    parameters:
+      seed: ["unseeded (7157891)", "zrstarts(t) with t the run's srand48 argument", "zrstarts(t//2)", 0, 1, 20000]
+      D_pre: [0, 7, 50]
+      scope: ["viable-only (the 21 + binary acceptable)", "all prime-order (adds the 17 length-excluded, in stream order)"]
+      nbits: [26]
+    hypothesis_count: 36
+    search_bits: 5.17
+    search_bits_basis: "log2(6 seeds × 3 D_pre × 2 scopes) = log2 36"
+    checks:
+      i: "21/21 required; contingency reported for every hypothesis"
+      ii: "the same (seed, D_pre) applied to each binary process: all four first-acceptable candidates must pass (Tr(beta) = 0); reported both as a hard check (shared code) and as informational (the binary program differs: lrand48 words, halved clock)"
+      iii: "none available: the x drawn in the generation run was never published; the six base-point seeds are a separate pass (M1c notes the 7-draw consistency)"
+    era: "FreeLIP 1.1, SINGLE_MUL build (NBITS 26 is forced by the six base points), 1997-98"
+    controls: "planted: 100 random (seed, variant) replays recovered by the same pipeline; null: 1000 random 10-of-21 label patterns, hits at 21/21 counted"
+
+  - id: M2b-freelip-zrandom-seed-sweep
+    family: M2
+    claim: "As M2a with zrstarts(s) for every s in 0..65535."
+    predicate: "as M2a"
+    parameters: {seed: "0..65535", D_pre: [0, 7, 50], scope: ["viable-only", "all prime-order"], nbits: [26]}
+    hypothesis_count: 393216
+    search_bits: 18.58
+    search_bits_basis: "log2(65536 × 3 × 2)"
+    checks:
+      i: "21/21 — but 2^18.58 hypotheses against 21 bits: 0.19 chance hits expected; any hit is noise by construction (margin < 0) and is reported as such"
+      ii: "25/25 threshold (prime + binary) declared here; 0.012 chance hits expected"
+      iii: none
+    era: "as M2a; seed-as-small-integer reading of the base-point seeds 20000..20517"
+    controls: "planted: 100 replays recovered; null: 1000 random 25-label patterns against the precomputed hypothesis vectors (expected ~12 chance hits at 25/25 — if observed, the sweep is 'not tested' under rule 8 and stands as an enumeration only)"
+    tags: [enumeration]
+
+  - id: M2c-separate-rand48-stream
+    family: M2
+    claim: "The separate RNG is a second srand48 stream seeded from the same clock (t + delta), with or without the halved clock."
+    predicate: "as M2a with x assembled from the second stream"
+    parameters:
+      seed: "t + delta, delta in -300..300; also (t//2) + delta"
+      slicing: ["ceil(bits/8) bytes of (int)(drand48()*256), big-endian, mod p", "ceil(bits/31) lrand48() words, big-endian, mod p"]
+      scope: ["viable-only", "all prime-order"]
+      D_pre: [0]
+    hypothesis_count: 4808
+    search_bits: 12.23
+    search_bits_basis: "log2(601 × 2 × 2 × 2)"
+    checks: {i: "21/21", ii: "25/25 with the binary processes seeded from their own (t//2 or t) + delta", iii: none}
+    era: "a C program calling srand48(time(NULL)) twice or in two processes, 1997-98"
+    controls: "as M2b"
+    note: "the '65536-period reseeding' variant — srand48(t) re-issued before every check — makes x identical for every candidate: it is M2d x-source 'stream-head'"
+
+  - id: M2d-deterministic-x-sources
+    family: M2
+    claim: "The 'random' x of the point check was derived from the candidate itself (no separate RNG)."
+    predicate: "kept iff x^3-3x+b is a QR for x in {SEED as integer mod p, c (the SHA-1-derived r), b, SHA-1(SEED) as integer mod p, stream-head (the run's first ceil(bits/8) drand48 bytes mod p)}"
+    parameters: {x_source: [seed, c, b, sha1_seed, stream_head]}
+    hypothesis_count: 5
+    search_bits: 2.32
+    search_bits_basis: "log2 5"
+    checks: {i: "21/21", ii: "binary analogue with x in {seed, b_pb, b_nb} — Tr(beta) = 0 on all four", iii: none}
+    era: "a validator reusing the seed-derived values as the test point, 1997-98"
+    controls: "null: 1000 random label patterns vs the 5 fixed vectors"
+
+  # ------------------------------------------------------------------ M3: point-counting failure modes
+  # Features from the trace t (D = t^2 - 4p; ell is Elkies iff Kronecker(D, ell) in {0, +1}, Atkin iff -1),
+  # for both prime (q = p) and binary (q = 2^m) curves. ell = 2 is always known to SEA (t mod 2 from the
+  # cubic / from N even) and is counted in every product.
+  - id: M3a-elkies-only-abort
+    family: M3
+    claim: "A 1997 SEA over F_p that used Elkies primes only (no Atkin match-and-sort) abandoned candidates whose Elkies primes up to a cap did not reach the Hasse bound; the binary program (different code) did not."
+    predicate: "L_E = least L such that 2 × prod(Elkies ell <= L) > 4 sqrt(q); kept iff L_E <= cap (cap fitted at the 10/11 boundary, either direction)"
+    parameters: {cap: "split of the continuous feature L_E at the label boundary"}
+    hypothesis_count: 2
+    search_bits: 1
+    search_bits_basis: "continuous feature = 2 rules (PROPOSAL capacity note); instantiates family F6 feature 1 — charge once"
+    checks: {i: "contingency of L_E", ii: "L_E of the four binary curves vs the cap (informational: different program)", iii: none}
+    era: "Elkies-only SEA (Lercier-Morain 1995 strategy without Atkin), LiDIA 1.3 eco, Müller's implementation"
+
+  - id: M3b-atkin-match-and-sort-cap
+    family: M3
+    claim: "SEA with Atkin primes abandoned candidates whose match-and-sort set at the Schoof bound was too large."
+    predicate: >
+      L_S = least L with 2 × prod(ell <= L, ell odd prime) > 4 sqrt(q); A = number of Atkin primes <= L_S;
+      M = sum over Atkin ell <= L_S of log2(number of traces mod ell with the same Frobenius order r in
+      PGL_2(F_ell) as the true t) — the exact match-and-sort candidate count. Kept iff A <= cap_A; kept iff M <= cap_M.
+    parameters: {cap_A: "split at boundary", cap_M: "split at boundary"}
+    hypothesis_count: 4
+    search_bits: 2
+    search_bits_basis: "two continuous features = 4 rules; F6 features 2 and 3 — charge once with M3a (F6 = 6 rules)"
+    checks: {i: "contingency of A and M", ii: "A, M of the binary curves (informational)", iii: none}
+    era: "Lercier-Morain / Müller SEA with match-and-sort, 1995-98"
+
+  - id: M3c-eigenvalue-sign-error
+    family: M3
+    claim: "A sign error in the Elkies eigenvalue at one prime ell made the program compute a wrong order (and reject) exactly when ell was Elkies for the candidate."
+    predicate: "for ell in {3,5,7,11,13,17,19,23}: kept iff ell is Atkin for the curve (and the reverse)"
+    parameters: {ell: [3, 5, 7, 11, 13, 17, 19, 23]}
+    hypothesis_count: 16
+    search_bits: 4
+    search_bits_basis: "8 primes × 2 directions; re-run of pilot family F4 (row p1-f4-pilot, claimed-negative-unverified) — the pilot already charged 8 rules; reported here for reproduction, charged once"
+    checks: {i: "contingency per ell", ii: "the Elkies/Atkin type of the four binary curves at each ell (informational)", iii: none}
+    era: "any SEA implementation 1995-98"
+
+  - id: M3d-binary-different-program
+    family: M3
+    claim: "The binary counts were produced by a different program (Lercier's F_2^n SEA, X9.62 refs [24][25]), so a prime-only failure mode is compatible with 4/4 on the binary runs."
+    predicate: none
+    search_bits: 0
+    search_bits_basis: "documentary; no label fit"
+    checks: {i: n/a, ii: "explains (ii) for every M3 model by construction", iii: none}
+    evaluate: "record the period software that is obtainable (LiDIA eco, ECPP, Müller, Lercier) with URLs and hashes; no build attempted beyond what the time box allows"
+
+  # ------------------------------------------------------------------ M4: process models (parallel jobs)
+  - id: M4-parallel-jobs
+    family: M4
+    claim: "The prime candidates were scanned by K parallel workers over index blocks; the published curves are the hits the main program collected under a fixed selection rule; the binary runs were single jobs."
+    predicate: >
+      For each prime run with acceptable set A (the 21 + nothing else) and quota Q = number published:
+      workers w = 0..K-1 own index sets by assignment; each worker scans its set in increasing index;
+      per-worker rule 'stop' (reports only its first acceptable) or 'continue' (reports every acceptable);
+      the main program publishes the first Q reports under selection 'by-index' (smallest index first)
+      or 'by-scan-time' (fewest candidates processed by that worker before the hit; ties by index),
+      and stops. Consistent iff the predicted published set equals the labels for all six prime runs.
+    parameters:
+      K: "1..16"
+      L: [100, 200, 250, 500, 1000, 1500, 2000, 2500, 3000, 4000, 5000, 8000]
+      assignment: ["interleaved (index i -> worker i mod K; L unused)", "contiguous blocks of L, round-robin to workers"]
+      worker_rule: [stop, continue]
+      selection: [by-index, by-scan-time]
+    hypothesis_count: 1600
+    search_bits: 10.64
+    search_bits_basis: "16 K × 12 L × 2 × 2 × 2 contiguous = 1536, plus 16 × 2 × 2 interleaved = 64; contains family F8's 60 rules (W in {2,3,4,8,16}, L in {500,1000,2000,2500,3000,5000}) — charge once"
+    checks:
+      i: "exact published set on all six prime runs"
+      ii: "the four binary runs under the same model must publish the first acceptable candidate (always true for by-index; checked for by-scan-time)"
+      iii: none
+    era: "K workstation jobs over disjoint index ranges, 1997-98; the quota stop is observed (every run ends at its last published index)"
+    controls: "planted: 100 random (K, L, rules) with random acceptable sets replayed and recovered; null: 1000 random label assignments (10 of the 21) — hits counted"
+
+  # ------------------------------------------------------------------ M5: editorial
+  - id: M5-editorial-choice
+    family: M5
+    claim: "The generator reported all 21 acceptable candidates and an editor chose 10."
+    predicate: none
+    search_bits: 0
+    search_bits_basis: untestable here
+    checks: {i: "untestable", ii: "an editor choosing 1 of 1 per binary run is trivially consistent", iii: none}
+    evaluate: "state the archive evidence that would decide it (Step 6) and record the numbering observation M6"
+
+  - id: M6-numbering-order-observation
+    family: M5
+    kind: observation
+    claim: "prime192v2/v3 and prime239v1/v2/v3 are numbered by some key other than stream order; the key is evidence about the editorial pass."
+    predicate: "numbering is monotone in key, key in {stream index, n, b, seed as integer, c, t, |t|}"
+    hypothesis_count: 7
+    search_bits: 2.81
+    search_bits_basis: "log2 7 orderings"
+    checks: {i: n/a, ii: n/a, iii: none}

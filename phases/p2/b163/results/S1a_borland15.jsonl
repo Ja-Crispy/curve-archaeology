@@ -1,0 +1,10 @@
+{"stage":"S1a","gen":"borland15","tag":"FS","seed":2727,"position":46837,"target":"plantedS1a_38","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"borland15","tag":"FS","seed":5261,"position":42193,"target":"plantedS1a_34","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"borland15","tag":"FS","seed":9690,"position":56994,"target":"plantedS1a_38","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"borland15","tag":"FS","seed":10319,"position":18259,"target":"plantedS1a_34","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"borland15","tag":"FS","seed":19225,"position":10682,"target":"plantedS1a_28","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"borland15","tag":"FS","seed":23418,"position":13720,"target":"plantedS1a_34","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"borland15","tag":"FS","seed":25041,"position":54226,"target":"plantedS1a_28","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"borland15","tag":"FS","seed":53854,"position":50566,"target":"plantedS1a_38","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"borland15","tag":"FS","seed":57925,"position":4713,"target":"plantedS1a_34","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

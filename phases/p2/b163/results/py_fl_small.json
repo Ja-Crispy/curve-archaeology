@@ -1,0 +1,12 @@
+{
+ "hits": [],
+ "n_hypotheses": 251658240,
+ "search_bits": 27.90689059560852,
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0
+ },
+ "wall_s": 43.1
+}

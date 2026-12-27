@@ -1,0 +1,2 @@
+{"stage":"S1b","gen":"gmp2_glue_glibc3","tag":"FP","seed":58342683,"position":980,"target":"plantedS1b_22","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1b","classes":1,"seed_lo":53251650,"seed_hi":65371372,"seeds":12119722,"positions":1024,"windows":13980,"targets":1105}

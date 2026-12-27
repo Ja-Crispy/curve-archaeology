@@ -1,0 +1,5 @@
+{"stage":"RS","gen":"minstd_31","tag":"FP","seed":11708,"position":60189,"target":"plantedS_56","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"minstd_31","tag":"FP","seed":12795,"position":17134,"target":"plantedS_56","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"minstd_31","tag":"FP","seed":31556,"position":26867,"target":"plantedS_56","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"minstd_31","tag":"FP","seed":35232,"position":29469,"target":"plantedS_56","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

@@ -1,0 +1,13 @@
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":215136477,"position":726,"target":"plantedS1b_51","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":215749200,"position":1013,"target":"plantedS1b_48","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":216231372,"position":1003,"target":"plantedS1b_48","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":216336383,"position":831,"target":"plantedS1b_67","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":220116373,"position":732,"target":"plantedS1b_66","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":220308823,"position":711,"target":"plantedS1b_51","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":220956524,"position":124,"target":"plantedS1b_43","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":221401748,"position":525,"target":"plantedS1b_62","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":221684143,"position":723,"target":"plantedS1b_51","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":222248642,"position":425,"target":"plantedS1b_60","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":225358007,"position":759,"target":"plantedS1b_51","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1999","tag":"FP","seed":227978885,"position":750,"target":"plantedS1b_68","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1b","classes":1,"seed_lo":213006600,"seed_hi":228799800,"seeds":15793200,"positions":1024,"windows":13980,"targets":1105}

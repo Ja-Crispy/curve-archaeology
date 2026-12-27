@@ -1,0 +1,34 @@
+{
+ "hits": [
+  {
+   "target": "b233_seed",
+   "hypothesis": "b233_seed+0",
+   "match_bits": 160
+  },
+  {
+   "target": "b283_seed",
+   "hypothesis": "b283_seed+0",
+   "match_bits": 160
+  },
+  {
+   "target": "b409_seed",
+   "hypothesis": "b409_seed+0",
+   "match_bits": 160
+  },
+  {
+   "target": "b571_seed",
+   "hypothesis": "b571_seed+0",
+   "match_bits": 160
+  }
+ ],
+ "n_hypotheses": 4981371,
+ "search_bits": 24.570039527526397,
+ "dictionary_size": 104,
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0
+ },
+ "wall_s": 4.8
+}

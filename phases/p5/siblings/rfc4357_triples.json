@@ -1,0 +1,115 @@
+{
+ "_provenance": {
+  "source": "RFC 4357 section 11.3 (validation parameters x0, c, d of each GostR3410-94 set)",
+  "url": "https://www.rfc-editor.org/rfc/rfc4357.txt",
+  "sha256": "384473bcec574b8934e45346006d91efaff7f92bdfd868ec3913cc713f6e21d2",
+  "fetched": "2026-12-24 (SCRATCH/dl_gost_1/rfc4357.txt)",
+  "parsed": "2026-12-25",
+  "parser": "phases/p5/siblings/parse_rfc4357_seeds.py",
+  "crosscheck": "all x0, c, d equal gens/vectors/gost_rfc4357.json (gens/vectors/gost_rfc4357.json), same RFC hash"
+ },
+ "param_sets": [
+  {
+   "name": "id-GostR3410-94-TestParamSet",
+   "t": 512,
+   "validation_algorithm": "id-GostR3410-94-a",
+   "lcg_width": 16,
+   "x0": 24265,
+   "c": 29505,
+   "x0_der_len": 2,
+   "c_der_len": 2,
+   "d": "2",
+   "d_bits": 2,
+   "d_der_len": 1
+  },
+  {
+   "name": "id-GostR3410-94-CryptoPro-A-ParamSet",
+   "t": 1024,
+   "validation_algorithm": "id-GostR3410-94-bBis",
+   "lcg_width": 32,
+   "x0": 1376285941,
+   "c": 3996757427,
+   "x0_der_len": 4,
+   "c_der_len": 5,
+   "d": null
+  },
+  {
+   "name": "id-GostR3410-94-CryptoPro-B-ParamSet",
+   "t": 1024,
+   "validation_algorithm": "id-GostR3410-94-bBis",
+   "lcg_width": 32,
+   "x0": 1536654555,
+   "c": 1855361757,
+   "x0_der_len": 4,
+   "c_der_len": 4,
+   "d": "14408629386140014567655490293928205654785780224146178299670201771305997475510439473991514061152847910244390627357883427448541206016603039262038677035568280058957203818114895398976594425537561271800850306",
+   "d_bits": 672,
+   "d_der_len": 85
+  },
+  {
+   "name": "id-GostR3410-94-CryptoPro-C-ParamSet",
+   "t": 1024,
+   "validation_algorithm": "id-GostR3410-94-bBis",
+   "lcg_width": 32,
+   "x0": 1132758852,
+   "c": 3037364845,
+   "x0_der_len": 4,
+   "c_der_len": 5,
+   "d": "9175906676429839327",
+   "d_bits": 63,
+   "d_der_len": 8
+  },
+  {
+   "name": "id-GostR3410-94-CryptoPro-D-ParamSet",
+   "t": 1024,
+   "validation_algorithm": "id-GostR3410-94-bBis",
+   "lcg_width": 32,
+   "x0": 333089693,
+   "c": 2699681355,
+   "x0_der_len": 4,
+   "c_der_len": 5,
+   "d": "6915887763901301481191744665240278894786443822142755842460366243252",
+   "d_bits": 223,
+   "d_der_len": 28
+  },
+  {
+   "name": "id-GostR3410-94-CryptoPro-XchA-ParamSet",
+   "t": 1024,
+   "validation_algorithm": "id-GostR3410-94-bBis",
+   "lcg_width": 32,
+   "x0": 3495862036,
+   "c": 1177570399,
+   "x0_der_len": 5,
+   "c_der_len": 4,
+   "d": "35478896102409188951396470647720832819623918653414105822823345674662220186725801779972512169905264460862437764160334831107459",
+   "d_bits": 414,
+   "d_der_len": 52
+  },
+  {
+   "name": "id-GostR3410-94-CryptoPro-XchB-ParamSet",
+   "t": 1024,
+   "validation_algorithm": "id-GostR3410-94-bBis",
+   "lcg_width": 32,
+   "x0": 2046851076,
+   "c": 3541716983,
+   "x0_der_len": 4,
+   "c_der_len": 5,
+   "d": "57332667610989476056615969728891533566058787317492748441827236576904274546146",
+   "d_bits": 255,
+   "d_der_len": 32
+  },
+  {
+   "name": "id-GostR3410-94-CryptoPro-XchC-ParamSet",
+   "t": 1024,
+   "validation_algorithm": "id-GostR3410-94-bBis",
+   "lcg_width": 32,
+   "x0": 371898640,
+   "c": 2482514131,
+   "x0_der_len": 4,
+   "c_der_len": 5,
+   "d": "393411701713094918946116909229454740026575590650016887148241594213466186452691964676993",
+   "d_bits": 288,
+   "d_der_len": 37
+  }
+ ]
+}

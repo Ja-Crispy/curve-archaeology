@@ -1,0 +1,3 @@
+{"stage":"X","class":"lrand48_words","op":2,"centre":446413564,"s1":446442559,"p1":1,"s2":446386155,"p2":8,"target":"plantedX_44","match_bits":160}
+{"stage":"X","class":"lrand48_words","op":2,"centre":446413564,"s1":446386155,"p1":8,"s2":446442559,"p2":1,"target":"plantedX_44","match_bits":160}
+{"summary":"X","tests":5,"pairs_total":3.82215e+12,"P":16,"centres":1,"targets":1}

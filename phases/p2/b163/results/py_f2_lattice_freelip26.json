@@ -1,0 +1,15 @@
+{
+ "hits": [],
+ "tests_real": 260,
+ "state_bits": 107,
+ "search_bits": 115.02236781302845,
+ "threshold_bits": 160,
+ "deviation_from_preregistration": "hit = the whole 160-bit window (partial limbs included) reproduced from one state; the registered '(nf-1)*w >= 64' threshold is unsound for a 107-bit state (first run: 51904 null hits at 26 bits)",
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0
+ },
+ "wall_s": 137.9
+}

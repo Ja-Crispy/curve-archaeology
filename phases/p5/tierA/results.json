@@ -1,0 +1,1417 @@
+{
+ "preregistration_sha256": "529e7eb42bae729df6281772d8d068ddd0625b1b05bc54ac59193b824edf154a",
+ "date": "2026-12-26",
+ "stages": {
+  "S": {
+   "real_hits": [],
+   "summary": [
+    {
+     "summary": "S",
+     "classes": 28,
+     "seeds": 65536,
+     "positions": 65536,
+     "windows": 14490,
+     "targets": 1105
+    }
+   ],
+   "controls": {
+    "planted_trials": 100,
+    "planted_recovered": 100,
+    "null_trials": 1000,
+    "null_hits": 0
+   },
+   "real_windows": 3490,
+   "search_bits": 48.576366243154624
+  },
+  "D": {
+   "real_hits": [],
+   "summary": [
+    {
+     "summary": "D",
+     "streams": 25,
+     "positions": 16777216,
+     "windows": 14490,
+     "targets": 1105
+    }
+   ],
+   "controls": {
+    "planted_trials": 100,
+    "planted_recovered": 100,
+    "null_trials": 1000,
+    "null_hits": 0
+   },
+   "real_windows": 3490,
+   "search_bits": 40.412867510871735
+  },
+  "F": {
+   "real_hits": [],
+   "summary": [
+    {
+     "summary": "F",
+     "tests": 11288102,
+     "targets": 3005
+    }
+   ],
+   "controls": {
+    "planted_trials": 2000,
+    "planted_recovered": 2000,
+    "null_trials": 1000,
+    "null_hits": 0
+   },
+   "real_windows": 3490,
+   "tests_real": 26102,
+   "search_bits_48bit_rows": 62.67187273345327,
+   "search_bits_32bit_rows": 46.67187273345327,
+   "real_hits_recount": []
+  },
+  "C": {
+   "real_hits": [],
+   "summary": [
+    {
+     "summary": "S",
+     "classes": 1,
+     "seeds": 1,
+     "positions": 16777280,
+     "windows": 19910,
+     "targets": 1127
+    },
+    {
+     "summary": "S",
+     "classes": 1,
+     "seeds": 1,
+     "positions": 16777280,
+     "windows": 19910,
+     "targets": 1127
+    },
+    {
+     "summary": "S",
+     "classes": 1,
+     "seeds": 1,
+     "positions": 65536,
+     "windows": 19910,
+     "targets": 1127
+    }
+   ],
+   "controls": {
+    "planted_trials": 100,
+    "planted_recovered": 100,
+    "null_trials": 1000,
+    "null_hits": 0
+   },
+   "real_windows": 8910,
+   "search_bits": 36.80210212983538
+  }
+ },
+ "python_stages": {
+  "fingerprint_byte": {
+   "hits": [],
+   "tests": 678,
+   "search_bits": 57.405141463136346,
+   "controls": {
+    "planted_trials": 100,
+    "planted_recovered": 100,
+    "null_trials": 1000,
+    "null_hits": 0
+   },
+   "wall_s": 604.6
+  },
+  "gost_anyc": {
+   "hits": [],
+   "tests": 2632,
+   "search_bits_32": 43.36194377373524,
+   "controls": {
+    "planted_trials": 100,
+    "planted_recovered": 100,
+    "null_trials": 1000,
+    "null_hits": 0
+   },
+   "wall_s": 0.0
+  }
+ },
+ "chain": {
+  "rows": [
+   {
+    "target": "q_test2001",
+    "bits": 256,
+    "width": 32,
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x3",
+      1,
+      2
+     ],
+     [
+      "0x7",
+      1,
+      3
+     ],
+     [
+      "0xa3",
+      1,
+      8
+     ],
+     [
+      "0xe5",
+      1,
+      8
+     ],
+     [
+      "0x1baada175cda5ad",
+      1,
+      57
+     ],
+     [
+      "0x318274346ab5a3b5574a12083d62b4eb310522d6f6087",
+      1,
+      178
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 1.6
+   },
+   {
+    "target": "q_test2001",
+    "bits": 256,
+    "width": 16,
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x3",
+      1,
+      2
+     ],
+     [
+      "0x7",
+      1,
+      3
+     ],
+     [
+      "0xa3",
+      1,
+      8
+     ],
+     [
+      "0xe5",
+      1,
+      8
+     ],
+     [
+      "0x1baada175cda5ad",
+      1,
+      57
+     ],
+     [
+      "0x318274346ab5a3b5574a12083d62b4eb310522d6f6087",
+      1,
+      178
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 1.0
+   },
+   {
+    "target": "q_cpA",
+    "bits": 256,
+    "width": 32,
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x3",
+      1,
+      2
+     ],
+     [
+      "0x7",
+      1,
+      3
+     ],
+     [
+      "0x11",
+      1,
+      5
+     ],
+     [
+      "0x25",
+      1,
+      6
+     ],
+     [
+      "0x7f",
+      1,
+      7
+     ],
+     [
+      "0x1da95",
+      1,
+      17
+     ],
+     [
+      "0x14d5ce217",
+      1,
+      33
+     ],
+     [
+      "0x2124870741dadb3093ea3747085493f1e0d4be7ba1b1425",
+      1,
+      186
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.1
+   },
+   {
+    "target": "q_cpA",
+    "bits": 256,
+    "width": 16,
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x3",
+      1,
+      2
+     ],
+     [
+      "0x7",
+      1,
+      3
+     ],
+     [
+      "0x11",
+      1,
+      5
+     ],
+     [
+      "0x25",
+      1,
+      6
+     ],
+     [
+      "0x7f",
+      1,
+      7
+     ],
+     [
+      "0x1da95",
+      1,
+      17
+     ],
+     [
+      "0x14d5ce217",
+      1,
+      33
+     ],
+     [
+      "0x2124870741dadb3093ea3747085493f1e0d4be7ba1b1425",
+      1,
+      186
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.1
+   },
+   {
+    "target": "q_cpB",
+    "bits": 256,
+    "width": 32,
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x290ed7fe8767c7eb5",
+      1,
+      66
+     ],
+     [
+      "0x18f0ba055a2b64e61c5c38527b065ce594317c9f25e30f0b",
+      1,
+      189
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 10.6
+   },
+   {
+    "target": "q_cpB",
+    "bits": 256,
+    "width": 16,
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x290ed7fe8767c7eb5",
+      1,
+      66
+     ],
+     [
+      "0x18f0ba055a2b64e61c5c38527b065ce594317c9f25e30f0b",
+      1,
+      189
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 8.6
+   },
+   {
+    "target": "q_cpC",
+    "bits": 256,
+    "width": 32,
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      3,
+      2
+     ],
+     [
+      "0x3",
+      2,
+      2
+     ],
+     [
+      "0x5",
+      2,
+      3
+     ],
+     [
+      "0x2f",
+      1,
+      6
+     ],
+     [
+      "0x3039f5fc41",
+      1,
+      38
+     ],
+     [
+      "0xd5b32f572fb6f017",
+      1,
+      64
+     ],
+     [
+      "0x2fe9b5eb28040884185d506e80b7451fe4f",
+      1,
+      138
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 4.7
+   },
+   {
+    "target": "q_cpC",
+    "bits": 256,
+    "width": 16,
+    "chain": null,
+    "note": "level 0: no 128-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      3,
+      2
+     ],
+     [
+      "0x3",
+      2,
+      2
+     ],
+     [
+      "0x5",
+      2,
+      3
+     ],
+     [
+      "0x2f",
+      1,
+      6
+     ],
+     [
+      "0x3039f5fc41",
+      1,
+      38
+     ],
+     [
+      "0xd5b32f572fb6f017",
+      1,
+      64
+     ],
+     [
+      "0x2fe9b5eb28040884185d506e80b7451fe4f",
+      1,
+      138
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 6.0
+   },
+   {
+    "target": "q_512A",
+    "bits": 512,
+    "width": 32,
+    "chain": null,
+    "note": "level 0: no 256-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      2,
+      2
+     ],
+     [
+      "0x13",
+      1,
+      5
+     ],
+     [
+      "0x29",
+      1,
+      6
+     ],
+     [
+      "0x101",
+      1,
+      9
+     ],
+     [
+      "0x974a1",
+      1,
+      20
+     ],
+     [
+      "0x35a01f3",
+      1,
+      26
+     ],
+     [
+      "0xa646a6952fcbd9eee7",
+      1,
+      72
+     ],
+     [
+      "0x1048e37ef251a75d7c3b958509855f32f5b9d43ff8713cd3231396919d2977669a4560a80aa943f89b85c4e6e56bb2b",
+      1,
+      377
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 53.6
+   },
+   {
+    "target": "q_512A",
+    "bits": 512,
+    "width": 16,
+    "chain": null,
+    "note": "level 0: no 256-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      2,
+      2
+     ],
+     [
+      "0x13",
+      1,
+      5
+     ],
+     [
+      "0x29",
+      1,
+      6
+     ],
+     [
+      "0x101",
+      1,
+      9
+     ],
+     [
+      "0x974a1",
+      1,
+      20
+     ],
+     [
+      "0x35a01f3",
+      1,
+      26
+     ],
+     [
+      "0xa646a6952fcbd9eee7",
+      1,
+      72
+     ],
+     [
+      "0x1048e37ef251a75d7c3b958509855f32f5b9d43ff8713cd3231396919d2977669a4560a80aa943f89b85c4e6e56bb2b",
+      1,
+      377
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 42.5
+   },
+   {
+    "target": "q_512B",
+    "bits": 512,
+    "width": 32,
+    "chain": null,
+    "note": "level 0: no 256-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      2,
+      2
+     ],
+     [
+      "0x3",
+      1,
+      2
+     ],
+     [
+      "0x955",
+      1,
+      12
+     ],
+     [
+      "0x1249cbc7471df7ed6d0d099bc59032dd3ec23dcb598c574c42b93d790d77568c6af66161c8d5b18726aec50671a259f025a98ba2fefacef7376e0a4341291",
+      1,
+      497
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.2
+   },
+   {
+    "target": "q_512B",
+    "bits": 512,
+    "width": 16,
+    "chain": null,
+    "note": "level 0: no 256-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      2,
+      2
+     ],
+     [
+      "0x3",
+      1,
+      2
+     ],
+     [
+      "0x955",
+      1,
+      12
+     ],
+     [
+      "0x1249cbc7471df7ed6d0d099bc59032dd3ec23dcb598c574c42b93d790d77568c6af66161c8d5b18726aec50671a259f025a98ba2fefacef7376e0a4341291",
+      1,
+      497
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.2
+   },
+   {
+    "target": "q_2012_256A",
+    "bits": 255,
+    "width": 32,
+    "chain": null,
+    "note": "level 0: no 127-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x63d",
+      1,
+      11
+     ],
+     [
+      "0x5212ea5c0334bd2798200f638bf14099f7c9e34e1bde873e0ab03f440752f",
+      1,
+      243
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.0
+   },
+   {
+    "target": "q_2012_256A",
+    "bits": 255,
+    "width": 16,
+    "chain": null,
+    "note": "level 0: no 127-bit prime factor of p_0 - 1",
+    "q_minus_1_factor_bits": [
+     [
+      "0x2",
+      1,
+      2
+     ],
+     [
+      "0x63d",
+      1,
+      11
+     ],
+     [
+      "0x5212ea5c0334bd2798200f638bf14099f7c9e34e1bde873e0ab03f440752f",
+      1,
+      243
+     ]
+    ],
+    "recovered": null,
+    "wall_s": 0.0
+   },
+   {
+    "target": "q_512C",
+    "bits": 510,
+    "width": 32,
+    "chain": null,
+    "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+    "q_minus_1_factor_bits": null,
+    "recovered": null,
+    "wall_s": 120.0
+   },
+   {
+    "target": "q_512C",
+    "bits": 510,
+    "width": 16,
+    "chain": null,
+    "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+    "q_minus_1_factor_bits": null,
+    "recovered": null,
+    "wall_s": 120.0
+   },
+   {
+    "target": "q_512test",
+    "bits": 511,
+    "width": 32,
+    "chain": null,
+    "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+    "q_minus_1_factor_bits": null,
+    "recovered": null,
+    "wall_s": 120.0
+   },
+   {
+    "target": "q_512test",
+    "bits": 511,
+    "width": 16,
+    "chain": null,
+    "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+    "q_minus_1_factor_bits": null,
+    "recovered": null,
+    "wall_s": 120.0
+   }
+  ],
+  "factor_cap_s": 120,
+  "tests": 18,
+  "search_bits": 4.169925001442312,
+  "smoke_controls": {
+   "planted_trials": 5,
+   "planted_recovered": 5,
+   "null_trials": 50,
+   "null_hits": 0,
+   "null_undecided": 14,
+   "planted": [
+    {
+     "x0": 4193411548,
+     "c": 687513638,
+     "pass": true
+    },
+    {
+     "x0": 2794165203,
+     "c": 3029888597,
+     "pass": true
+    },
+    {
+     "x0": 3655643969,
+     "c": 3341293266,
+     "pass": true
+    },
+    {
+     "x0": 3461549781,
+     "c": 471512833,
+     "pass": true
+    },
+    {
+     "x0": 1848359834,
+     "c": 1287053883,
+     "pass": true
+    }
+   ]
+  },
+  "full_controls": "phases/p5/results/controls_A.json (8/8), controls_B.json (100/100), controls_C.json (0/1000) \u2014 identical code path"
+ },
+ "verify_seeds": {
+  "gostcrypto_version": "1.2.5",
+  "sets": {
+   "id-tc26-gost-3410-2012-256-paramSetA": {
+    "seed_bytes": 96,
+    "H512_equals_paper": true,
+    "d_relation": "last32(H512) mod p == d",
+    "d_relation_holds": true,
+    "paper_delta_equals_rfc_d": true
+   },
+   "id-tc26-gost-3410-2012-512-paramSetC": {
+    "seed_bytes": 96,
+    "H512_equals_paper": true,
+    "d_relation": "H512 mod p == d",
+    "d_relation_holds": true,
+    "paper_delta_equals_rfc_d": true
+   }
+  },
+  "all_ok": true,
+  "params_crosscheck": {
+   "id-GostR3410-2001-TestParamSet": {
+    "all_cross_checked": true,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": [
+      "A",
+      "B",
+      "C"
+     ],
+     "b": [
+      "A",
+      "B",
+      "C"
+     ],
+     "q": [
+      "A",
+      "B",
+      "C"
+     ],
+     "x": [
+      "A",
+      "B",
+      "C"
+     ],
+     "y": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   },
+   "id-GostR3410-2001-CryptoPro-A-ParamSet": {
+    "all_cross_checked": true,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": [
+      "A",
+      "B",
+      "C"
+     ],
+     "b": [
+      "A",
+      "B",
+      "C"
+     ],
+     "q": [
+      "A",
+      "B",
+      "C"
+     ],
+     "x": [
+      "A",
+      "B",
+      "C"
+     ],
+     "y": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   },
+   "id-GostR3410-2001-CryptoPro-B-ParamSet": {
+    "all_cross_checked": true,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": [
+      "A",
+      "B",
+      "C"
+     ],
+     "b": [
+      "A",
+      "B",
+      "C"
+     ],
+     "q": [
+      "A",
+      "B",
+      "C"
+     ],
+     "x": [
+      "A",
+      "B",
+      "C"
+     ],
+     "y": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   },
+   "id-GostR3410-2001-CryptoPro-C-ParamSet": {
+    "all_cross_checked": true,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": [
+      "A",
+      "B",
+      "C"
+     ],
+     "b": [
+      "A",
+      "B",
+      "C"
+     ],
+     "q": [
+      "A",
+      "B",
+      "C"
+     ],
+     "x": [
+      "A",
+      "B",
+      "C"
+     ],
+     "y": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   },
+   "id-GostR3410-2001-CryptoPro-XchA-ParamSet": {
+    "all_cross_checked": false,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A"
+     ],
+     "a": [
+      "A"
+     ],
+     "b": [
+      "A"
+     ],
+     "q": [
+      "A"
+     ],
+     "x": [
+      "A"
+     ],
+     "y": [
+      "A"
+     ]
+    }
+   },
+   "id-GostR3410-2001-CryptoPro-XchB-ParamSet": {
+    "all_cross_checked": false,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A"
+     ],
+     "a": [
+      "A"
+     ],
+     "b": [
+      "A"
+     ],
+     "q": [
+      "A"
+     ],
+     "x": [
+      "A"
+     ],
+     "y": [
+      "A"
+     ]
+    }
+   },
+   "id-tc26-gost-3410-12-512-paramSetA": {
+    "all_cross_checked": true,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": [
+      "A",
+      "B",
+      "C"
+     ],
+     "b": [
+      "A",
+      "B",
+      "C"
+     ],
+     "q": [
+      "A",
+      "B",
+      "C"
+     ],
+     "x": [
+      "A",
+      "B",
+      "C"
+     ],
+     "y": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   },
+   "id-tc26-gost-3410-12-512-paramSetB": {
+    "all_cross_checked": true,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": [
+      "A",
+      "B",
+      "C"
+     ],
+     "b": [
+      "A",
+      "B",
+      "C"
+     ],
+     "q": [
+      "A",
+      "B",
+      "C"
+     ],
+     "x": [
+      "A",
+      "B",
+      "C"
+     ],
+     "y": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   },
+   "id-tc26-gost-3410-2012-256-paramSetA": {
+    "all_cross_checked": true,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A",
+      "B"
+     ],
+     "a": [
+      "A",
+      "B"
+     ],
+     "b": [
+      "A",
+      "B"
+     ],
+     "q": [
+      "A",
+      "B"
+     ],
+     "x": [
+      "A",
+      "B"
+     ],
+     "y": [
+      "A",
+      "B"
+     ]
+    }
+   },
+   "id-tc26-gost-3410-2012-512-paramSetC": {
+    "all_cross_checked": true,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A",
+      "B"
+     ],
+     "a": [
+      "A",
+      "B"
+     ],
+     "b": [
+      "A",
+      "B"
+     ],
+     "q": [
+      "A",
+      "B"
+     ],
+     "x": [
+      "A",
+      "B"
+     ],
+     "y": [
+      "A",
+      "B"
+     ]
+    }
+   },
+   "id-tc26-gost-3410-2012-512-paramSetTest": {
+    "all_cross_checked": true,
+    "generator_on_curve": true,
+    "sources": {
+     "p": [
+      "A",
+      "B",
+      "C"
+     ],
+     "a": [
+      "B",
+      "C"
+     ],
+     "b": [
+      "B",
+      "C"
+     ],
+     "q": [
+      "B",
+      "C"
+     ],
+     "x": [
+      "B",
+      "C"
+     ],
+     "y": [
+      "B",
+      "C"
+     ]
+    }
+   }
+  }
+ },
+ "verdict": {
+  "pair_cpA": {
+   "bits": 64,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "pair_cpB": {
+   "bits": 64,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "pair_cpC": {
+   "bits": 64,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "pair_cpD": {
+   "bits": 64,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "pair_xchA": {
+   "bits": 64,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "pair_xchB": {
+   "bits": 64,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "pair_xchC": {
+   "bits": 64,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "stream14": {
+   "bits": 448,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "stream_x0": {
+   "bits": 224,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "stream_c": {
+   "bits": 224,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "d_cpB": {
+   "bits": 672,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "d_cpC": {
+   "bits": 64,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "d_cpD": {
+   "bits": 224,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "d_xchA": {
+   "bits": 416,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "d_xchB": {
+   "bits": 256,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "d_xchC": {
+   "bits": 288,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "b_test2001": {
+   "bits": 256,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "b_cpB": {
+   "bits": 256,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "b_512A": {
+   "bits": 512,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "b_512B": {
+   "bits": 512,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "b_2012_256A": {
+   "bits": 256,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "b_512C": {
+   "bits": 512,
+   "stages": [
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "seed_256A": {
+   "bits": 768,
+   "stages": [
+    "S",
+    "D",
+    "F",
+    "byte",
+    "anyc",
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "seed_512C": {
+   "bits": 768,
+   "stages": [
+    "S",
+    "D",
+    "F",
+    "byte",
+    "anyc",
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "p_512test": {
+   "bits": 512,
+   "stages": [
+    "S",
+    "D",
+    "F",
+    "byte",
+    "anyc",
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "b_512test": {
+   "bits": 512,
+   "stages": [
+    "S",
+    "D",
+    "F",
+    "byte",
+    "anyc",
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  },
+  "x_512test": {
+   "bits": 512,
+   "stages": [
+    "S",
+    "D",
+    "F",
+    "byte",
+    "anyc",
+    "C"
+   ],
+   "hits_at_threshold": 0,
+   "status": "negative"
+  }
+ },
+ "chain_verdict": {
+  "q_test2001_w32": "negative",
+  "q_test2001_w16": "negative",
+  "q_cpA_w32": "negative",
+  "q_cpA_w16": "negative",
+  "q_cpB_w32": "negative",
+  "q_cpB_w16": "negative",
+  "q_cpC_w32": "negative",
+  "q_cpC_w16": "negative",
+  "q_512A_w32": "negative",
+  "q_512A_w16": "negative",
+  "q_512B_w32": "negative",
+  "q_512B_w16": "negative",
+  "q_2012_256A_w32": "negative",
+  "q_2012_256A_w16": "negative",
+  "q_512C_w32": "undecided",
+  "q_512C_w16": "undecided",
+  "q_512test_w32": "undecided",
+  "q_512test_w16": "undecided"
+ }
+}

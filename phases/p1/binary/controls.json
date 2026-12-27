@@ -1,0 +1,115 @@
+{
+ "command": "python phases/p1/binary/controls.py ",
+ "known_targets": {
+  "B-163": {
+   "m": 163,
+   "a": 1,
+   "h": 2,
+   "order_equals_h_times_n": true,
+   "seconds": 0.0115
+  },
+  "B-233": {
+   "m": 233,
+   "a": 1,
+   "h": 2,
+   "order_equals_h_times_n": true,
+   "seconds": 0.0239
+  },
+  "B-283": {
+   "m": 283,
+   "a": 1,
+   "h": 2,
+   "order_equals_h_times_n": true,
+   "seconds": 0.0417
+  },
+  "B-409": {
+   "m": 409,
+   "a": 1,
+   "h": 2,
+   "order_equals_h_times_n": true,
+   "seconds": 0.0956
+  },
+  "B-571": {
+   "m": 571,
+   "a": 1,
+   "h": 2,
+   "order_equals_h_times_n": true,
+   "seconds": 0.2402
+  },
+  "K-163": {
+   "m": 163,
+   "a": 1,
+   "h": 2,
+   "order_equals_h_times_n": true,
+   "seconds": 0.0015
+  },
+  "K-233": {
+   "m": 233,
+   "a": 0,
+   "h": 4,
+   "order_equals_h_times_n": true,
+   "seconds": 0.0024
+  },
+  "K-283": {
+   "m": 283,
+   "a": 0,
+   "h": 4,
+   "order_equals_h_times_n": true,
+   "seconds": 0.0043
+  },
+  "K-409": {
+   "m": 409,
+   "a": 0,
+   "h": 4,
+   "order_equals_h_times_n": true,
+   "seconds": 0.0084
+  },
+  "K-571": {
+   "m": 571,
+   "a": 0,
+   "h": 4,
+   "order_equals_h_times_n": true,
+   "seconds": 0.019
+  }
+ },
+ "known_targets_all_ok": true,
+ "random": [
+  {
+   "m": 233,
+   "a": 1,
+   "n_random": 1000,
+   "hasse_ok": 1000,
+   "mod4_ok": 1000,
+   "pari_NP_ok": 1000,
+   "python_NP_checked": 107,
+   "python_NP_ok": 107,
+   "half_prime": 9,
+   "half_prime_certified": 9,
+   "failures": [],
+   "count_seconds": 21.05,
+   "wall_seconds": 42.4,
+   "half_prime_rate": 0.009,
+   "half_prime_rate_heuristic_2_over_ln_2^(m-1)": 0.01244,
+   "passed": true
+  },
+  {
+   "m": 571,
+   "a": 1,
+   "n_random": 100,
+   "hasse_ok": 100,
+   "mod4_ok": 100,
+   "pari_NP_ok": 100,
+   "python_NP_checked": 22,
+   "python_NP_ok": 22,
+   "half_prime": 2,
+   "half_prime_certified": 2,
+   "failures": [],
+   "count_seconds": 22.21,
+   "wall_seconds": 49.2,
+   "half_prime_rate": 0.02,
+   "half_prime_rate_heuristic_2_over_ln_2^(m-1)": 0.00506,
+   "passed": true
+  }
+ ],
+ "passed": true
+}

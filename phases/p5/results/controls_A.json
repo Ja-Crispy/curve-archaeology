@@ -1,0 +1,262 @@
+[
+ {
+  "name": "id-GostR3410-94-TestParamSet",
+  "width": 16,
+  "t": 512,
+  "target": "0xee8172ae8996608fb69359b89eb82a69854510e2977a4d63bc97322ce5dc3386ea0a12b343e9190f23177539845839786bb0c345d165976ef2195ec9b1c379e3",
+  "chain": [
+   "0xee8172ae8996608fb69359b89eb82a69854510e2977a4d63bc97322ce5dc3386ea0a12b343e9190f23177539845839786bb0c345d165976ef2195ec9b1c379e3",
+   "0x98915e7ec8265edfcda31e88f24809ddb064bdc7285dd50d7289f0ac6f49dd2d",
+   "0x9c9927668e6e4908964a9ae13773ae75",
+   "0xb25d28a71a62d775",
+   "0xad4b0fab",
+   "0x8003"
+  ],
+  "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+  "chain_source": "forward run from the published seed (blind factoring timed out: level 0: factorint timed out on p_0 - 1 (undecided))",
+  "recovered": [
+   [
+    "0x5ec9",
+    "0x7341"
+   ]
+  ],
+  "published": [
+   "0x5ec9",
+   "0x7341"
+  ],
+  "k_per_level": {
+   "4": 54,
+   "3": 18,
+   "2": 0,
+   "1": 58,
+   "0": 14
+  },
+  "pass": true,
+  "forward_regenerates": true,
+  "wall_s": 121.44
+ },
+ {
+  "name": "id-GostR3410-94-CryptoPro-A-ParamSet",
+  "width": 32,
+  "t": 256,
+  "target": "0x972432a437178b30bd96195b773789ab2fff15594b176dd175b63256ee5af2cf",
+  "chain": [
+   "0x972432a437178b30bd96195b773789ab2fff15594b176dd175b63256ee5af2cf",
+   "0x9a1507501ba7f8e1623a572f248b9357",
+   "0xde3093f7182cb599",
+   "0x8000000b"
+  ],
+  "note": "chain complete",
+  "chain_source": "blind (factorint)",
+  "recovered": [
+   [
+    "0x520874f5",
+    "0xee39adb3"
+   ]
+  ],
+  "published": [
+   "0x520874f5",
+   "0xee39adb3"
+  ],
+  "k_per_level": {
+   "2": 0,
+   "1": 60,
+   "0": 104
+  },
+  "pass": true,
+  "forward_regenerates": true,
+  "wall_s": 12.59
+ },
+ {
+  "name": "id-GostR3410-94-CryptoPro-B-ParamSet",
+  "width": 32,
+  "t": 256,
+  "target": "0xb09d634c10899cd7d4c3a7657403e05810b07c61a688bab2c37f475e308b0607",
+  "chain": [
+   "0xb09d634c10899cd7d4c3a7657403e05810b07c61a688bab2c37f475e308b0607",
+   "0x8669e8e03ab988f6ae235a4b3c923a0b",
+   "0xe93f108f0b6b6a93",
+   "0x8000000b"
+  ],
+  "note": "chain complete",
+  "chain_source": "blind (factorint)",
+  "recovered": [
+   [
+    "0x5b977cdb",
+    "0x6e9692dd"
+   ]
+  ],
+  "published": [
+   "0x5b977cdb",
+   "0x6e9692dd"
+  ],
+  "k_per_level": {
+   "2": 104,
+   "1": 100,
+   "0": 82
+  },
+  "pass": true,
+  "forward_regenerates": true,
+  "wall_s": 17.62
+ },
+ {
+  "name": "id-GostR3410-94-CryptoPro-C-ParamSet",
+  "width": 32,
+  "t": 256,
+  "target": "0xfadd197abd19a1b4653eecf7eca4d6a22b1f7f893b641f901641fbb555354faf",
+  "chain": [
+   "0xfadd197abd19a1b4653eecf7eca4d6a22b1f7f893b641f901641fbb555354faf",
+   "0x89d9015e9660d8ee1928cc5e6d06152b",
+   "0xb0593cf227ab3b83",
+   "0x8000000b"
+  ],
+  "note": "chain complete",
+  "chain_source": "blind (factorint)",
+  "recovered": [
+   [
+    "0x43848744",
+    "0xb50a826d"
+   ]
+  ],
+  "published": [
+   "0x43848744",
+   "0xb50a826d"
+  ],
+  "k_per_level": {
+   "2": 98,
+   "1": 148,
+   "0": 602
+  },
+  "pass": true,
+  "forward_regenerates": true,
+  "wall_s": 18.35
+ },
+ {
+  "name": "id-GostR3410-94-CryptoPro-D-ParamSet",
+  "width": 32,
+  "t": 256,
+  "target": "0xf0f544c418aac234f683f033511b65c21651a6078bda2d69bb9f732867502149",
+  "chain": [
+   "0xf0f544c418aac234f683f033511b65c21651a6078bda2d69bb9f732867502149",
+   "0xa6f14ad0100877915ec3ef6f986dbb3b",
+   "0xcf1652b6cbeb1a2f",
+   "0x8000000b"
+  ],
+  "note": "chain complete",
+  "chain_source": "blind (factorint)",
+  "recovered": [
+   [
+    "0x13da8b9d",
+    "0xa0e9de4b"
+   ]
+  ],
+  "published": [
+   "0x13da8b9d",
+   "0xa0e9de4b"
+  ],
+  "k_per_level": {
+   "2": 32,
+   "1": 0,
+   "0": 186
+  },
+  "pass": true,
+  "forward_regenerates": true,
+  "wall_s": 11.59
+ },
+ {
+  "name": "id-GostR3410-94-CryptoPro-XchA-ParamSet",
+  "width": 32,
+  "t": 256,
+  "target": "0xcae4d85f80c147704b0ca48e85fb00a9057aa4acc44668e17f1996d7152690d9",
+  "chain": [
+   "0xcae4d85f80c147704b0ca48e85fb00a9057aa4acc44668e17f1996d7152690d9",
+   "0xdfbee56bf3c947df55081f09525e6d47",
+   "0xc96114d74e57c905",
+   "0x8000000b"
+  ],
+  "note": "chain complete",
+  "chain_source": "blind (factorint)",
+  "recovered": [
+   [
+    "0xd05e9f14",
+    "0x46304c5f"
+   ]
+  ],
+  "published": [
+   "0xd05e9f14",
+   "0x46304c5f"
+  ],
+  "k_per_level": {
+   "2": 42,
+   "1": 24,
+   "0": 116
+  },
+  "pass": true,
+  "forward_regenerates": true,
+  "wall_s": 11.93
+ },
+ {
+  "name": "id-GostR3410-94-CryptoPro-XchB-ParamSet",
+  "width": 32,
+  "t": 256,
+  "target": "0xc966e9b3b8b7cdd82ff0f83af87036c38f42238ec50a876cd390e43d67b6013f",
+  "chain": [
+   "0xc966e9b3b8b7cdd82ff0f83af87036c38f42238ec50a876cd390e43d67b6013f",
+   "0xc846fc9f8ba168f3460e7ed8ef6cfca9",
+   "0xc78b9f6825ffb17b",
+   "0x8000000b"
+  ],
+  "note": "chain complete",
+  "chain_source": "blind (factorint)",
+  "recovered": [
+   [
+    "0x7a007804",
+    "0xd31a4ff7"
+   ]
+  ],
+  "published": [
+   "0x7a007804",
+   "0xd31a4ff7"
+  ],
+  "k_per_level": {
+   "2": 4,
+   "1": 122,
+   "0": 42
+  },
+  "pass": true,
+  "forward_regenerates": true,
+  "wall_s": 10.78
+ },
+ {
+  "name": "id-GostR3410-94-CryptoPro-XchC-ParamSet",
+  "width": 32,
+  "t": 256,
+  "target": "0x96120477df0f3896628e6f4a88d83c93204c210ff262bccb7dae450355125259",
+  "chain": [
+   "0x96120477df0f3896628e6f4a88d83c93204c210ff262bccb7dae450355125259",
+   "0xf7472cd3d57ef917f53f8047b46f0063",
+   "0xd38528e72d71824f",
+   "0x8000000b"
+  ],
+  "note": "chain complete",
+  "chain_source": "blind (factorint)",
+  "recovered": [
+   [
+    "0x162ab910",
+    "0x93f828d3"
+   ]
+  ],
+  "published": [
+   "0x162ab910",
+   "0x93f828d3"
+  ],
+  "k_per_level": {
+   "2": 170,
+   "1": 26,
+   "0": 154
+  },
+  "pass": true,
+  "forward_regenerates": true,
+  "wall_s": 135.58
+ }
+]

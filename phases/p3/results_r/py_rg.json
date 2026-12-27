@@ -1,0 +1,10978 @@
+{
+ "values": 873,
+ "edges": [
+  {
+   "from": [
+    "c2onb191v5",
+    "xR8t5_pb"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "xR6t5_pb"
+   ],
+   "kind": "equal",
+   "shared_bits": 190,
+   "value_from": "3388477117474774774375771981418781cabe0477727710",
+   "value_to": "3388477117474774774375771981418781cabe0477727710"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "gx"
+   ],
+   "to": [
+    "c2pnb163v3",
+    "xR2t0_pb"
+   ],
+   "kind": "equal",
+   "shared_bits": 163,
+   "value_from": "7af69989546103d79329fcc3d74880f33bbe803cb",
+   "value_to": "7af69989546103d79329fcc3d74880f33bbe803cb"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "gx"
+   ],
+   "to": [
+    "secp112r2",
+    "xR4t1_fp"
+   ],
+   "kind": "equal",
+   "shared_bits": 108,
+   "value_from": "9487239995a5ee76b55f9c2f098",
+   "value_to": "9487239995a5ee76b55f9c2f098"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "gx"
+   ],
+   "to": [
+    "secp128r2",
+    "xR4t0_fp"
+   ],
+   "kind": "equal",
+   "shared_bits": 125,
+   "value_from": "161ff7528b899b2d0c28607ca52c5b86",
+   "value_to": "161ff7528b899b2d0c28607ca52c5b86"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "secp256k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 3,
+   "value_from": "7",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "kind": "equal",
+   "shared_bits": 2,
+   "value_from": "3",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "xR2t0_fp"
+   ],
+   "to": [
+    "secp256k1",
+    "xR2t0_fp"
+   ],
+   "kind": "equal",
+   "shared_bits": 166,
+   "value_from": "3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63",
+   "value_to": "3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "a"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "a"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect163r2",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect233r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163r2",
+    "a"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163r2",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163r2",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163r2",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163r2",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect233r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233r1",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233r1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233r1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233r1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "b"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "b"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "b"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "b"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283r1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283r1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect409k1",
+    "b"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect409k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect409k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect409r1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect571k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal",
+   "shared_bits": 1,
+   "value_from": "1",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect193r1",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect193r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal",
+   "shared_bits": 182,
+   "value_from": "23daf8a23206f9c4f299d7b21a9c369137f2c84ae1aa04",
+   "value_to": "23daf8a23206f9c4f299d7b21a9c369137f2c84ae1aa04"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "xR8t5_pb"
+   ],
+   "to": [
+    "c2tnb191v1",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe0477727710",
+   "value_to": "3388477117474774774375771981418781cabe0477727714"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "xR8t5_pb"
+   ],
+   "to": [
+    "c2tnb191v2",
+    "xR4t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe0477727710",
+   "value_to": "3388477117474774774375771981418781cabe047772771d"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "c2tnb191v2",
+    "xR4t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe0477727714",
+   "value_to": "3388477117474774774375771981418781cabe047772771d"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "xR6t5_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe0477727714",
+   "value_to": "3388477117474774774375771981418781cabe0477727710"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "xR4t1_pb"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "xR6t5_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe047772771d",
+   "value_to": "3388477117474774774375771981418781cabe0477727710"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "secp160k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "secp192k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "secp224k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "5"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "secp256k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "c2pnb208w1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "secp160k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "secp192k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "secp224k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "5"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "secp256k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "secp192k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "secp192k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "secp224k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "secp224k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "5"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "secp256k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect163k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect163r2",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect233r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "secp192k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "secp224k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "5"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "secp256k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "secp224k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "secp224k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "5"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "secp256k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "secp256k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect163k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect163r2",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect233r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "secp224k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "5"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "secp256k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "secp256k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "secp256k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect163k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect163r2",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect233r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp224k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "5",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "a"
+   ],
+   "to": [
+    "secp256k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "7"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "a"
+   ],
+   "to": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "a"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "a"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "a"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "3"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect163k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect163r2",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect233r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "secp256k1",
+    "b"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "7",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "2"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect163k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect163r2",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect233k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect233r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect239k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect283k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "xR2t0_pb"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "3",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect163k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect163k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect163r2",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect233k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect233r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect239k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect283k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect283r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect409r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect571r1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "2",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect233k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect163k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "a"
+   ],
+   "to": [
+    "sect233k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect239k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect233k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "a"
+   ],
+   "to": [
+    "sect239k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "b"
+   ],
+   "to": [
+    "sect283k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect239k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "a"
+   ],
+   "to": [
+    "sect283k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "b"
+   ],
+   "to": [
+    "sect409k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect283k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect409k1",
+    "a"
+   ],
+   "to": [
+    "sect409k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect409k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "sect409k1",
+    "b"
+   ],
+   "to": [
+    "sect571k1",
+    "a"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "1",
+   "value_to": "0"
+  },
+  {
+   "from": [
+    "sect571k1",
+    "a"
+   ],
+   "to": [
+    "sect571k1",
+    "b"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 4,
+   "value_from": "0",
+   "value_to": "1"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "xR4t0_pb"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "xR6t5_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 224,
+   "value_from": "5757157563388477117474774774375771981418781cabe0477727712",
+   "value_to": "5757157563388477117474774774375771981418781cabe0477727714"
+  },
+  {
+   "from": [
+    "sect131r1",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "sect131r2",
+    "xR2t1_pb"
+   ],
+   "kind": "equal_after_last_digit_bump",
+   "shared_bits": 124,
+   "value_from": "10134db223421eb623422888a7879682",
+   "value_to": "10134db223421eb623422888a7879684"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "2d88f7bc545794d696e676875615175973391555"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "4e13ca542744d696e67687561517552f279a8c84"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "871ef2fef24d696e6768756151758bee0d95c15"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "f851638cfa4d696e67687561517556513841bfac"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "e053512dc684d696e676875615175067ae786d1f"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "d2c0fb15760860def1eef4d696e6768756151754"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "d34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "53814c050d44d696e67687561517580ca4e29ffd"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "50cbf1d95ca94d696e676875615175f16a36a3b8"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2onb191v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "a399387eae54d696e6768756151750e58b416d57",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "50cbf1d95ca94d696e676875615175f16a36a3b8"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "4e13ca542744d696e67687561517552f279a8c84"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "871ef2fef24d696e6768756151758bee0d95c15"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "f851638cfa4d696e67687561517556513841bfac"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "e053512dc684d696e676875615175067ae786d1f"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "d2c0fb15760860def1eef4d696e6768756151754"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "d34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "53814c050d44d696e67687561517580ca4e29ffd"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2d88f7bc545794d696e676875615175973391555",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "xR8t5_pb"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "xR6t5_pb"
+   ],
+   "kind": "lcs47",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe0477727710",
+   "value_to": "5757157563388477117474774774375771981418781cabe0477727714"
+  },
+  {
+   "from": [
+    "c2onb191v5",
+    "xR8t5_pb"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "xR4t0_pb"
+   ],
+   "kind": "lcs47",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe0477727710",
+   "value_to": "5757157563388477117474774774375771981418781cabe0477727712"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs20",
+   "shared_bits": 80,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "d34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "4e13ca542744d696e67687561517552f279a8c84"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "871ef2fef24d696e6768756151758bee0d95c15"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "e053512dc684d696e676875615175067ae786d1f"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "d2c0fb15760860def1eef4d696e6768756151754"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "53814c050d44d696e67687561517580ca4e29ffd"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "50cbf1d95ca94d696e676875615175f16a36a3b8"
+  },
+  {
+   "from": [
+    "c2onb239v4",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f851638cfa4d696e67687561517556513841bfac",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs37",
+   "shared_bits": 148,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "4e13ca542744d696e67687561517552f279a8c84"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "871ef2fef24d696e6768756151758bee0d95c15"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "e053512dc684d696e676875615175067ae786d1f"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "d34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "53814c050d44d696e67687561517580ca4e29ffd"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "50cbf1d95ca94d696e676875615175f16a36a3b8"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d2c0fb15760860def1eef4d696e6768756151754",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2pnb163v1",
+    "gx"
+   ],
+   "to": [
+    "c2pnb163v2",
+    "xR2t1_pb"
+   ],
+   "kind": "lcs39",
+   "shared_bits": 156,
+   "value_from": "7af69989546103d79329fcc3d74880f33bbe803cb",
+   "value_to": "7f69989546103d79329fcc3d74880f33bbe803cb"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "4e13ca542744d696e67687561517552f279a8c84"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "871ef2fef24d696e6768756151758bee0d95c15"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "e053512dc684d696e676875615175067ae786d1f"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "d34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "50cbf1d95ca94d696e676875615175f16a36a3b8"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "53814c050d44d696e67687561517580ca4e29ffd",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2pnb163v2",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "c2pnb163v3",
+    "xR2t0_pb"
+   ],
+   "kind": "lcs39",
+   "shared_bits": 156,
+   "value_from": "7f69989546103d79329fcc3d74880f33bbe803cb",
+   "value_to": "7af69989546103d79329fcc3d74880f33bbe803cb"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "4e13ca542744d696e67687561517552f279a8c84"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "871ef2fef24d696e6768756151758bee0d95c15"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "e053512dc684d696e676875615175067ae786d1f"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "d34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2pnb163v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "50cbf1d95ca94d696e676875615175f16a36a3b8",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "871ef2fef24d696e6768756151758bee0d95c15"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "e053512dc684d696e676875615175067ae786d1f"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "d34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4e13ca542744d696e67687561517552f279a8c84",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "gx"
+   ],
+   "to": [
+    "sect193r2",
+    "xR2t1_pb"
+   ],
+   "kind": "lcs44",
+   "shared_bits": 176,
+   "value_from": "36b3daf8a23206f9c4f299d7b21a9c369137f2c84ae1aa0d",
+   "value_to": "23daf8a23206f9c4f299d7b21a9c369137f2c84ae1aa04"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "gx"
+   ],
+   "to": [
+    "sect193r1",
+    "xR2t1_pb"
+   ],
+   "kind": "lcs44",
+   "shared_bits": 176,
+   "value_from": "36b3daf8a23206f9c4f299d7b21a9c369137f2c84ae1aa0d",
+   "value_to": "23daf8a23206f9c4f299d7b21a9c369137f2c84ae1aa04"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "xR6t5_pb"
+   ],
+   "kind": "lcs48",
+   "shared_bits": 192,
+   "value_from": "3388477117474774774375771981418781cabe0477727714",
+   "value_to": "5757157563388477117474774774375771981418781cabe0477727714"
+  },
+  {
+   "from": [
+    "c2tnb191v1",
+    "xR2t1_pb"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "xR4t0_pb"
+   ],
+   "kind": "lcs47",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe0477727714",
+   "value_to": "5757157563388477117474774774375771981418781cabe0477727712"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs20",
+   "shared_bits": 80,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "e053512dc684d696e676875615175067ae786d1f"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "d34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "871ef2fef24d696e6768756151758bee0d95c15",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "xR4t1_pb"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "xR6t5_pb"
+   ],
+   "kind": "lcs47",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe047772771d",
+   "value_to": "5757157563388477117474774774375771981418781cabe0477727714"
+  },
+  {
+   "from": [
+    "c2tnb191v2",
+    "xR4t1_pb"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "xR4t0_pb"
+   ],
+   "kind": "lcs47",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe047772771d",
+   "value_to": "5757157563388477117474774774375771981418781cabe0477727712"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "d34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e053512dc684d696e676875615175067ae786d1f",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "xR6t5_pb"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "xR6t5_pb"
+   ],
+   "kind": "lcs47",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe0477727710",
+   "value_to": "5757157563388477117474774774375771981418781cabe0477727714"
+  },
+  {
+   "from": [
+    "c2tnb191v3",
+    "xR6t5_pb"
+   ],
+   "to": [
+    "c2tnb239v1",
+    "xR4t0_pb"
+   ],
+   "kind": "lcs47",
+   "shared_bits": 188,
+   "value_from": "3388477117474774774375771981418781cabe0477727710",
+   "value_to": "5757157563388477117474774774375771981418781cabe0477727712"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs20",
+   "shared_bits": 80,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2tnb239v1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "d34b9a4d696e676875615175ca71b920bfefb05d",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2tnb239v2",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2aa6982fdfa4d696e676875615175d266727277d",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2tnb239v3",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "9e076f4d696e676875615175e11e9fdd77f92041",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "secp112r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "f50b028e4d696e676875615175290472783fb1"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "c2tnb359v1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2b354920b724d696e67687561517585ba1332dc6",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "secp112r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "2757a1114d696e6768756151755316c05e0bd4"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "secp112r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "f50b028e4d696e676875615175290472783fb1",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "secp128r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "e0d4d696e6768756151750cc03a4473d03679"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "secp112r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "2757a1114d696e6768756151755316c05e0bd4",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "secp128r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "4d696e67687561517512d8f03431fce63b88f4"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "secp128r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "e0d4d696e6768756151750cc03a4473d03679",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "secp128r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "4d696e67687561517512d8f03431fce63b88f4",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "secp128r2",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e67687561517512d8f03431fce63b88f4",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "secp128r2",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e67687561517512d8f03431fce63b88f4",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "secp128r2",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e67687561517512d8f03431fce63b88f4",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "secp128r2",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e67687561517512d8f03431fce63b88f4",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "secp128r2",
+    "seed"
+   ],
+   "to": [
+    "secp160r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e67687561517512d8f03431fce63b88f4",
+   "value_to": "1053cde42c14d696e67687561517533bf3f83345"
+  },
+  {
+   "from": [
+    "secp128r2",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "4d696e67687561517512d8f03431fce63b88f4",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "secp128r2",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e67687561517512d8f03431fce63b88f4",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "secp128r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e67687561517512d8f03431fce63b88f4",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "xR2t0_fp"
+   ],
+   "to": [
+    "secp192k1",
+    "xR2t0_fp"
+   ],
+   "kind": "lcs38",
+   "shared_bits": 152,
+   "value_from": "48ce563f89a0ed9414f5aa28ad0d96d6795f9c62",
+   "value_to": "554123b78ce563f89a0ed9414f5aa28ad0d96d6795f9c66"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "xR2t0_fp"
+   ],
+   "to": [
+    "secp224k1",
+    "xR2t0_fp"
+   ],
+   "kind": "lcs38",
+   "shared_bits": 152,
+   "value_from": "48ce563f89a0ed9414f5aa28ad0d96d6795f9c62",
+   "value_to": "3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63"
+  },
+  {
+   "from": [
+    "secp160k1",
+    "xR2t0_fp"
+   ],
+   "to": [
+    "secp256k1",
+    "xR2t0_fp"
+   ],
+   "kind": "lcs38",
+   "shared_bits": 152,
+   "value_from": "48ce563f89a0ed9414f5aa28ad0d96d6795f9c62",
+   "value_to": "3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63"
+  },
+  {
+   "from": [
+    "secp160r1",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "1053cde42c14d696e67687561517533bf3f83345",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "secp160r1",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "1053cde42c14d696e67687561517533bf3f83345",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "secp160r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "1053cde42c14d696e67687561517533bf3f83345",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "secp160r1",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "1053cde42c14d696e67687561517533bf3f83345",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "secp160r1",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "1053cde42c14d696e67687561517533bf3f83345",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "secp160r1",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "1053cde42c14d696e67687561517533bf3f83345",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "secp160r1",
+    "seed"
+   ],
+   "to": [
+    "secp160r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "1053cde42c14d696e67687561517533bf3f83345",
+   "value_to": "b99b99b099b323e02709a4d696e6768756151751"
+  },
+  {
+   "from": [
+    "secp160r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "1053cde42c14d696e67687561517533bf3f83345",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "secp160r1",
+    "gx"
+   ],
+   "to": [
+    "secp160r2",
+    "xR2t0_fp"
+   ],
+   "kind": "lcs23",
+   "shared_bits": 92,
+   "value_from": "4a96b5688ef573284664698968c38bb913cbfc82",
+   "value_to": "4a96b5688ef573284664698e81e1510fae4e8422"
+  },
+  {
+   "from": [
+    "secp160r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs19",
+   "shared_bits": 76,
+   "value_from": "b99b99b099b323e02709a4d696e6768756151751",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "secp160r2",
+    "seed"
+   ],
+   "to": [
+    "sect113r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "b99b99b099b323e02709a4d696e6768756151751",
+   "value_to": "10e723ab14d696e6768756151756febf8fcb49a9"
+  },
+  {
+   "from": [
+    "secp160r2",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "b99b99b099b323e02709a4d696e6768756151751",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "secp160r2",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "b99b99b099b323e02709a4d696e6768756151751",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "secp160r2",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "b99b99b099b323e02709a4d696e6768756151751",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "secp160r2",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "b99b99b099b323e02709a4d696e6768756151751",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "secp160r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "b99b99b099b323e02709a4d696e6768756151751",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "xR2t0_fp"
+   ],
+   "to": [
+    "secp224k1",
+    "xR2t0_fp"
+   ],
+   "kind": "lcs41",
+   "shared_bits": 164,
+   "value_from": "554123b78ce563f89a0ed9414f5aa28ad0d96d6795f9c66",
+   "value_to": "3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63"
+  },
+  {
+   "from": [
+    "secp192k1",
+    "xR2t0_fp"
+   ],
+   "to": [
+    "secp256k1",
+    "xR2t0_fp"
+   ],
+   "kind": "lcs41",
+   "shared_bits": 164,
+   "value_from": "554123b78ce563f89a0ed9414f5aa28ad0d96d6795f9c66",
+   "value_to": "3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs21",
+   "shared_bits": 84,
+   "value_from": "10e723ab14d696e6768756151756febf8fcb49a9",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10e723ab14d696e6768756151756febf8fcb49a9",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "seed"
+   ],
+   "to": [
+    "sect113r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10e723ab14d696e6768756151756febf8fcb49a9",
+   "value_to": "10c0fb15760860def1eef4d696e676875615175d"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10e723ab14d696e6768756151756febf8fcb49a9",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10e723ab14d696e6768756151756febf8fcb49a9",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "sect113r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10e723ab14d696e6768756151756febf8fcb49a9",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10c0fb15760860def1eef4d696e676875615175d",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "seed"
+   ],
+   "to": [
+    "sect131r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10c0fb15760860def1eef4d696e676875615175d",
+   "value_to": "4d696e676875615175985bd3adbada21b43a97e2"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10c0fb15760860def1eef4d696e676875615175d",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10c0fb15760860def1eef4d696e676875615175d",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "sect113r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "10c0fb15760860def1eef4d696e676875615175d",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "sect131r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e676875615175985bd3adbada21b43a97e2",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "sect131r1",
+    "seed"
+   ],
+   "to": [
+    "sect131r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e676875615175985bd3adbada21b43a97e2",
+   "value_to": "985bd3adbad4d696e676875615175a21b43a97e3"
+  },
+  {
+   "from": [
+    "sect131r1",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e676875615175985bd3adbada21b43a97e2",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "sect131r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "4d696e676875615175985bd3adbada21b43a97e2",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "sect131r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "985bd3adbad4d696e676875615175a21b43a97e3",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "sect131r2",
+    "seed"
+   ],
+   "to": [
+    "sect163r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "985bd3adbad4d696e676875615175a21b43a97e3",
+   "value_to": "24b7b137c8a14d696e6768756151756fd0da2e5c"
+  },
+  {
+   "from": [
+    "sect131r2",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "985bd3adbad4d696e676875615175a21b43a97e3",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "sect163r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "24b7b137c8a14d696e6768756151756fd0da2e5c",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  },
+  {
+   "from": [
+    "sect163r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r1",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "24b7b137c8a14d696e6768756151756fd0da2e5c",
+   "value_to": "103faec74d696e676875615175777fc5b191ef30"
+  },
+  {
+   "from": [
+    "sect193r1",
+    "seed"
+   ],
+   "to": [
+    "sect193r2",
+    "seed"
+   ],
+   "kind": "lcs18",
+   "shared_bits": 72,
+   "value_from": "103faec74d696e676875615175777fc5b191ef30",
+   "value_to": "10b7b4d696e676875615175137c8a16fd0da2211"
+  }
+ ],
+ "cores": [
+  {
+   "hex": "5757157563388477117474774774375771981418781cabe047772771",
+   "digits": 56,
+   "bits": 224,
+   "pairs": [
+    [
+     "c2tnb239v1",
+     "xR4t0_pb",
+     "c2tnb239v2",
+     "xR6t5_pb"
+    ]
+   ]
+  },
+  {
+   "hex": "3388477117474774774375771981418781cabe0477727710",
+   "digits": 48,
+   "bits": 192,
+   "pairs": [
+    [
+     "c2onb191v5",
+     "xR8t5_pb",
+     "c2tnb191v3",
+     "xR6t5_pb"
+    ]
+   ]
+  },
+  {
+   "hex": "3388477117474774774375771981418781cabe0477727714",
+   "digits": 48,
+   "bits": 192,
+   "pairs": [
+    [
+     "c2tnb191v1",
+     "xR2t1_pb",
+     "c2tnb239v2",
+     "xR6t5_pb"
+    ]
+   ]
+  },
+  {
+   "hex": "3388477117474774774375771981418781cabe047772771",
+   "digits": 47,
+   "bits": 188,
+   "pairs": [
+    [
+     "c2onb191v5",
+     "xR8t5_pb",
+     "c2tnb191v2",
+     "xR4t1_pb"
+    ],
+    [
+     "c2onb191v5",
+     "xR8t5_pb",
+     "c2tnb239v2",
+     "xR6t5_pb"
+    ],
+    [
+     "c2onb191v5",
+     "xR8t5_pb",
+     "c2tnb239v1",
+     "xR4t0_pb"
+    ],
+    [
+     "c2onb191v5",
+     "xR8t5_pb",
+     "c2tnb191v1",
+     "xR2t1_pb"
+    ],
+    [
+     "c2tnb191v1",
+     "xR2t1_pb",
+     "c2tnb191v3",
+     "xR6t5_pb"
+    ],
+    [
+     "c2tnb191v1",
+     "xR2t1_pb",
+     "c2tnb191v2",
+     "xR4t1_pb"
+    ],
+    [
+     "c2tnb191v1",
+     "xR2t1_pb",
+     "c2tnb239v1",
+     "xR4t0_pb"
+    ],
+    [
+     "c2tnb191v2",
+     "xR4t1_pb",
+     "c2tnb191v3",
+     "xR6t5_pb"
+    ],
+    [
+     "c2tnb191v2",
+     "xR4t1_pb",
+     "c2tnb239v2",
+     "xR6t5_pb"
+    ],
+    [
+     "c2tnb191v2",
+     "xR4t1_pb",
+     "c2tnb239v1",
+     "xR4t0_pb"
+    ],
+    [
+     "c2tnb191v3",
+     "xR6t5_pb",
+     "c2tnb239v2",
+     "xR6t5_pb"
+    ],
+    [
+     "c2tnb191v3",
+     "xR6t5_pb",
+     "c2tnb239v1",
+     "xR4t0_pb"
+    ]
+   ]
+  },
+  {
+   "hex": "23daf8a23206f9c4f299d7b21a9c369137f2c84ae1aa04",
+   "digits": 46,
+   "bits": 184,
+   "pairs": [
+    [
+     "sect193r1",
+     "xR2t1_pb",
+     "sect193r2",
+     "xR2t1_pb"
+    ]
+   ]
+  },
+  {
+   "hex": "3daf8a23206f9c4f299d7b21a9c369137f2c84ae1aa0",
+   "digits": 44,
+   "bits": 176,
+   "pairs": [
+    [
+     "c2tnb191v1",
+     "gx",
+     "sect193r2",
+     "xR2t1_pb"
+    ],
+    [
+     "c2tnb191v1",
+     "gx",
+     "sect193r1",
+     "xR2t1_pb"
+    ]
+   ]
+  },
+  {
+   "hex": "3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63",
+   "digits": 42,
+   "bits": 168,
+   "pairs": [
+    [
+     "secp224k1",
+     "xR2t0_fp",
+     "secp256k1",
+     "xR2t0_fp"
+    ]
+   ]
+  },
+  {
+   "hex": "7af69989546103d79329fcc3d74880f33bbe803cb",
+   "digits": 41,
+   "bits": 164,
+   "pairs": [
+    [
+     "c2pnb163v1",
+     "gx",
+     "c2pnb163v3",
+     "xR2t0_pb"
+    ]
+   ]
+  },
+  {
+   "hex": "3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c6",
+   "digits": 41,
+   "bits": 164,
+   "pairs": [
+    [
+     "secp192k1",
+     "xR2t0_fp",
+     "secp224k1",
+     "xR2t0_fp"
+    ],
+    [
+     "secp192k1",
+     "xR2t0_fp",
+     "secp256k1",
+     "xR2t0_fp"
+    ]
+   ]
+  },
+  {
+   "hex": "f69989546103d79329fcc3d74880f33bbe803cb",
+   "digits": 39,
+   "bits": 156,
+   "pairs": [
+    [
+     "c2pnb163v1",
+     "gx",
+     "c2pnb163v2",
+     "xR2t1_pb"
+    ],
+    [
+     "c2pnb163v2",
+     "xR2t1_pb",
+     "c2pnb163v3",
+     "xR2t0_pb"
+    ]
+   ]
+  },
+  {
+   "hex": "8ce563f89a0ed9414f5aa28ad0d96d6795f9c6",
+   "digits": 38,
+   "bits": 152,
+   "pairs": [
+    [
+     "secp160k1",
+     "xR2t0_fp",
+     "secp192k1",
+     "xR2t0_fp"
+    ],
+    [
+     "secp160k1",
+     "xR2t0_fp",
+     "secp224k1",
+     "xR2t0_fp"
+    ],
+    [
+     "secp160k1",
+     "xR2t0_fp",
+     "secp256k1",
+     "xR2t0_fp"
+    ]
+   ]
+  },
+  {
+   "hex": "c0fb15760860def1eef4d696e676875615175",
+   "digits": 37,
+   "bits": 148,
+   "pairs": [
+    [
+     "c2pnb163v1",
+     "seed",
+     "sect113r2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "161ff7528b899b2d0c28607ca52c5b86",
+   "digits": 32,
+   "bits": 128,
+   "pairs": [
+    [
+     "secp128r1",
+     "gx",
+     "secp128r2",
+     "xR4t0_fp"
+    ]
+   ]
+  },
+  {
+   "hex": "10134db223421eb623422888a787968",
+   "digits": 31,
+   "bits": 124,
+   "pairs": [
+    [
+     "sect131r1",
+     "xR2t1_pb",
+     "sect131r2",
+     "xR2t1_pb"
+    ]
+   ]
+  },
+  {
+   "hex": "9487239995a5ee76b55f9c2f098",
+   "digits": 27,
+   "bits": 108,
+   "pairs": [
+    [
+     "secp112r1",
+     "gx",
+     "secp112r2",
+     "xR4t1_fp"
+    ]
+   ]
+  },
+  {
+   "hex": "4a96b5688ef573284664698",
+   "digits": 23,
+   "bits": 92,
+   "pairs": [
+    [
+     "secp160r1",
+     "gx",
+     "secp160r2",
+     "xR2t0_fp"
+    ]
+   ]
+  },
+  {
+   "hex": "14d696e6768756151756f",
+   "digits": 21,
+   "bits": 84,
+   "pairs": [
+    [
+     "sect113r1",
+     "seed",
+     "sect163r1",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "fa4d696e676875615175",
+   "digits": 20,
+   "bits": 80,
+   "pairs": [
+    [
+     "c2onb239v4",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "24d696e6768756151758",
+   "digits": 20,
+   "bits": 80,
+   "pairs": [
+    [
+     "c2tnb191v2",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "9a4d696e676875615175",
+   "digits": 20,
+   "bits": 80,
+   "pairs": [
+    [
+     "c2tnb239v1",
+     "seed",
+     "secp160r2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "4d696e6768756151750",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "c2onb191v4",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2tnb191v3",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "secp128r1",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "94d696e676875615175",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "c2onb191v5",
+     "seed",
+     "c2pnb163v3",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "4d696e6768756151759",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "c2onb191v5",
+     "seed",
+     "sect131r1",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "a4d696e676875615175",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "c2onb239v4",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "c2tnb239v1",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "secp160r2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "4d696e6768756151755",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "c2onb239v4",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "c2tnb191v1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "secp112r2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "f4d696e676875615175",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "c2pnb163v1",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "sect113r2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "44d696e676875615175",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "c2pnb163v2",
+     "seed",
+     "c2tnb191v1",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "4d696e6768756151758",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "c2pnb163v2",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "c2tnb191v2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "4d696e676875615175d",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "c2tnb239v2",
+     "seed",
+     "sect113r2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "14d696e676875615175",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "secp112r2",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "secp160r1",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "secp160r1",
+     "seed",
+     "sect113r1",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "d4d696e676875615175",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "secp128r1",
+     "seed",
+     "sect131r2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "4d696e6768756151751",
+   "digits": 19,
+   "bits": 76,
+   "pairs": [
+    [
+     "secp128r2",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "secp128r2",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "secp160r2",
+     "seed",
+     "sect193r2",
+     "seed"
+    ]
+   ]
+  },
+  {
+   "hex": "4d696e676875615175",
+   "digits": 18,
+   "bits": 72,
+   "pairs": [
+    [
+     "c2onb191v4",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2onb191v5",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2tnb191v1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2tnb191v2",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2onb239v4",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2pnb163v1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2tnb239v1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2pnb163v2",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2pnb163v3",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2onb191v4",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2tnb191v1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2tnb191v2",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2onb239v4",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2tnb191v3",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2pnb163v1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2tnb239v1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2pnb163v2",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2onb191v5",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "c2tnb191v2",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "c2tnb191v3",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "c2pnb163v1",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "c2pnb163v2",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "c2pnb163v3",
+     "seed"
+    ],
+    [
+     "c2onb239v4",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "c2tnb191v1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "c2tnb191v2",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "c2tnb191v3",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "c2tnb239v1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "c2pnb163v2",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "c2pnb163v3",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v1",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "c2tnb191v3",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "c2tnb239v1",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "c2pnb163v3",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v2",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "c2tnb191v1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "c2tnb191v2",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "c2tnb191v3",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "c2tnb239v1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2pnb163v3",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "c2tnb191v2",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "c2tnb191v3",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "c2tnb239v1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v1",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "c2tnb191v3",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "c2tnb239v1",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v2",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "c2tnb239v1",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2tnb191v3",
+     "seed",
+     "c2tnb239v2",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "c2tnb239v3",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v2",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "c2tnb359v1",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2tnb239v3",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "secp112r1",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "c2tnb359v1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "secp112r2",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "secp112r1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "secp128r1",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "secp112r2",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "secp128r1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "secp128r1",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "secp128r1",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "secp128r1",
+     "seed",
+     "secp128r2",
+     "seed"
+    ],
+    [
+     "secp128r1",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "secp128r1",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "secp128r1",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "secp128r1",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "secp128r1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "secp128r2",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "secp128r2",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "secp128r2",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "secp128r2",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "secp128r2",
+     "seed",
+     "secp160r1",
+     "seed"
+    ],
+    [
+     "secp128r2",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "secp128r2",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "secp160r1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "secp160r1",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "secp160r1",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "secp160r1",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "secp160r1",
+     "seed",
+     "secp160r2",
+     "seed"
+    ],
+    [
+     "secp160r1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "secp160r2",
+     "seed",
+     "sect113r1",
+     "seed"
+    ],
+    [
+     "secp160r2",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "secp160r2",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "secp160r2",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "secp160r2",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "secp160r2",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "sect113r1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "sect113r1",
+     "seed",
+     "sect113r2",
+     "seed"
+    ],
+    [
+     "sect113r1",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "sect113r1",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "sect113r1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "sect113r2",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "sect113r2",
+     "seed",
+     "sect131r1",
+     "seed"
+    ],
+    [
+     "sect113r2",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "sect113r2",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "sect113r2",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "sect131r1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "sect131r1",
+     "seed",
+     "sect131r2",
+     "seed"
+    ],
+    [
+     "sect131r1",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "sect131r1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "sect131r2",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "sect131r2",
+     "seed",
+     "sect163r1",
+     "seed"
+    ],
+    [
+     "sect131r2",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "sect163r1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ],
+    [
+     "sect163r1",
+     "seed",
+     "sect193r1",
+     "seed"
+    ],
+    [
+     "sect193r1",
+     "seed",
+     "sect193r2",
+     "seed"
+    ]
+   ]
+  }
+ ],
+ "search_bits": 26.766840858902246,
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0
+ },
+ "wall_time_s": 9.6
+}

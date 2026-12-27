@@ -1,0 +1,104 @@
+# phases/p5/tierA/preregistration.yaml — GOST Tier-A corroboration search (builder key gost3)
+# Written 2026-12-26 BEFORE any search is run (CLAUDE.md rules 2, 8, 9; PROPOSAL §2).
+# The SHA-256 of this file as frozen before the first run is recorded in research/gost3.md §0
+# and in results.json["preregistration_sha256"]. Nothing below is edited after the runs; anything
+# learned afterwards goes in results.json / README.md / research/gost3.md and is tagged exploratory.
+#
+# Goal: the CryptoPro-C field prime is Tier B (p5-gost-cryptopro-c-prime-procedure-a-repro: Procedure A',
+# x0 = 3, c = 0x123; one target, rule 5). Tier A under the lead ruling needs a SECOND, independent
+# GOST-2001/2012 constant carrying the same or a related generator signature. This file registers every
+# hypothesis tried for that, with its search cost, before it is run.
+
+version: 1
+date: 2026-12-26
+phase: 5
+key: gost3
+depends_on:
+  - phases/p5/ (chain_recover.py, controls.py, gens/core/gost.py — unchanged since commit 8f0a762; controls_B 100/100, controls_C 0/1000)
+  - phases/p5/siblings/ (sweep_core.c + sweep.py harness, 31 stream classes bit-exact vs gens/: test_sweep.py 256 checks)
+
+# ---------------------------------------------------------------- sources (all parsed by script; hashes pinned)
+sources:
+  seeds_paper:
+    citation: "E. K. Alekseev, V. D. Nikolaev, S. V. Smyshlyaev, 'On the security properties of Russian standardized elliptic curves', Mat. Vopr. Kriptogr. 9:3 (2018) 5-32, DOI 10.4213/mvk260, Appendix C 'Curve generation' (pp. 26-27)"
+    url: "https://www.mathnet.ru/php/getFT.phtml?jrnid=mvk&paperid=260&what=fullt&option_lang=rus"
+    sha256: "db09c78f3b18316f853be1bdb5308763b3cb8e778cb561f2d63b1ee05c0859cd"
+    bytes: 190716
+    fetched: 2026-12-26
+    parser: "phases/p5/tierA/parse_seeds.py (pdftotext -layout; python3 -I) -> seeds.json"
+    verification_before_search: "H512(seed) computed with gostcrypto 1.2.5 (PyPI wheel sha256 5cfc8b4c…2001; its own Streebog test vectors 18/18) equals the paper's printed H512 for both sets; d_256A = last-32-bytes(H512) mod p and d_512C = H512 mod p equal the RFC 7836 App. A.2 d values parsed from the fetched RFC (sha256 f92f3197…7731). The paper's delta equals RFC d. Seeds are therefore [FP] with a bit-exact seed -> d relation."
+  tc26_r_1323565_1_024_2019:
+    note: "R 1323565.1.024-2019 (mirror https://files.stroyinf.ru/Data2/1/4293730/4293730019.pdf, sha256 4a448a1b…d0d6, 16 pp., scanned with a noisy OCR layer) holds only the DER parameter dumps (Annexes A, B) and NO seeds; not used for any value."
+  params: "phases/p5/tierA/params.json (build_params.py: gost_ec_params.json [RFC 4357 §11.4 / RFC 7836 App. A] + gost-engine gost_params.c [sha256 e7d84687…accf] + std-curves gost/curves.json [sha256 3f5d3ccd…c8c3]); every value used below is present and equal in >= 2 sources (column cross_checked); the 2012-512 Test set rests on gost-engine + std-curves (no primary reachable, as in research/gost.md)"
+  rfc4357_triples: "phases/p5/siblings/rfc4357_triples.json (for the continuation stage's T1 targets)"
+
+# ---------------------------------------------------------------- targets
+# capacity = bit length (uniform prior); best tier from capacity alone (PROPOSAL §2 rule 1).
+# NEW targets (not in gost2's run): T5. The 22 gost2 targets (T1 pairs/streams/d, T4 b) are re-used ONLY in
+# the continuation stage G' below, because that stage is new for them.
+targets:
+  T5_new:
+    - {id: seed_256A, what: "96-byte generation seed of id-tc26-gost-3410-2012-256-paramSetA", bits: 768, best_tier: A, era: "CryptoPro / TC26, curves published R 50.1.114-2016 (generated <= 2016; the curve-generation era is 2012-2016)"}
+    - {id: seed_512C, what: "96-byte generation seed of id-tc26-gost-3410-2012-512-paramSetC", bits: 768, best_tier: A, era: "as seed_256A"}
+    - {id: p_512test, what: "field prime of id-tc26-gost-3410-2012-512-paramSetTest (GOST R 34.10-2012 Annex A test example), big-endian, word-padded to 64 bytes", bits: 511, best_tier: A, era: "TC26 / CryptoPro 2011-2012"}
+    - {id: b_512test, what: "b of the 2012-512 Test set (a = 7), word-padded to 64 bytes", bits: 509, best_tier: A, era: "as p_512test"}
+    - {id: x_512test, what: "base-point x of the 2012-512 Test set (random-looking, NOT a small iterated abscissa), word-padded", bits: 510, best_tier: A, era: "as p_512test"}
+    not_targets: "y (derived from x), q (curve order, derived), a = 7, cofactor; the H512 outputs (hash outputs of the seeds)."
+  T_cont:  # the continuation stage runs against T5_new + the 22 gost2 real targets (pair_*, stream14, stream_x0, stream_c, d_*, b_*)
+    count: 27
+  H2a_chain_targets:  # every PRIME among {p, q, b, x, y} of the 11 sets that the chain test has not already been applied to
+    note: "pre-run primality (PARI isprime): all b, x, y values are composite; all p were surveyed by phases/p5/survey.py; so the list is exactly the 9 distinct curve orders q. A curve order is determined by the curve, not drawn from a generator: tagged implausible, run because it is cheap, counted in search_bits."
+    values: [q_test2001, q_cpA, q_cpB, q_cpC, q_512A, q_512B, q_2012_256A, q_512C, q_512test]
+    widths: [16, 32]
+
+# ---------------------------------------------------------------- hypotheses
+hypotheses:
+  H1a_seed_to_d:
+    kind: regression
+    what: "d = Streebog-512(seed) [last 32 bytes for the 256-bit set] mod p, with an independent Streebog (gostcrypto) — already verified before search (sources.seeds_paper.verification_before_search). search_bits 0."
+  H1b_seed_fingerprint:
+    kind: hypothesis
+    what: "the two 768-bit seeds (and p/b/x of the 2012-512 Test set) are runs of consecutive outputs of a catalogued stream class"
+    stages: [S, D, F, F_byte_lattice, F_gost_anyc]
+    generators: "exactly the gost2 catalogue (phases/p5/siblings/preregistration.yaml 'generators'): 28 S classes, 25 D streams, 20 F classes in C + drand48 byte lattice + GOST 16/32-bit LCG with any increment (algebraic)"
+    era_tags: "for the 2012-2016 seeds: MT19937/CPython/glibc/rand48/MSVC rand plausible; Delphi/Borland/VAX/RANDU/Borosh/PARI-2.3 implausible-but-cheap (tagged); GOST LCGs plausible if CryptoPro re-used its 34.10-94 tooling (the hypothesis of interest)"
+    reporting_threshold: "64 target bits beyond what the hypothesis consumes (as gost2); a hit is extended over the rest of the target"
+    search_bits:
+      S: "log2(28) + 16 + 16 + log2(windows over the 5 T5 targets, all layouts/offsets) — computed by the C summary; expected ~ 4.8 + 32 + ~11 = ~48"
+      D: "log2(25) + 24 + log2(windows) ~ 4.6 + 24 + ~11 = ~40"
+      F: "state bits (48 for rand48 rows, 32 otherwise) + log2(tests over the 5 targets) ~ 48 + ~14 = ~62 / ~46"
+      F_byte_lattice: "48 + log2(byte-aligned starts x 2 orders) ~ 48 + ~9.5"
+      F_gost_anyc: "32 + log2(word-sequence starts) ~ 32 + ~10 (c is algebraic; x0 free)"
+    controls: "per stage, through the identical code path: planted >= 100 (random class/seed/position/layout; stage F: 100 per class) must be recovered at the threshold >= 99%; 1000 random strings of the same shape must give 0 hits"
+  H2a_chain_recovery:
+    kind: hypothesis
+    what: "a prime among the GOST parameters that is not a field prime carries a GOST R 34.10-94 Procedure A (16-bit) / A' (32-bit) chain (p-1 has a floor(t/2)-bit prime factor recursively down to 0x8003 / 0x8000000B); if so, recover (x0, c) algebraically (phases/p5/chain_recover.py, unchanged)"
+    targets: H2a_chain_targets (9 q's x 2 widths = 18 tests)
+    factor_cap_s: 120
+    search_bits: "log2(18) = 4.2 for this family; the pipeline-wide chain-test count becomes 14 (gost) + 18 = 32 pairs -> 5.0 bits shared with p5-gost-cryptopro-c-prime-procedure-a-repro"
+    tags: [implausible]
+    controls: "method: phases/p5/results/controls_A.json (8/8 published RFC 4357 seeds), controls_B.json (100/100 planted), controls_C.json (0/1000 random 256-bit primes) — same code (chain_recover.py unchanged since 8f0a762, verified by git log); plus a fresh smoke re-run here (>= 5 planted, >= 50 null) to show the pipeline is live. Undecided (factoring timeout) is reported as undecided, never as a hit."
+  H2b_same_stream_continuation:
+    kind: hypothesis
+    what: "THE corroborating hypothesis: some other GOST constant is a window of the very LCG stream that produced the CryptoPro-C prime — the 32-bit GOST LCG y <- 97781173 y + 0x123 mod 2^32 run from x0 = 3 (positions 0 .. 2^24+64 cover the 14 words consumed by Procedure A' and 2^24 words after the final state y14 = the state a tool would continue from), and the same LCG run BACKWARDS from x0 = 3 (2^24 earlier states; implemented as the forward run from x_{-2^24} = 0x47000003, verified by a forward check, through the unchanged stage-S code); plus the 16-bit Procedure A variant (19381, 0x123) from x0 = 3 over its full 2^16 cycle"
+    targets: "all 27 (T5_new + the 22 gost2 targets)"
+    layouts: "every byte offset, field width = word size, both endiannesses, both word orders (the stage-S window machinery)"
+    reporting_threshold: 64 bits (2 x 32-bit words / 4 x 16-bit words), then extended
+    search_bits: "log2(2 x (2^24+64) + 2^16) + log2(windows over the 27 targets) ~ 25 + ~13 = ~38"
+    era: "CryptoPro 2001-2006 for the 2001 sets; the seeds / 2012 sets would require CryptoPro to have kept the same tool and state 6-10 years later (plausible for a tool, implausible for a state: tagged implausible for the 2012-era targets)"
+    controls: "planted: 100 windows cut from the actual three continuation streams at random positions < 2^24 (16-bit: < 2^16) in random layouts, recovered through the identical S run (>= 99); null: 1000 random 8-byte windows -> 0 hits"
+  H2c_small_seed_gost:
+    kind: hypothesis
+    what: "T5 targets as the GOST LCG output stream with small seeds: x0 <= 2^16, c in {0x123, 1, 0}, positions < 2^16 (stage S classes gost16_c0x123, gost32_c0x123, gost32_c1, gost32_c0) and, with x0 and c BOTH free (any state, any increment), the algebraic any-c test on >= 4 consecutive full words at every offset (F_gost_anyc) — this subsumes x0, c <= 2^16 for in-order full-word layouts"
+    search_bits: "included in H1b's S and F_gost_anyc counts (same run)"
+    controls: "as H1b"
+  H3_params_crosscheck:
+    kind: provenance
+    what: "every parameter used is parsed by script and equal in >= 2 independent sources (params.json cross_checked); generator-on-curve check per set"
+
+# ---------------------------------------------------------------- what counts as corroboration (fixed now)
+decision_rule:
+  tier_A_if: "a T5 target or any gost2 target is explained at margin >= 16 by the SAME procedure with no new free parameters (H2b hit, or an H2a chain with (x0, c) recovered), AND the result survives its planted/null controls. Then the CryptoPro-C row is lifted to A (rule-5 cap removed: second target)."
+  otherwise: "negative rows with margins; the CryptoPro-C result stays Tier B; the seeds become controlled negatives of capacity 768 (best reachable tier A, not reached)."
+  not_allowed: "anything formed after looking at hits (exploratory, capped at C, counted in search_bits)"
+compute: "<= 2 processes; C stages S/F in one process each, Python chain/lattice stages in the other"

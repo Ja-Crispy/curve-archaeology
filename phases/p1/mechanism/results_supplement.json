@@ -1,0 +1,458 @@
+{
+ "preregistration_supplement_sha256": "06fa136d32780ace8cb1689e40450cc241ea1197a5190d5993818e956a68555d",
+ "preregistration_sha256": "17095d32f18249cc1843c0a20790b1b89e4c5eb124c40081ef87d0f77c0a85ec",
+ "generated_utc": "2026-12-25T06:00:21Z",
+ "mechanisms": {
+  "M3e-lidia-eco-abort": {
+   "hypotheses": [
+    {
+     "L_avail": 101,
+     "k_two_power": 1,
+     "cap": 9000000,
+     "prime_vector": "000100001000000000010",
+     "contingency": {
+      "published_kept": 1,
+      "published_rejected": 9,
+      "skipped_kept": 2,
+      "skipped_rejected": 9,
+      "agree": 10,
+      "of": 21
+     },
+     "binary_vector": "0000"
+    },
+    {
+     "L_avail": 101,
+     "k_two_power": 2,
+     "cap": 9000000,
+     "prime_vector": "000100001000000100010",
+     "contingency": {
+      "published_kept": 1,
+      "published_rejected": 9,
+      "skipped_kept": 3,
+      "skipped_rejected": 8,
+      "agree": 9,
+      "of": 21
+     },
+     "binary_vector": "0000"
+    },
+    {
+     "L_avail": 101,
+     "k_two_power": 3,
+     "cap": 9000000,
+     "prime_vector": "000100001100000100010",
+     "contingency": {
+      "published_kept": 1,
+      "published_rejected": 9,
+      "skipped_kept": 4,
+      "skipped_rejected": 7,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0000"
+    },
+    {
+     "L_avail": 101,
+     "k_two_power": 4,
+     "cap": 9000000,
+     "prime_vector": "000100001101000100010",
+     "contingency": {
+      "published_kept": 1,
+      "published_rejected": 9,
+      "skipped_kept": 5,
+      "skipped_rejected": 6,
+      "agree": 7,
+      "of": 21
+     },
+     "binary_vector": "0000"
+    },
+    {
+     "L_avail": 151,
+     "k_two_power": 1,
+     "cap": 9000000,
+     "prime_vector": "001101101111111111111",
+     "contingency": {
+      "published_kept": 7,
+      "published_rejected": 3,
+      "skipped_kept": 10,
+      "skipped_rejected": 1,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0001"
+    },
+    {
+     "L_avail": 151,
+     "k_two_power": 2,
+     "cap": 9000000,
+     "prime_vector": "001101101111111111111",
+     "contingency": {
+      "published_kept": 7,
+      "published_rejected": 3,
+      "skipped_kept": 10,
+      "skipped_rejected": 1,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0011"
+    },
+    {
+     "L_avail": 151,
+     "k_two_power": 3,
+     "cap": 9000000,
+     "prime_vector": "101101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 10,
+      "skipped_rejected": 1,
+      "agree": 9,
+      "of": 21
+     },
+     "binary_vector": "0011"
+    },
+    {
+     "L_avail": 151,
+     "k_two_power": 4,
+     "cap": 9000000,
+     "prime_vector": "101101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 10,
+      "skipped_rejected": 1,
+      "agree": 9,
+      "of": 21
+     },
+     "binary_vector": "0011"
+    },
+    {
+     "L_avail": 197,
+     "k_two_power": 1,
+     "cap": 9000000,
+     "prime_vector": "111101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0011"
+    },
+    {
+     "L_avail": 197,
+     "k_two_power": 2,
+     "cap": 9000000,
+     "prime_vector": "111101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0011"
+    },
+    {
+     "L_avail": 197,
+     "k_two_power": 3,
+     "cap": 9000000,
+     "prime_vector": "111101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0011"
+    },
+    {
+     "L_avail": 197,
+     "k_two_power": 4,
+     "cap": 9000000,
+     "prime_vector": "111101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0011"
+    },
+    {
+     "L_avail": 251,
+     "k_two_power": 1,
+     "cap": 9000000,
+     "prime_vector": "111101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0111"
+    },
+    {
+     "L_avail": 251,
+     "k_two_power": 2,
+     "cap": 9000000,
+     "prime_vector": "111101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0111"
+    },
+    {
+     "L_avail": 251,
+     "k_two_power": 3,
+     "cap": 9000000,
+     "prime_vector": "111101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0111"
+    },
+    {
+     "L_avail": 251,
+     "k_two_power": 4,
+     "cap": 9000000,
+     "prime_vector": "111101101111111111111",
+     "contingency": {
+      "published_kept": 8,
+      "published_rejected": 2,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 8,
+      "of": 21
+     },
+     "binary_vector": "0111"
+    },
+    {
+     "L_avail": 293,
+     "k_two_power": 1,
+     "cap": 9000000,
+     "prime_vector": "111111101111111111111",
+     "contingency": {
+      "published_kept": 9,
+      "published_rejected": 1,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 9,
+      "of": 21
+     },
+     "binary_vector": "0111"
+    },
+    {
+     "L_avail": 293,
+     "k_two_power": 2,
+     "cap": 9000000,
+     "prime_vector": "111111101111111111111",
+     "contingency": {
+      "published_kept": 9,
+      "published_rejected": 1,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 9,
+      "of": 21
+     },
+     "binary_vector": "0111"
+    },
+    {
+     "L_avail": 293,
+     "k_two_power": 3,
+     "cap": 9000000,
+     "prime_vector": "111111101111111111111",
+     "contingency": {
+      "published_kept": 9,
+      "published_rejected": 1,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 9,
+      "of": 21
+     },
+     "binary_vector": "0111"
+    },
+    {
+     "L_avail": 293,
+     "k_two_power": 4,
+     "cap": 9000000,
+     "prime_vector": "111111101111111111111",
+     "contingency": {
+      "published_kept": 9,
+      "published_rejected": 1,
+      "skipped_kept": 11,
+      "skipped_rejected": 0,
+      "agree": 9,
+      "of": 21
+     },
+     "binary_vector": "0111"
+    }
+   ],
+   "per_candidate": {
+    "prime": {
+     "prime239:36": {
+      "ok": true,
+      "last_ell": 107,
+      "log2_num": 22.23
+     },
+     "prime239:1562": {
+      "ok": true,
+      "last_ell": 101,
+      "log2_num": 16.75
+     },
+     "prime239:2185": {
+      "ok": true,
+      "last_ell": 149,
+      "log2_num": 20.34
+     },
+     "prime239:2320": {
+      "ok": true,
+      "last_ell": 127,
+      "log2_num": 20.08
+     },
+     "prime239:2491": {
+      "ok": true,
+      "last_ell": 109,
+      "log2_num": 19.17
+     },
+     "prime239:2682": {
+      "ok": true,
+      "last_ell": 127,
+      "log2_num": 19.91
+     },
+     "prime239:2863": {
+      "ok": true,
+      "last_ell": 113,
+      "log2_num": 18.49
+     },
+     "prime239:3048": {
+      "ok": true,
+      "last_ell": 131,
+      "log2_num": 21.92
+     },
+     "prime192:139": {
+      "ok": true,
+      "last_ell": 107,
+      "log2_num": 21.34
+     },
+     "prime192:2198": {
+      "ok": true,
+      "last_ell": 109,
+      "log2_num": 22.66
+     },
+     "prime192:5228": {
+      "ok": true,
+      "last_ell": 137,
+      "log2_num": 22.66
+     },
+     "prime192:5405": {
+      "ok": true,
+      "last_ell": 109,
+      "log2_num": 23.08
+     },
+     "prime192:6013": {
+      "ok": true,
+      "last_ell": 83,
+      "log2_num": 22.34
+     },
+     "P-521:1136": {
+      "ok": false,
+      "last_ell": null,
+      "log2_num": null
+     },
+     "P-256:876": {
+      "ok": true,
+      "last_ell": 137,
+      "log2_num": 21.25
+     },
+     "P-256:1842": {
+      "ok": true,
+      "last_ell": 151,
+      "log2_num": 23.08
+     },
+     "P-384:2688": {
+      "ok": true,
+      "last_ell": 277,
+      "log2_num": 21.75
+     },
+     "P-224:777": {
+      "ok": true,
+      "last_ell": 97,
+      "log2_num": 23.08
+     },
+     "P-224:1485": {
+      "ok": true,
+      "last_ell": 139,
+      "log2_num": 18.51
+     },
+     "P-224:5736": {
+      "ok": true,
+      "last_ell": 173,
+      "log2_num": 22.92
+     },
+     "P-224:7026": {
+      "ok": true,
+      "last_ell": 163,
+      "log2_num": 17.75
+     }
+    },
+    "binary": {
+     "B-233": {
+      "ok": true,
+      "last_ell": 109,
+      "log2_num": 18.92
+     },
+     "B-283": {
+      "ok": true,
+      "last_ell": 167,
+      "log2_num": 16.34
+     },
+     "B-409": {
+      "ok": true,
+      "last_ell": 227,
+      "log2_num": 15.17
+     },
+     "B-571": {
+      "ok": false,
+      "last_ell": null,
+      "log2_num": null
+     }
+    }
+   },
+   "hits_21": 0,
+   "best_agreement": 10,
+   "all_kept_count": 0,
+   "controls": {
+    "null_trials": 1000,
+    "null_hits_21": 0
+   },
+   "verdict": "no parameter choice reproduces the labels; 0/20 parameter choices keep all 21 (the rule never fails a candidate)"
+  },
+  "M2c-null-control-completion": {
+   "null_trials": 1000,
+   "null_hits_21": 2,
+   "null_hits_25": 0,
+   "expected_null_hits_25": 0.14,
+   "hypotheses": 4808
+  }
+ },
+ "wall_s": 71.5
+}

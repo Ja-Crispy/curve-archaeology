@@ -1,0 +1,646 @@
+{
+ "rows": [
+  {
+   "target": "q_test2001",
+   "bits": 256,
+   "width": 32,
+   "chain": null,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     1,
+     2
+    ],
+    [
+     "0x3",
+     1,
+     2
+    ],
+    [
+     "0x7",
+     1,
+     3
+    ],
+    [
+     "0xa3",
+     1,
+     8
+    ],
+    [
+     "0xe5",
+     1,
+     8
+    ],
+    [
+     "0x1baada175cda5ad",
+     1,
+     57
+    ],
+    [
+     "0x318274346ab5a3b5574a12083d62b4eb310522d6f6087",
+     1,
+     178
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 1.6
+  },
+  {
+   "target": "q_test2001",
+   "bits": 256,
+   "width": 16,
+   "chain": null,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     1,
+     2
+    ],
+    [
+     "0x3",
+     1,
+     2
+    ],
+    [
+     "0x7",
+     1,
+     3
+    ],
+    [
+     "0xa3",
+     1,
+     8
+    ],
+    [
+     "0xe5",
+     1,
+     8
+    ],
+    [
+     "0x1baada175cda5ad",
+     1,
+     57
+    ],
+    [
+     "0x318274346ab5a3b5574a12083d62b4eb310522d6f6087",
+     1,
+     178
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 1.0
+  },
+  {
+   "target": "q_cpA",
+   "bits": 256,
+   "width": 32,
+   "chain": null,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     1,
+     2
+    ],
+    [
+     "0x3",
+     1,
+     2
+    ],
+    [
+     "0x7",
+     1,
+     3
+    ],
+    [
+     "0x11",
+     1,
+     5
+    ],
+    [
+     "0x25",
+     1,
+     6
+    ],
+    [
+     "0x7f",
+     1,
+     7
+    ],
+    [
+     "0x1da95",
+     1,
+     17
+    ],
+    [
+     "0x14d5ce217",
+     1,
+     33
+    ],
+    [
+     "0x2124870741dadb3093ea3747085493f1e0d4be7ba1b1425",
+     1,
+     186
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 0.1
+  },
+  {
+   "target": "q_cpA",
+   "bits": 256,
+   "width": 16,
+   "chain": null,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     1,
+     2
+    ],
+    [
+     "0x3",
+     1,
+     2
+    ],
+    [
+     "0x7",
+     1,
+     3
+    ],
+    [
+     "0x11",
+     1,
+     5
+    ],
+    [
+     "0x25",
+     1,
+     6
+    ],
+    [
+     "0x7f",
+     1,
+     7
+    ],
+    [
+     "0x1da95",
+     1,
+     17
+    ],
+    [
+     "0x14d5ce217",
+     1,
+     33
+    ],
+    [
+     "0x2124870741dadb3093ea3747085493f1e0d4be7ba1b1425",
+     1,
+     186
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 0.1
+  },
+  {
+   "target": "q_cpB",
+   "bits": 256,
+   "width": 32,
+   "chain": null,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     1,
+     2
+    ],
+    [
+     "0x290ed7fe8767c7eb5",
+     1,
+     66
+    ],
+    [
+     "0x18f0ba055a2b64e61c5c38527b065ce594317c9f25e30f0b",
+     1,
+     189
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 10.6
+  },
+  {
+   "target": "q_cpB",
+   "bits": 256,
+   "width": 16,
+   "chain": null,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     1,
+     2
+    ],
+    [
+     "0x290ed7fe8767c7eb5",
+     1,
+     66
+    ],
+    [
+     "0x18f0ba055a2b64e61c5c38527b065ce594317c9f25e30f0b",
+     1,
+     189
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 8.6
+  },
+  {
+   "target": "q_cpC",
+   "bits": 256,
+   "width": 32,
+   "chain": null,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     3,
+     2
+    ],
+    [
+     "0x3",
+     2,
+     2
+    ],
+    [
+     "0x5",
+     2,
+     3
+    ],
+    [
+     "0x2f",
+     1,
+     6
+    ],
+    [
+     "0x3039f5fc41",
+     1,
+     38
+    ],
+    [
+     "0xd5b32f572fb6f017",
+     1,
+     64
+    ],
+    [
+     "0x2fe9b5eb28040884185d506e80b7451fe4f",
+     1,
+     138
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 4.7
+  },
+  {
+   "target": "q_cpC",
+   "bits": 256,
+   "width": 16,
+   "chain": null,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     3,
+     2
+    ],
+    [
+     "0x3",
+     2,
+     2
+    ],
+    [
+     "0x5",
+     2,
+     3
+    ],
+    [
+     "0x2f",
+     1,
+     6
+    ],
+    [
+     "0x3039f5fc41",
+     1,
+     38
+    ],
+    [
+     "0xd5b32f572fb6f017",
+     1,
+     64
+    ],
+    [
+     "0x2fe9b5eb28040884185d506e80b7451fe4f",
+     1,
+     138
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 6.0
+  },
+  {
+   "target": "q_512A",
+   "bits": 512,
+   "width": 32,
+   "chain": null,
+   "note": "level 0: no 256-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     2,
+     2
+    ],
+    [
+     "0x13",
+     1,
+     5
+    ],
+    [
+     "0x29",
+     1,
+     6
+    ],
+    [
+     "0x101",
+     1,
+     9
+    ],
+    [
+     "0x974a1",
+     1,
+     20
+    ],
+    [
+     "0x35a01f3",
+     1,
+     26
+    ],
+    [
+     "0xa646a6952fcbd9eee7",
+     1,
+     72
+    ],
+    [
+     "0x1048e37ef251a75d7c3b958509855f32f5b9d43ff8713cd3231396919d2977669a4560a80aa943f89b85c4e6e56bb2b",
+     1,
+     377
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 53.6
+  },
+  {
+   "target": "q_512A",
+   "bits": 512,
+   "width": 16,
+   "chain": null,
+   "note": "level 0: no 256-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     2,
+     2
+    ],
+    [
+     "0x13",
+     1,
+     5
+    ],
+    [
+     "0x29",
+     1,
+     6
+    ],
+    [
+     "0x101",
+     1,
+     9
+    ],
+    [
+     "0x974a1",
+     1,
+     20
+    ],
+    [
+     "0x35a01f3",
+     1,
+     26
+    ],
+    [
+     "0xa646a6952fcbd9eee7",
+     1,
+     72
+    ],
+    [
+     "0x1048e37ef251a75d7c3b958509855f32f5b9d43ff8713cd3231396919d2977669a4560a80aa943f89b85c4e6e56bb2b",
+     1,
+     377
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 42.5
+  },
+  {
+   "target": "q_512B",
+   "bits": 512,
+   "width": 32,
+   "chain": null,
+   "note": "level 0: no 256-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     2,
+     2
+    ],
+    [
+     "0x3",
+     1,
+     2
+    ],
+    [
+     "0x955",
+     1,
+     12
+    ],
+    [
+     "0x1249cbc7471df7ed6d0d099bc59032dd3ec23dcb598c574c42b93d790d77568c6af66161c8d5b18726aec50671a259f025a98ba2fefacef7376e0a4341291",
+     1,
+     497
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 0.2
+  },
+  {
+   "target": "q_512B",
+   "bits": 512,
+   "width": 16,
+   "chain": null,
+   "note": "level 0: no 256-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     2,
+     2
+    ],
+    [
+     "0x3",
+     1,
+     2
+    ],
+    [
+     "0x955",
+     1,
+     12
+    ],
+    [
+     "0x1249cbc7471df7ed6d0d099bc59032dd3ec23dcb598c574c42b93d790d77568c6af66161c8d5b18726aec50671a259f025a98ba2fefacef7376e0a4341291",
+     1,
+     497
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 0.2
+  },
+  {
+   "target": "q_2012_256A",
+   "bits": 255,
+   "width": 32,
+   "chain": null,
+   "note": "level 0: no 127-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     1,
+     2
+    ],
+    [
+     "0x63d",
+     1,
+     11
+    ],
+    [
+     "0x5212ea5c0334bd2798200f638bf14099f7c9e34e1bde873e0ab03f440752f",
+     1,
+     243
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 0.0
+  },
+  {
+   "target": "q_2012_256A",
+   "bits": 255,
+   "width": 16,
+   "chain": null,
+   "note": "level 0: no 127-bit prime factor of p_0 - 1",
+   "q_minus_1_factor_bits": [
+    [
+     "0x2",
+     1,
+     2
+    ],
+    [
+     "0x63d",
+     1,
+     11
+    ],
+    [
+     "0x5212ea5c0334bd2798200f638bf14099f7c9e34e1bde873e0ab03f440752f",
+     1,
+     243
+    ]
+   ],
+   "recovered": null,
+   "wall_s": 0.0
+  },
+  {
+   "target": "q_512C",
+   "bits": 510,
+   "width": 32,
+   "chain": null,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+   "q_minus_1_factor_bits": null,
+   "recovered": null,
+   "wall_s": 120.0
+  },
+  {
+   "target": "q_512C",
+   "bits": 510,
+   "width": 16,
+   "chain": null,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+   "q_minus_1_factor_bits": null,
+   "recovered": null,
+   "wall_s": 120.0
+  },
+  {
+   "target": "q_512test",
+   "bits": 511,
+   "width": 32,
+   "chain": null,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+   "q_minus_1_factor_bits": null,
+   "recovered": null,
+   "wall_s": 120.0
+  },
+  {
+   "target": "q_512test",
+   "bits": 511,
+   "width": 16,
+   "chain": null,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)",
+   "q_minus_1_factor_bits": null,
+   "recovered": null,
+   "wall_s": 120.0
+  }
+ ],
+ "factor_cap_s": 120,
+ "tests": 18,
+ "search_bits": 4.169925001442312,
+ "smoke_controls": {
+  "planted_trials": 5,
+  "planted_recovered": 5,
+  "null_trials": 50,
+  "null_hits": 0,
+  "null_undecided": 14,
+  "planted": [
+   {
+    "x0": 4193411548,
+    "c": 687513638,
+    "pass": true
+   },
+   {
+    "x0": 2794165203,
+    "c": 3029888597,
+    "pass": true
+   },
+   {
+    "x0": 3655643969,
+    "c": 3341293266,
+    "pass": true
+   },
+   {
+    "x0": 3461549781,
+    "c": 471512833,
+    "pass": true
+   },
+   {
+    "x0": 1848359834,
+    "c": 1287053883,
+    "pass": true
+   }
+  ]
+ },
+ "full_controls": "phases/p5/results/controls_A.json (8/8), controls_B.json (100/100), controls_C.json (0/1000) \u2014 identical code path"
+}

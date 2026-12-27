@@ -1,0 +1,6 @@
+{"stage":"RS","gen":"mt19937_1999","tag":"FP","seed":6842,"position":4563,"target":"plantedS_59","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"mt19937_1999","tag":"FP","seed":37544,"position":33136,"target":"plantedS_9","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"mt19937_1999","tag":"FP","seed":38911,"position":36843,"target":"plantedS_22","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"mt19937_1999","tag":"FP","seed":41327,"position":7527,"target":"plantedS_65","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"mt19937_1999","tag":"FP","seed":62490,"position":25308,"target":"plantedS_99","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

@@ -1,0 +1,4 @@
+{"stage":"RS","gen":"mrand48_long64","tag":"FP","seed":44480,"position":17198,"target":"plantedS_79","off":0,"f":8,"e":1,"rev":0,"matched_fields":1,"match_bits":64}
+{"stage":"RS","gen":"mrand48_long64","tag":"FP","seed":47332,"position":4557,"target":"plantedS_79","off":0,"f":8,"e":1,"rev":0,"matched_fields":1,"match_bits":64}
+{"stage":"RS","gen":"mrand48_long64","tag":"FP","seed":62274,"position":6243,"target":"plantedS_32","off":0,"f":8,"e":1,"rev":0,"matched_fields":1,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

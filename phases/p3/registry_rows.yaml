@@ -1,0 +1,325 @@
+# phases/p3/registry_rows.yaml — rows for registry/hypotheses.yaml (lead merges; this agent did not edit registry/).
+# Produced 2026-12-26 by the Phase 3 SECG sub-phase (research/secg.md, phases/p3/README.md). Commit hash: fill at merge.
+# Pre-registration: phases/p3/preregistration.yaml, sha256 aede3537c7cc6ae8007961ddcbf59d638445d7832a3bf77b92cc0603a9e580e7.
+# Also for registry/prior_art.yaml:
+#   secg-generator-writeup-2026: status claimed-positive-unverified -> reproduced (count: 25 of the 57 distinct SEC 2 / X9.62
+#     curves available here are structured — short stored value or reused string; the write-up's own list is unreachable, so
+#     the per-curve list is this census's, research/secg.md §1–2); RC2/MD2 part untouched.
+#   k163-halfpoint-observation: -> reproduced (x(G/2) of sect163k1 = 23e21d6019e1211f6bd47ec180256e97, 126 bits).
+# Also for registry/budget.yaml (new targets): secg-stored-strings (capacity = bits of each string, 116–240; spent: the
+#   stage-R rows below, log2-sum ≈ 64.1 per target), sect113r1-G / sect113r2-G (capacity 112/113; spent 23.9).
+
+- id: p3-secg-x962-census
+  kind: hypothesis
+  phase: 3
+  supersedes: p3-k1-family-halfpoint-core
+  target: [secp112r1-G, secp112r2-G, secp128r1-G, secp128r2-G, secp160k1-G, secp160r1-G, secp160r2-G, secp192k1-G, secp192r1-G, secp224k1-G, secp224r1-G, secp256k1-G, secp256r1-G, secp384r1-G, secp521r1-G, sect113r1-G, sect113r2-G, sect131r1-G, sect131r2-G, sect163k1-G, sect163r1-G, sect163r2-G, sect193r1-G, sect193r2-G, sect233k1-G, sect233r1-G, sect239k1-G, sect283k1-G, sect283r1-G, sect409k1-G, sect409r1-G, sect571k1-G, sect571r1-G, prime192v1-G, prime192v2-G, prime192v3-G, prime239v1-G, prime239v2-G, prime239v3-G, prime256v1-G, c2pnb163v1-G, c2pnb163v2-G, c2pnb163v3-G, c2pnb176w1-G, c2tnb191v1-G, c2tnb191v2-G, c2tnb191v3-G, c2onb191v4-G, c2onb191v5-G, c2pnb208w1-G, c2tnb239v1-G, c2tnb239v2-G, c2tnb239v3-G, c2onb239v4-G, c2pnb272w1-G, c2pnb304w1-G, c2tnb359v1-G, c2pnb368w1-G, c2tnb431r1-G]
+  target_capacity_bits: 571
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: "every solution R of [k]R = G for k in {1..64} ∪ {h}, torsion translates included (R = k^-1 G + T, T in H[k]); x and y of each R in the published polynomial basis and (m = 163..571, ONB curves) the normal basis; 11 features: leading/trailing zeros, Hamming weight, printable-ASCII run, digit run, LCS with 2^18 hex / 10^5 decimal digits of pi, e, sqrt2; structure_bits = max feature; threshold 24"
+  transforms: [halving, cofactor-preimage, torsion-translate, basis-conversion]
+  parameter_ranges: "k ≤ 64 and k = h (65 k translates for the five Weil-method curves); 59 curves (57 distinct); 691 808 coordinate values"
+  search_bits: 22.86
+  search_bits_basis: "log2(691808 values scored) + log2(11 features)"
+  era: "Certicom tooling, X9.62-1998 examples and SEC 2 v1.0 (2000-09-20)"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 2920, null_hits: 0}
+  source: "phases/p3/census.py, census.json, census_controls.json; prior_art secg-generator-writeup-2026 (reverify sample)"
+  provenance: repo
+  status: reproduced
+  match_bits: 90
+  margin: 67
+  tier: A
+  result: "9 coordinates at structure_bits ≥ 24 (margins = structure_bits − 22.86): c2tnb359v1 k=76 t=13 x = 152d52a6b92ceb34c0969c282324645cb (129/359 bits, 207); sect113r1 x(G/2) = 3 and sect113r2 x(R) = 2 (88 each); secp256k1 x(G/2) = 3b78ce563f89a0ed9414f5aa28ad0d96d6795f9c63 (166 bits, 67) — the pilot's positive control; secp224k1 x(G/2) identical to secp256k1's (35); c2onb239v4 k=4 t=2 NB x very sparse (hw 59.1, 36; exploratory); c2pnb163v1 x(G/2) = 13152a6b92ceb34c0969c282324645cb (15); sect163k1 x(G/2) = 23e21d6019e1211f6bd47ec180256e97 (14; prior_art k163-halfpoint-observation reproduced); c2tnb239v3 k=10 t=1 x = 12398377777737777a665c55656d556f567b6565555511993737177373ae (ascii, 3). With the reuse graph (p3-secg-reuse-graph) 25 of 57 distinct curves are structured. The k1 family: the shared core is the 38-digit …8ce563f89a0ed9414f5aa28ad0d96d6795f9c6 + last digit 2/6/3/3 with prefixes 48 / 554123b7 / 3b7 / 3b7 (the pilot's 38-digit 3b78ce…9c6_ is the 192/224/256 version; secp160k1 has 48·core·2). No structure: every r1 curve ≥ 160 bits, the X9.62 prime examples, NIST K/B except K-163, the Weil-method curves, c2tnb431r1, c2onb191v4. c2onb239v5 not covered (published G has order 6n). The match_bits/margin above are the secp256k1 positive-control row; per-coordinate margins in the result text."
+  commit: null
+  wall_time_s: 912
+
+- id: p3-sect113-smallest-x-canonical
+  kind: hypothesis
+  phase: 3
+  target: [sect113r1-G, sect113r2-G]
+  target_capacity_bits: 113
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: "G = h·P, P = the point with the smallest x ≥ 1 on the curve (x = 3 on sect113r1: x = 1, 2 are not on the curve; x = 2 on sect113r2: x = 1 is not), root with the compressed-form bit ỹ = 0; forward reproduction bit-exact for both"
+  transforms: [lift-x, cofactor-multiply]
+  parameter_ranges: "ordering: x ascending from 1 (1 ordering); root choice ỹ in {0, 1} (2); found by the census of p3-secg-x962-census"
+  search_bits: 23.86
+  search_bits_basis: "PROPOSAL §2 rule 6 (canonical choice: rank 1 of N under ordering O): log2(2 root choices) + the census breadth 22.86 that surfaced it"
+  era: "Certicom, SEC 2 v1.0 (2000): the two 113-bit curves (WTLS)"
+  tags: []
+  controls: null
+  source: "phases/p3/census.json (structured rows sect113r1/r2), research/secg.md §2.5, test_p3.py §6"
+  provenance: repo
+  status: positive
+  match_bits: 112
+  margin: 88
+  tier: A
+  corroboration: "sect113r2 explained by the identical rule with no new parameter (margin 89)"
+  result: "Both base points reproduced bit-exactly: sect113r1 G = 2·lift(3, ỹ=0); sect113r2 G = 2·lift(2, ỹ=0) (the k = 2 preimage with x = 2 is the translate R0 + T by the 2-torsion point; doubling removes it). Rank 1 of the ordering 'smallest valid x ≥ 1' on both curves. No other curve (secp112r1, secp128r1, …) has a small-x base point."
+  commit: null
+  wall_time_s: 1
+
+- id: p3-secg-reuse-graph
+  kind: hypothesis
+  phase: 3
+  target: [secp112r2-G, secp128r2-G, secp160k1-G, secp160r2-G, secp192k1-G, secp224k1-G, secp256k1-G, sect131r1-G, sect131r2-G, sect193r1-G, sect193r2-G, c2pnb163v1-G, c2pnb163v2-G, c2pnb163v3-G, c2tnb191v1-G, c2tnb191v2-G, c2tnb191v3-G, c2onb191v5-G, c2tnb239v1-G, c2tnb239v2-G, c2tnb359v1-G]
+  target_capacity_bits: 359
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: "value set V (873 values): seed, p/f, a, b, n, x(G), y(G), x/y of every preimage under k in {2, h} (all translates for h ≤ 16, translate 0 for the Weil curves), NB strings; tests: equality, equality after dropping the last hex digit, longest common hex substring ≥ 16 digits (8-gram index; ≤4-digit periodic runs and p/a/n–p/a/n pairs excluded)"
+  transforms: [halving, cofactor-preimage, last-digit-drop, substring]
+  parameter_ranges: "873 × 872 / 2 ordered pairs × 3 tests × ≤ 100 offsets"
+  search_bits: 26.77
+  search_bits_basis: "log2(873·872/2 · 3 · 100)"
+  era: "Certicom, 1998 (X9.62 examples) to 2000 (SEC 2): the SEC 2 points reuse X9.62 example values (sect193 ← c2tnb191v1's x(G); sect113r2's seed ← c2pnb163v1's seed)"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p3/results_r/py_rg.json; research/secg.md §2"
+  provenance: repo
+  status: positive
+  match_bits: 190
+  margin: 163
+  tier: A
+  corroboration: "eleven independent reuse edges across two standards (list in result); every one at margin ≥ 65"
+  result: "Exact reuse (shared bits − 26.8 = margin): secp112r2 x(R, k=4, t1) = x(G secp112r1) (108, 81); secp128r2 x(R, k=4) = x(G secp128r1) (125, 98); c2pnb163v3 x(G/2) = x(G c2pnb163v1) (163, 136); sect193r1 x(R,k=2,t1) = sect193r2's (182, 155) = x(G c2tnb191v1) with 36b→2, d→4 (176, 149); c2onb191v5 x(R,k=8,t5) in the PB of the printed f = c2tnb191v3 x(R,k=6,t5) = the 'cabe' string 3388477117474774774375771981418781cabe0477727710 (190, 163); secp224k1 x(G/2) = secp256k1 x(G/2) (166, 139). Shared cores with last digit varying: k1 family …8ce563f89a0ed9414f5aa28ad0d96d6795f9c6_ over secp160k1/192k1/224k1/256k1 (152, 125; prefixes 48 / 554123b7 / 3b7 / 3b7, last digits 2/6/3/3); the cabe string over c2tnb191v1/v2/v3, c2onb191v5, c2tnb239v1/v2 (188, 161; last digits 4/d/0/0/2/4; the 239 values carry the prefix 575715756); sect131r1/r2 10134db223421eb623422888a787968_ (124, 97; 2/4); c2pnb163v2 x(R,k=2,t1) = x(G c2pnb163v1) with one digit dropped (156, 129); c2pnb163v1 x(G/2) and c2tnb359v1 x(R,k=76,t13) share …52a6b92ceb34c0969c282324645cb (116, 89; prefixes 131 / 152d); secp160r2 x(G/2) starts with the first 23 digits of x(G secp160r1) (92, 65). Reuse preserves the LOW digits and changes the high ones (except secp160r2). The match_bits/margin fields hold the largest edge. The stored strings themselves are not explained (stage-R rows)."
+  commit: null
+  wall_time_s: 10
+
+- id: p3-onb-curves-generated-in-printed-f-pb
+  kind: observation
+  phase: 3
+  target: [c2onb191v4-G, c2onb191v5-G, c2onb239v4-G, c2onb239v5-G]
+  target_capacity_bits: 239
+  best_reachable_tier: A
+  generator: none
+  generator_verified: true
+  slicing: "field isomorphism ONB -> GF(2)[x]/(minpoly(beta)) computed in params.py; x(R) of c2onb191v5 (k = 8 = h, translate 5) in that PB"
+  transforms: [basis-conversion]
+  parameter_ranges: "none"
+  search_bits: 26.77
+  search_bits_basis: "found inside the reuse graph (p3-secg-reuse-graph)"
+  era: "Certicom / X9.62 1998"
+  tags: []
+  controls: null
+  source: "phases/p3/params.py (onb_isomorphism), results_r/py_rg.json; research/secg.md §0, §2.2"
+  provenance: repo
+  status: positive
+  match_bits: 190
+  margin: 163
+  tier: A
+  result: "The minimal polynomial of the ONB generator equals the 'irreducible polynomial f' the X9.62 draft prints for each ONB field (D1010001 00000001 … for m = 191, D101 0001D101 … for m = 239), and c2onb191v5's cofactor preimage has x = the cabe string exactly in that polynomial basis: the ONB example curves were generated in GF(2)[x]/(f) and converted to ONB for publication. c2onb239v5's published base point has order 6n = #E (PARI ellcard/ellorder), not n — an inconsistency in the 1998 draft (the user may report it; rule 7)."
+  commit: null
+  wall_time_s: 20
+
+- id: p3-residue-rs-seed-position
+  kind: hypothesis
+  phase: 3
+  target: secg-stored-strings
+  target_capacity_bits: 116
+  best_reachable_tier: A
+  generator: [rand48-family, rand-table, delphi, vax, minstd, randu, pari23, borosh, gmp-lc64, mt19937, cpython-mt, glibc-random3, bsd-random3, gmp2-glue, java-next32]
+  generator_verified: true
+  slicing: "phases/p2/b163/sweep_core.c stage S (retested: test_sweep.py 385 checks): 36 seedable stream classes, seeds 0..2^16, positions 0..2^16, 64-bit windows at every byte offset of every target, fields 1/2/4/8, both endiannesses, both orders"
+  transforms: [identity]
+  parameter_ranges: "36 classes × 2^16 seeds × 2^16 positions; 64 window-eligible targets (the 9 structured coordinates as T_full / T_core and the 20 reuse cores, both nibble alignments)"
+  search_bits: 49.59
+  search_bits_basis: "log2 36 + 16 + 16 + log2(window keys of the real targets)"
+  era: "any 1990s libc / Java / Delphi / PARI / GMP / MT program with a small seed"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p3/results.json stages.RS"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "0 window hits on any real target (a hit would have margin ≥ 116 − 49.6 = 66 on the smallest core)."
+  commit: null
+  wall_time_s: 2200
+
+- id: p3-residue-rd-default-streams
+  kind: hypothesis
+  phase: 3
+  target: secg-stored-strings
+  target_capacity_bits: 116
+  best_reachable_tier: A
+  generator: [rand48-family, rand-table, delphi, vax, minstd, randu, pari23, borosh, gmp-lc64, mt19937, glibc-random3, bsd-random3, gmp2-glue, freelip, pari-xorgens]
+  generator_verified: true
+  slicing: "C stage D: 39 documented unseeded streams to 2^24 positions (64-bit windows as RS); Python: FreeLIP 7157891 limb concatenation (26/30/62 bits) and PARI xorgens setrand(1) 64/31-bit words, 2^16 outputs, every bit offset; Maple state 1 is inside p3-residue-rm (any state)"
+  transforms: [identity]
+  parameter_ranges: "39 × 2^24 positions (C); 5 streams × ≤ 2^22 bit offsets (Python)"
+  search_bits: 41.71
+  search_bits_basis: "log2 39 + 24 + log2(window keys) (C); Python part 32.46 = log2(total stream bits) + log2(window keys)"
+  era: "a program that never seeded"
+  tags: []
+  controls: {planted_trials: 200, planted_recovered: 200, null_trials: 2000, null_hits: 0}
+  source: "phases/p3/results.json stages.RD, python_stages.dpy"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "0 hits (C and Python parts; controls 100/100 + 100/100, 0/1000 + 0/1000)."
+  commit: null
+  wall_time_s: 120
+
+- id: p3-residue-rf2-any-state
+  kind: hypothesis
+  phase: 3
+  target: secg-stored-strings
+  target_capacity_bits: 116
+  best_reachable_tier: A
+  generator: [rand48-family, rand-table, delphi, vax, minstd, randu, pari23, borosh]
+  generator_verified: true
+  slicing: "C stage F2: any state at every BIT offset for the 23 F2-eligible LCG windows (48/32/31-bit states), both endiannesses, both orders; hit = whole remaining target from one state with match_bits − state_bits ≥ 16 (covers Java BigInteger(numBits, rnd) through the mrand48 window with byte-swapped 4-byte groups)"
+  transforms: [identity, byteswap, reverse]
+  parameter_ranges: "203 772 (offset, class, e, rev) tests on the 32 real window targets"
+  search_bits: 64.07
+  search_bits_basis: "48 + log2(tests on 48-bit rows) = 64.07; 32-bit rows 48.47; 31-bit rows 46.45"
+  era: "any rand48 / rand() / Java / Delphi / PARI ≤ 2.3 program, any seed, any position"
+  tags: []
+  controls: {planted_trials: 120, planted_recovered: 120, null_trials: 1000, null_hits: 0}
+  source: "phases/p3/results.json stages.RF2"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "0 hits at the threshold. This row dominates the per-target search_bits (total ≈ 64.1); a 116-bit core found here would have had margin ≈ 52 (Tier B), the 152-bit k1 core ≈ 88."
+  commit: null
+  wall_time_s: 300
+
+- id: p3-residue-rm-maple-chain
+  kind: hypothesis
+  phase: 3
+  target: secg-stored-strings
+  target_capacity_bits: 116
+  best_reachable_tier: A
+  generator: maple-lcg-9.5
+  generator_verified: false
+  slicing: "Maple ≤ 9.5 rand(range) base-10^12 chain, ANY state: T + q·R must decompose in base 10^12 into n consecutive states (s_{i+1} = 427419669081 s_i mod 999999999989); n = 2..8; R in {none, 2^L for L in {bits(T), byte-aligned, +8, 112, 128, 131, 160, 163, 191, 192, 193, 224, 239, 256}, 10^d for d = digits(T)..+3}; q < 2^12"
+  transforms: [base-10^12-chain, mod-range]
+  parameter_ranges: "7 n × 19 moduli × 2^12 q × 66 targets (T_full and T_core forms)"
+  search_bits: 24.14
+  search_bits_basis: "log2(7 · 19 · 4096 · 66)"
+  era: "Maple V–9.5 at Waterloo/Certicom (PROPOSAL Phase 3: the top hypothesis)"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p3/results.json python_stages.rm"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "0 chains on any target (a two-state chain scores 40 bits, margin 16; three states 80). The Maple generator has spec vectors only (gens/README: no Maple runtime) — generator_verified false, so by rule 4 this negative is 'negative (spec-only generator)'. The any-state test contains every seeded (seed, position) hypothesis for this consumer."
+  commit: null
+  wall_time_s: 447
+
+- id: p3-residue-rh-structured-hashes
+  kind: hypothesis
+  phase: 3
+  target: secg-stored-strings
+  target_capacity_bits: 116
+  best_reachable_tier: A
+  generator: [md5, sha1, ripemd160, sha256, sha224, sha384, sha512]
+  generator_verified: true
+  slicing: "hex(T) as a substring of hex(digest) or hex(reversed digest), T in {T_full, T_core, reuse cores} (64 targets ≥ 72 bits); dictionary: integers 0..2^20 in 9 encodings, 47 strings × 5 forms, 60 curve names × 5, every seed (bytes, hex upper/lower, MinghuaQu prefix/suffix residuals, seed||counter), every curve's p/f, a, b, n, h, x(G), x(R_k) as bytes and hex; sha1(sha1(d)) too"
+  transforms: [truncation, byte-reverse]
+  parameter_ranges: "7498690 dictionary entries × 8 hashes × 2 directions × ≤ 111 offsets × 64 targets"
+  search_bits: 38.31
+  search_bits_basis: "log2(entries · 8 · 2 · (128 − mean target hex length + 1) · 64)"
+  era: "MD5/SHA-1/RIPEMD-160 in 1998–2000; SHA-2 implausible before 2001 (counted)"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p3/results.json python_stages.rh"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "0 substring hits on any of the 64 targets over 7498690 entries × 8 hashes × 2 directions (margin of a hit: ≥ 116 − 38.3 = 78 on the smallest core). The stored strings are not truncations of MD5/SHA-1/RIPEMD-160/SHA-2 of anything in the dictionary."
+  commit: null
+  wall_time_s: 554
+
+- id: p3-residue-rx-last-digit-ysign
+  kind: observation
+  phase: 3
+  target: secg-stored-strings
+  target_capacity_bits: 8
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: "for the 8 structured x(R): gap_down (consecutive invalid x below), bump_d = x(R) − S_d (S_d = low d digits zeroed), first_valid_from_S_d; y-sign rules D1–D6 / z low bit"
+  transforms: []
+  parameter_ranges: "3 d-choices + 6 sign rules"
+  search_bits: 3.17
+  search_bits_basis: "log2 9"
+  era: "n/a"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1008, null_hits: 0}
+  source: "phases/p3/results.json python_stages.rx"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "first_valid_from_S_d true for 0 of 8 at every d (random points: 124/1008 at d = 1) — 'the least valid x ≥ the stored string with its last digit zeroed' is refuted as a rule; gap_down 0/2/1/1/0/0/2/0 and bump_1 11/3/2/3/3/11/7/14 are what random x gives. The bump evidence is only the cross-curve variation of the last digit in the reuse graph. y-sign: y even 2/2, y smaller 0/2, canonical root 0/1 (prime k1 points); z low bit 0 for 3 and 1 for 3 of the binary points — no rule survives (capacity 8 bits: accounting only)."
+  commit: null
+  wall_time_s: 42
+
+- id: p3-residue-ra-minghuaqu-seeds
+  kind: observation
+  phase: 3
+  target: [secg-seeds-minghuaqu-residuals]
+  target_capacity_bits: 88
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: "nibble-aligned ASCII 'MinghuaQu' (4d696e676875615175) in every SEC 2 / X9.62 / NIST-B seed; prefix and suffix residuals; 32-bit windows at every nibble offset as Unix time 1996–2001; residual equality / small integers; residual LCS across seeds"
+  transforms: []
+  parameter_ranges: "48 seeds × 33 windows × 2 byte orders"
+  search_bits: 11.63
+  search_bits_basis: "log2(3168 clock windows)"
+  era: "Certicom seed tool 1998–2000"
+  tags: []
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  source: "phases/p3/results.json python_stages.ra"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "26 of 48 seeds carry the marker (all SEC 2 r1/r2 curves ≤ 193 bits and every seeded X9.62 J.4 curve; none of the NIST-era seeds), at nibble offsets 0, 2, 5, 6, 8, 9, 10, 11, 12, 13, 21 (prefix 0–84 bits, suffix 4–88 bits). Clock windows: 121 observed vs 140 expected by chance (null 2887 vs 2910) — no timestamps. No equal residuals; small-integer residuals are the 1–2-digit suffixes only. Residual reuse (exploratory): sect131r1 = MinghuaQu·985bd3adbada21b43a97e2 and sect131r2 = 985bd3adbad·MinghuaQu·a21b43a97e3 (same 21-digit string split around the marker, last digit 2→3); sect113r2 = 10c0fb15760860def1eef·M·d vs c2pnb163v1 (X9.62) = d2c0fb15760860def1eef·M·4 (19 digits shared, d2→10, 4→d); sect163r1 24b7b137c8a1·M·6fd0da2e5c vs sect193r2 10b7b·M·137c8a16fd0da2211 (17 digits, the marker moved). The seeds follow the same stored-string-plus-bump habit as the base points. secp160r2's prefix b99b99b099b323e02709a is a repeated-digit (typed-looking) string."
+  commit: null
+  wall_time_s: 1
+
+- id: p3-stored-strings-digit-texture
+  kind: observation
+  phase: 3
+  target: secg-stored-strings
+  target_capacity_bits: 188
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: "hex-digit entropy and decimal-digit count of each stored string vs 2000 random strings of the same length"
+  transforms: []
+  parameter_ranges: "12 strings"
+  search_bits: 3.58
+  search_bits_basis: "log2 12"
+  era: "n/a"
+  tags: [exploratory]
+  controls: null
+  source: "research/secg.md §2.4"
+  provenance: repo
+  status: noise
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "The cabe string (43 of 47 decimal digits, entropy 2.89 vs null median 3.76, 0/2000 random strings as low), the c2tnb239v3 string (53 of 60, 3.07 vs 3.81, 0/2000) and the c2tnb239 prefix 575715756 (9/9 decimal) are not hex-random: repeated-digit runs typical of keyboard-typed input. The k1 core, K-163, sect131, sect193 and the reused x(G) values are hex-typical. Formed after seeing the values; logged, not scored."
+  commit: null
+  wall_time_s: 1

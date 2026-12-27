@@ -1,0 +1,12 @@
+{
+ "M2c": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "hypotheses": 4808
+ },
+ "M2d": {
+  "planted_trials": 100,
+  "planted_recovered": 100
+ },
+ "wall_s": 1.0
+}

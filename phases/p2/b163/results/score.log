@@ -1,0 +1,72 @@
+{
+ "search_bits": {
+  "S1a": 46.77725531519192,
+  "S1b": 50.27372823524628,
+  "D": 39.099183410079284,
+  "R": 34.51422090935813,
+  "F2_C_48": 61.32192809488736,
+  "F2_C_32": 45.759680167210966,
+  "F2_C_31": 43.735556023911535,
+  "X": 51.08522259234969,
+  "d_py": 31.036173612553483,
+  "doubles": 54.64385618977472,
+  "f2_lattice_drand48_16": 58.661778097771986,
+  "f2_lattice_drand48_byte": 57.79766152585376,
+  "f2_lattice_freelip26": 115.02236781302845,
+  "f2_lattice_freelip30": 115.22881869049588,
+  "f2_lattice_freelip62": 116.27612440527423,
+  "f2_lattice_gmp_lc64": 74.34429590791582,
+  "f2_lattice_lrand48_15top": 58.661778097771986,
+  "fl_small": 27.90689059560852,
+  "s5": 24.570039527526397
+ },
+ "total": 117.20457114424939,
+ "controls_failing": {},
+ "b163_hits": [],
+ "siblings": {
+  "R": [
+   {
+    "target": "b233_seed",
+    "srand48_arg": 446413329,
+    "position": 770,
+    "found": true
+   },
+   {
+    "target": "b283_seed",
+    "srand48_arg": 446413432,
+    "position": 155,
+    "found": true
+   },
+   {
+    "target": "b409_seed",
+    "srand48_arg": 446413509,
+    "position": 295,
+    "found": true
+   },
+   {
+    "target": "b571_seed",
+    "srand48_arg": 446413564,
+    "position": 360,
+    "found": true
+   }
+  ],
+  "F2": [
+   {
+    "target": "b233_seed",
+    "found": true
+   },
+   {
+    "target": "b283_seed",
+    "found": true
+   },
+   {
+    "target": "b409_seed",
+    "found": true
+   },
+   {
+    "target": "b571_seed",
+    "found": true
+   }
+  ]
+ }
+}

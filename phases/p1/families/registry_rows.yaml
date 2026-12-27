@@ -1,0 +1,197 @@
+# phases/p1/families/registry_rows.yaml — rows for the lead to merge into registry/hypotheses.yaml
+# (this agent does not edit registry/). Schema: registry/SCHEMA.md. Evidence: phases/p1/families/results.json
+# (every rule's 2×2 table), controls.json, research/families.md. `commit` is null until the lead commits.
+#
+# Common facts: target phase1-labels, capacity 18.4 bits (log2 C(21,10)), best reachable tier accounting-only;
+# pre-registration phases/p1/families/preregistration.yaml sha256 59f76975c2009ba01f54e02edfabac5c6ccee21005492c4e49ce388fa3f9b7e3
+# written 2026-12-25T05:44:46Z at 783917f BEFORE any feature was computed on the labelled candidates; frozen census
+# data/candidates/MANIFEST.json sha256 4d7b5c8ce33db4b5ec8714054230bc5902d57d38785c04f6136fa1732e47a00b.
+# Cumulative rules charged across all Phase 1 families: 174 (64 pilot + 110 new) + 2 exploratory = 176; a 21/21
+# separator would have margin 18.4 − log2(174) = 10.96 bits (below Tier C). None was found.
+# Controls (rule 8, controls.py, seed 20261225): planted labellings recovered 100/100; random 10/11 labellings with
+# any separator 0/1000 — the same controls apply to every row below.
+
+common: &common
+  kind: hypothesis
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: label rule on the 21 acceptable candidates ≤ last published index of the four multi-candidate prime runs (10 published / 11 skipped); features from data/candidates/ (frozen census)
+  transforms: []
+  tags: [label-rule]
+  controls: {planted_trials: 100, planted_recovered: 100, null_trials: 1000, null_hits: 0}
+  provenance: repo
+  commit: null
+  match_bits: null
+  margin: null
+  tier: n/a
+
+rows:
+- <<: *common
+  id: p1-f1-rerun
+  family: F1
+  rules: 0
+  search_bits: 0
+  search_bits_basis: 'the 8 F1 rules were charged by p1-f1-pilot; re-run here at no new cost (preregistration.yaml status spent-in-pilot); cumulative Phase 1 count 174'
+  parameter_ranges: 'F1 as itemised in preregistration.yaml: largest-prime-factor bit length of n−1, n+1, twist order, |t²−4p| under bounded effort (trial division to 2^20, PARI factor under a 3 s alarm), published-low / published-high — 8 rules'
+  era: 1997–98 era-computable auxiliary factorizations
+  source: PROPOSAL Phase 1 Step 3 (F1); phases/p1/families/results.json
+  supersedes: p1-f1-pilot
+  status: reproduced
+  result: 'Negative, reproducing the pilot. Best rule 13/21 (lpf(n+1) published-low; also lpf(|D|) published-high). Caveat: with a 3 s alarm the factorization is incomplete (counted as +∞) for n−1 20/62, n+1 20/62, twist 15/62, |D| 23/62 candidates; a larger effort could move the tables but not create a separator unless the incomplete cases align.'
+  wall_time_s: 191
+- <<: *common
+  id: p1-f2-rerun
+  family: F2
+  rules: 0
+  search_bits: 0
+  search_bits_basis: 'the 26 F2 rules were charged by p1-f2-pilot (20 itemised + 6 unitemised in preregistration.yaml); re-run at no new cost'
+  parameter_ranges: 'n mod 3 (2 classes), n mod 4 (2), n mod 8 (4 classes: 7 subset rules), t mod 3 (3 classes: 3), t mod 4 (2), t mod 8 (4 classes: 7)'
+  era: the 1997–98 seed program itself
+  source: PROPOSAL Phase 1 Step 3 (F2); Appendix A lead L1; phases/p1/families/results.json
+  supersedes: p1-f2-pilot
+  status: reproduced
+  result: 'Negative, reproducing the pilot and Lead L1 exactly: t mod 8 ∈ {5,7} for 10/10 published and 4/11 skipped (rule F2-t-mod-8-s2 complement, 17/21; published t mod 8 = {5:5, 7:5}, skipped {1:6, 3:1, 5:1, 7:3}). Binary-run constraint: all four published binary candidates have t mod 8 = 3, so L1 as a universal rule would have skipped B-233/283/409/571 — falsified as a universal rule (caveat: trace parity structure differs in characteristic 2). No other F2 rule above 11/21 in its best orientation.'
+  wall_time_s: 191
+- <<: *common
+  id: p1-f3-rerun
+  family: F3
+  rules: 0
+  search_bits: 0
+  search_bits_basis: 'the 9 F3 rules were charged by p1-f3-pilot; re-run at no new cost'
+  parameter_ranges: 'kronecker(x³−3x+b, p) = +1 at x = ±1, ±2, ±3 (6 binary rules); b even, b < p/2, b a QR (3 rules); b = program-convention root (principal root for p ≡ 3 mod 4, larger root on P-224)'
+  era: the 1997–98 seed program itself
+  source: PROPOSAL Phase 1 Step 3 (F3); phases/p1/families/results.json
+  supersedes: p1-f3-pilot
+  status: reproduced
+  result: 'Negative, reproducing the pilot. Best 15/21 (χ at x = 1 and at x = −2). Root-convention rules ≤ 13/21.'
+  wall_time_s: 191
+- <<: *common
+  id: p1-f4-rerun
+  family: F4
+  rules: 0
+  search_bits: 0
+  search_bits_basis: 'the 8 F4 rules were charged by p1-f4-pilot; re-run at no new cost'
+  parameter_ranges: 'ℓ ∈ {3,5,7,11,13,17,19,23} Elkies (kronecker(t²−4p, ℓ) ∈ {+1, 0}) vs Atkin — 8 binary rules; ℓ = 2 is constant (D ≡ 5 mod 8 for every prime-order candidate)'
+  era: 1997–98 SEA implementation
+  source: PROPOSAL Phase 1 Step 3 (F4); Appendix A lead L2; phases/p1/families/results.json
+  supersedes: p1-f4-pilot
+  status: reproduced
+  result: 'Negative, reproducing the pilot and Lead L2 exactly: ℓ = 11 Atkin for 6/10 published vs 1/11 skipped (16/21 in the best orientation). Binary-run constraint: (D/11) = −1 for B-233 and B-283 but +1 for B-409 and B-571, so L2 as a universal rule would have skipped two published binary curves. All other ℓ ≤ 13/21.'
+  wall_time_s: 191
+- <<: *common
+  id: p1-f5-rerun
+  family: F5
+  generator: rand48.drand48
+  rules: 0
+  search_bits: 0
+  search_bits_basis: 'the 6 F5 walks were charged by p1-f5-walks-pilot; re-run at no new cost'
+  parameter_ranges: 'after each candidate with E ∈ {b exists, b missing} the program swallows m ∈ {1,2,3} further 20-byte blocks; a candidate is published iff the walk lands on it (evaluate.py f5_visited over the full census b-exists sequence to index 8000)'
+  era: the 1997–98 seed program itself
+  source: PROPOSAL Phase 1 Step 3 (F5); phases/p1/families/results.json
+  supersedes: p1-f5-walks-pilot
+  status: reproduced
+  result: 'Negative, reproducing the pilot: every walk fails to visit at least one published seed (best b-exists m=2, 15/21: misses 3 published).'
+  wall_time_s: 191
+- <<: *common
+  id: p1-f6-sea-cost-proxies
+  family: F6
+  rules: 6
+  search_bits: 2.58
+  search_bits_basis: 'log2(6) for the family; cumulative Phase 1 count after this wave 174 (log2 = 7.44)'
+  parameter_ranges: 'least prime L with ∏(Elkies ℓ ≤ L) > 4√p; number of Atkin primes below L; log2 ∏ φ(r_ℓ) over Atkin ℓ ≤ L_mix (match-and-sort set size; r_ℓ = order of π/π̄ in F_{ℓ²}* from the trace) — each published-low / published-high'
+  era: 1997–98 SEA implementation (Morain/Lercier-era code) — cost of point counting
+  source: PROPOSAL Phase 1 Step 3 (F6); phases/p1/families/results.json
+  status: negative
+  result: 'Negative. Best rule in Phase 1 so far: log2 match-and-sort published-high (θ = 41.07) 19/21 — published values [28.5, 41.1, 42.8, 43.4, 45.4, 48.6, 51.8, 53.5, 72.9, 86.3], skipped [17.8, 29.2, 31.5, 32.7, 36.0, 36.9, 37.0, 38.2, 39.0, 41.0, 48.4]; Atkin-count published-high 18/21 (θ = 22); L_elkies published-high 17/21. Direction (published curves are the SEA-harder ones) has no benign mechanism, and the raw feature scales with field size: on the binary curves it accepts B-409/B-571 (60.2, 115.0) and rejects B-233/B-283 (35.0, 38.7) — fails the binary-run constraint. The size-normalised variant (exploratory row p1-x1-match-sort-per-bit) is 15/21.'
+  wall_time_s: 191
+- <<: *common
+  id: p1-f7-torsion-structure
+  family: F7
+  rules: 16
+  search_bits: 4.0
+  search_bits_basis: 'log2(16)'
+  parameter_ranges: '(t mod 16) ≥ 8 (1); (t mod 9)//3 (3 classes: 3); distinct F_p-roots of ψ₃ ∈ {0,1,2,4} (7); ψ₄/ψ₂ pattern [3,3] vs [6] (1); ψ₈/ψ₄ pattern {[3⁸],[6⁴],[12²]} (3); 3-volcano depth ⌊v₃(D)/2⌋ ≥ 1 (1); 2-volcano depth registered dead (0 rules) — all computed with PARI elldivpol/factormod'
+  era: 1997–98 SEA implementation — 2-/3-power torsion handling
+  source: PROPOSAL Phase 1 Step 3 (F7); phases/p1/families/results.json
+  status: negative
+  result: 'Negative. Best (t mod 9)//3 ≠ 0, 16/21. Theory checks hold on all 62 candidates: D ≡ 5 mod 8 and 2-depth 0 (dead feature, registered with 0 rules); ψ₄ ∈ {[6] 49, [3,3] 13}; ψ₈ ∈ {[12²] 49, [6⁴] 6, [3⁸] 7}, with [3,3] ⇔ {[3⁸],[6⁴]}; ψ₃ roots ∈ {0: 43, 1: 17, 4: 2}; 3-depth ≥ 1 for 6/62 (1/10 published, 0/11 skipped).'
+  wall_time_s: 191
+- <<: *common
+  id: p1-f8-chunked-parallel-search
+  family: F8
+  rules: 60
+  search_bits: 5.91
+  search_bits_basis: 'log2(60)'
+  parameter_ranges: 'L ∈ {500,1000,2000,2500,3000,5000} × W ∈ {2,3,4,8,16} × {each worker stops at its first hit, first k hits by worker-local offset}; block j = (i−1)//L to worker j mod W, local time τ = (j//W)·L + (i−1) mod L + 1; quota k = curves published by the run; acceptable set = viable candidates before and after the last published index (census to 8000; P-384 5500; P-521 1400)'
+  era: a chunked parallel search over the candidate stream on a 1997–98 multi-CPU box
+  source: PROPOSAL Phase 1 Step 3 (F8); phases/p1/families/results.json
+  status: negative
+  result: 'Negative. Best 15/21 (L=500, W=16). Only 2/60 models are fully determined by the census (L=1000 W=2 offset: 13/21; L=500 W=3 offset: 9/21); the other 58 need candidates beyond it (up to index ≈ 10⁵ for L=5000, W=16). All 60 are nevertheless falsified regardless of truncation: extending the census can only add candidates with smaller τ, i.e. remove predictions, so a published candidate not predicted (FN) stays unpredicted — every model has FN ≥ 1 or a wrong prediction in a run whose window is complete. Binary runs (enumeration to 1000): 50/60 would still publish the four published candidates; the 10 L = 500 models would publish a later candidate instead.'
+  wall_time_s: 5
+- <<: *common
+  id: p1-f9-seed-sha1-properties
+  family: F9
+  rules: 16
+  search_bits: 4.0
+  search_bits_basis: 'log2(16)'
+  parameter_ranges: 'SEED bit 159, bit 0, ≥ 3 of 5 big-endian 32-bit words negative, a zero byte, odd popcount, bit 7 of the last byte, SEED mod 3 (3 classes: 3 rules); c bit (l−2), c bit 0, c mod 3 (3 rules), odd popcount of c, the SHA-1 bit A.3.3.2 clears (bit l−160s−1)'
+  era: the 1997–98 seed program itself (srand48 stream, SHA-1 expansion)
+  source: PROPOSAL Phase 1 Step 3 (F9); phases/p1/families/results.json
+  status: negative
+  result: 'Negative. Best ≥ 3 negative words, 18/21 (published 8/10, skipped 1/11); SEED top bit 15/21; everything else ≤ 13/21. The neg-words feature is identically false on the four binary seeds (lrand48 words have bit 31 = 0), so the binary constraint neither supports nor falsifies it.'
+  wall_time_s: 191
+- <<: *common
+  id: p1-f10-validator-checks
+  family: F10
+  generator: freelip.zrandom
+  rules: 12
+  search_bits: 3.58
+  search_bits_basis: 'log2(12)'
+  parameter_ranges: 'FreeLIP recipe verified on the six X9.62 base points (ZRandom(seed, nbits=26), d discarded limbs, zrandomb(p) draws; success iff x³−3x+b is 0 or a square): draws-until-success and first-draw-success for seed 20000 d=7, seed 20000 d=0, unseeded (7157891) d=7; seed-increment model 20000+k one draw each; first-draw success on the other-root curve — 12 rules'
+  era: an X9.62-era validator run on the finished parameters (FreeLIP zrandom, seeds 20000+)
+  source: PROPOSAL Phase 1 Step 3 (F10); phases/p1/families/results.json
+  status: negative
+  result: 'Negative, noise level: best 13/21. First-draw success with seed 20000, 7 discards: 4/10 published, 5/11 skipped. Caveat: the six real base points used six different seeds (20000, 20420, 20507, 20509, 20512, 20517), so a fixed-seed validator is era-weak; a per-curve free seed is inadmissible (per-run capacity 12.1 bits) and was not tested.'
+  wall_time_s: 191
+- <<: *common
+  id: p1-x1-match-sort-per-bit
+  family: F6
+  rules: 2
+  search_bits: 1.0
+  search_bits_basis: 'log2(2); exploratory, charged: cumulative 176'
+  parameter_ranges: 'log2(match-and-sort set size) / bitlen(field), published-low / published-high'
+  era: as p1-f6-sea-cost-proxies
+  tags: [label-rule, exploratory]
+  source: phases/p1/families/results.json (exploratory section)
+  status: noise
+  result: 'Formed after seeing that the best F6 rule scales with field size. 15/21 at best; 3/4 on the binary curves. Never promoted.'
+  wall_time_s: 1
+- id: p1-leads-l1-l2-binary-check
+  kind: observation
+  phase: 1
+  target: phase1-labels
+  target_capacity_bits: 18.4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: the pilot leads L1 (t mod 8 ∈ {5,7}) and L2 (Kronecker(D/11) = −1) evaluated on the four published binary candidates (phases/p1/binary/results.jsonl; features_binary.jsonl)
+  transforms: []
+  parameter_ranges: none (the two rules as registered)
+  search_bits: 0
+  search_bits_basis: 'confirmation test of existing leads; no new hypothesis'
+  era: as the leads
+  tags: [label-rule]
+  controls: null
+  source: PROPOSAL Phase 1 Step 2 ("new labels for any rule expressible on binary curves"); phases/p1/families/results.json
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: 'Both leads fail the binary-run constraint: all four published binary curves have t mod 8 = 3 (L1 would have skipped all four); (D/11) = −1 for B-233/B-283 but +1 for B-409/B-571 (L2 would have skipped two). As universal rules both are falsified; as prime-field-only rules they remain the 17/21 and 16/21 partials of the pilot, below any reportable margin.'
+  commit: null
+  wall_time_s: 1

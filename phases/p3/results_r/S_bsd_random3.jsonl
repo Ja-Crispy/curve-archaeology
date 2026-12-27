@@ -1,0 +1,3 @@
+{"stage":"RS","gen":"bsd_random3","tag":"FP","seed":1333,"position":33486,"target":"plantedS_82","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"bsd_random3","tag":"FP","seed":53180,"position":10178,"target":"plantedS_1","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

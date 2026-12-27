@@ -1,0 +1,15 @@
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":398,"position":54111,"target":"plantedS1a_48","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":13145,"position":6524,"target":"plantedS1a_69","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":13703,"position":61120,"target":"plantedS1a_48","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":13889,"position":16278,"target":"plantedS1a_48","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":18650,"position":47730,"target":"plantedS1a_10","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":24703,"position":25442,"target":"plantedS1a_92","off":0,"f":2,"e":1,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":34060,"position":137,"target":"plantedS1a_48","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":41396,"position":20257,"target":"plantedS1a_48","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":49542,"position":31463,"target":"plantedS1a_48","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":52770,"position":31561,"target":"plantedS1a_69","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":53720,"position":38235,"target":"plantedS1a_69","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":57367,"position":7886,"target":"plantedS1a_69","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":62115,"position":43410,"target":"plantedS1a_69","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"stage":"S1a","gen":"msvc15","tag":"FS","seed":65167,"position":10903,"target":"plantedS1a_10","off":0,"f":2,"e":0,"rev":0,"matched_fields":4,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

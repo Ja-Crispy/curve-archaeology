@@ -1,0 +1,368 @@
+{
+ "prime_root_choice": {
+  "prime192v1": {
+   "bits": 192,
+   "p_mod_4": 3,
+   "which": "principal",
+   "valid": true,
+   "nonresidue": null,
+   "b_is_qr": true,
+   "neg_b_is_qr": false
+  },
+  "prime192v2": {
+   "bits": 192,
+   "p_mod_4": 3,
+   "which": "principal",
+   "valid": true,
+   "nonresidue": null,
+   "b_is_qr": true,
+   "neg_b_is_qr": false
+  },
+  "prime192v3": {
+   "bits": 192,
+   "p_mod_4": 3,
+   "which": "principal",
+   "valid": true,
+   "nonresidue": null,
+   "b_is_qr": true,
+   "neg_b_is_qr": false
+  },
+  "prime239v1": {
+   "bits": 239,
+   "p_mod_4": 3,
+   "which": "principal",
+   "valid": true,
+   "nonresidue": null,
+   "b_is_qr": true,
+   "neg_b_is_qr": false
+  },
+  "prime239v2": {
+   "bits": 239,
+   "p_mod_4": 3,
+   "which": "principal",
+   "valid": true,
+   "nonresidue": null,
+   "b_is_qr": true,
+   "neg_b_is_qr": false
+  },
+  "prime239v3": {
+   "bits": 239,
+   "p_mod_4": 3,
+   "which": "principal",
+   "valid": true,
+   "nonresidue": null,
+   "b_is_qr": true,
+   "neg_b_is_qr": false
+  },
+  "prime256v1": {
+   "bits": 256,
+   "p_mod_4": 3,
+   "which": "principal",
+   "valid": true,
+   "nonresidue": null,
+   "b_is_qr": true,
+   "neg_b_is_qr": false
+  },
+  "P-224": {
+   "bits": 224,
+   "p_mod_4": 1,
+   "which": "negative-of-tonelli-shanks(z=11)",
+   "valid": true,
+   "nonresidue": 11,
+   "b_is_qr": false,
+   "neg_b_is_qr": false
+  },
+  "P-384": {
+   "bits": 384,
+   "p_mod_4": 3,
+   "which": "principal",
+   "valid": true,
+   "nonresidue": null,
+   "b_is_qr": true,
+   "neg_b_is_qr": false
+  },
+  "P-521": {
+   "bits": 521,
+   "p_mod_4": 3,
+   "which": "principal",
+   "valid": true,
+   "nonresidue": null,
+   "b_is_qr": true,
+   "neg_b_is_qr": false
+  }
+ },
+ "prime_variants": {
+  "prime192v1": {
+   "x962-1998": true,
+   "no-clear": false,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": true,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  },
+  "prime192v2": {
+   "x962-1998": true,
+   "no-clear": false,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": true,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  },
+  "prime192v3": {
+   "x962-1998": true,
+   "no-clear": true,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": false,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  },
+  "prime239v1": {
+   "x962-1998": true,
+   "no-clear": true,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": false,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  },
+  "prime239v2": {
+   "x962-1998": true,
+   "no-clear": true,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": false,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  },
+  "prime239v3": {
+   "x962-1998": true,
+   "no-clear": true,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": false,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  },
+  "prime256v1": {
+   "x962-1998": true,
+   "no-clear": false,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": true,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  },
+  "P-224": {
+   "x962-1998": true,
+   "no-clear": true,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": false,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  },
+  "P-384": {
+   "x962-1998": true,
+   "no-clear": false,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": true,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  },
+  "P-521": {
+   "x962-1998": true,
+   "no-clear": true,
+   "leftmost": false,
+   "no-clear-leftmost": false,
+   "full-hash": false,
+   "distinguishable": {
+    "no-clear": false,
+    "leftmost": true,
+    "no-clear-leftmost": true,
+    "full-hash": true
+   }
+  }
+ },
+ "prime_acceptance": {
+  "prime192v1": {
+   "accepted": true,
+   "h": 1,
+   "n": "6277101735386680763835789423176059013767194773182842284081",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  },
+  "prime192v2": {
+   "accepted": true,
+   "h": 1,
+   "n": "6277101735386680763835789423078825936192100537584385056049",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  },
+  "prime192v3": {
+   "accepted": true,
+   "h": 1,
+   "n": "6277101735386680763835789423166314882687165660350679936019",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  },
+  "prime239v1": {
+   "accepted": true,
+   "h": 1,
+   "n": "883423532389192164791648750360308884807550341691627752275345424702807307",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  },
+  "prime239v2": {
+   "accepted": true,
+   "h": 1,
+   "n": "883423532389192164791648750360308886392687657546993855147765732451295331",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  },
+  "prime239v3": {
+   "accepted": true,
+   "h": 1,
+   "n": "883423532389192164791648750360308884771190369765922550517967171058034001",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  },
+  "prime256v1": {
+   "accepted": true,
+   "h": 1,
+   "n": "115792089210356248762697446949407573529996955224135760342422259061068512044369",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  },
+  "P-224": {
+   "accepted": true,
+   "h": 1,
+   "n": "26959946667150639794667015087019625940457807714424391721682722368061",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  },
+  "P-384": {
+   "accepted": true,
+   "h": 1,
+   "n": "39402006196394479212279040100143613805079739270465446667946905279627659399113263569398956308152294913554433653942643",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  },
+  "P-521": {
+   "accepted": true,
+   "h": 1,
+   "n": "6864797660130609714981900799081393217269435300143305409394463459185543183397655394245057746333217197532963996371363321113864768612440380340372808892707005449",
+   "prime_order": true,
+   "n_bits_le_q_bits": true
+  }
+ },
+ "gnb_homomorphism_seconds": 3.63,
+ "binary_variants": {
+  "B-163": {
+   "x962-1998": true,
+   "minus-one": false,
+   "leftmost": false,
+   "full-hash": false,
+   "pb_direct": false
+  },
+  "B-233": {
+   "x962-1998": true,
+   "minus-one": false,
+   "leftmost": false,
+   "full-hash": false,
+   "pb_direct": false
+  },
+  "B-283": {
+   "x962-1998": true,
+   "minus-one": true,
+   "leftmost": false,
+   "full-hash": false,
+   "pb_direct": false
+  },
+  "B-409": {
+   "x962-1998": true,
+   "minus-one": false,
+   "leftmost": false,
+   "full-hash": false,
+   "pb_direct": false
+  },
+  "B-571": {
+   "x962-1998": true,
+   "minus-one": true,
+   "leftmost": false,
+   "full-hash": false,
+   "pb_direct": false
+  }
+ },
+ "binary_base_point_seconds": 1.5,
+ "dsa": {
+  "fips186-1": {
+   "counter": 105,
+   "regenerated": true
+  },
+  "fips186-1994": {
+   "counter": 38,
+   "q_regenerated_sha0": true,
+   "p_regenerated_sha0": true,
+   "p_hex_regenerated": "0xd411a4a0e393f6aab0f08b14d18458665b3e4dbdce2544543fe365cf71c8622412db6e7dd02bbe13d88c58d7263e90236af17ac8a9fe5f249cc81f427fc543f7",
+   "p_ocr_word_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    12,
+    7,
+    13,
+    8,
+    14,
+    9,
+    15,
+    10,
+    11
+   ],
+   "p_ocr_in_order": false
+  }
+ }
+}

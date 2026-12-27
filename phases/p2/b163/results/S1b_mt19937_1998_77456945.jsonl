@@ -1,0 +1,3 @@
+{"stage":"S1b","gen":"mt19937_1998","tag":"FP","seed":78741282,"position":296,"target":"plantedS1b_85","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"mt19937_1998","tag":"FP","seed":82165674,"position":361,"target":"plantedS1b_85","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"S1b","classes":1,"seed_lo":77456945,"seed_hi":83199928,"seeds":5742983,"positions":1024,"windows":13980,"targets":1105}

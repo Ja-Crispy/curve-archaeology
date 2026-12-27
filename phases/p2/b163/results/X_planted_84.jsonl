@@ -1,0 +1,3 @@
+{"stage":"X","class":"drand48_bytes","op":1,"centre":446413564,"s1":446403084,"p1":3,"s2":446439135,"p2":10,"target":"plantedX_84","match_bits":160}
+{"stage":"X","class":"drand48_bytes","op":1,"centre":446413564,"s1":446439135,"p1":10,"s2":446403084,"p2":3,"target":"plantedX_84","match_bits":160}
+{"summary":"X","tests":5,"pairs_total":3.82215e+12,"P":16,"centres":1,"targets":1}

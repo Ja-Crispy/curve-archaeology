@@ -1,0 +1,3 @@
+{"stage":"RS","gen":"mrand48","tag":"FP","seed":47428,"position":1445,"target":"plantedS_12","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"mrand48","tag":"FP","seed":54598,"position":54503,"target":"plantedS_69","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

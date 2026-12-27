@@ -1,0 +1,5 @@
+{"stage":"S1b","gen":"bsd_random3","tag":"FP","seed":95466419,"position":739,"target":"plantedS1b_58","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"bsd_random3","tag":"FP","seed":98114873,"position":336,"target":"plantedS1b_63","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"bsd_random3","tag":"FP","seed":100098282,"position":833,"target":"plantedS1b_40","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1b","gen":"bsd_random3","tag":"FP","seed":100591056,"position":738,"target":"plantedS1b_27","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1b","classes":1,"seed_lo":94669600,"seed_hi":101688800,"seeds":7019200,"positions":1024,"windows":13980,"targets":1105}

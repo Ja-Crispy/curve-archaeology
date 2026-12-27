@@ -1,0 +1,5009 @@
+{
+ "trials": 1000,
+ "hits": 0,
+ "undecided_timeouts": 219,
+ "factor_alarm_s": 8,
+ "wall_s": 2569.6,
+ "rows": [
+  {
+   "p": "0xeca20912cdc0504408f5ab2e61cd0350ba5223a2b581e4642218d2d61a9346c9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd1f5431fb0701b1f46c3c35e08c38a825f1c3f6ab507756093e72cfb6ddc636b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x96ad6b8b6c7e120a44c300ade16902d7a2f32b1ba51ebefccf821b110941bd5b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe549d539c70c4e7ec721f2ba7331e7eb1fe7ec27a516f42d2713e9eae24d6125",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa385485a75c3de5fd1177ac7fdd2915b468564d667588dbd843f434ca4676529",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8e979ece0f33f6bf830be4ba5c5296ea69b309d9084fff150222f2931fa69eb5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xae12322e47d133eb63e6941a0f282817b52ed9490edb287169b9df04b3062a87",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcc77565386454aadbf6139227ad198ff0bbf61c898ec28ae24b525bdef21dbf3",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x999156efab372a521fa752c99d226d374837298e7c491177bf3dd89a46d7ce93",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeea98fbf60a51c82cdd5d8957540a6b26cd71defce400273d9826e4dc0db7c61",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xabfc66d57da5e85f161b68867e50f37cd9f1b84eab1f081616cfef382a1597f9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x951047c565374fd2c5d50e2a3e1f0c30c0be6c1f0cd517e1c561467c723a58f5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xb7f1822dec5518b6be6c2ace81fbdb2e312d166dfd29d4befa2b098fe0fbf48d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcb3776a1cc09edc868ec4ac044a0720eceb93d9aecebbb561d62f00b310b3e31",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc1fe9faf5cc85e893bf6773fa962b3dc789d25efcef799d5caceb15d69ae06cd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe8d065206cb5fe8cb84073551ee0a602b07bce4d83c786354c04e55d33ed61f1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc64864a62dd2ed6fd9c771107c60f4b46839af9388c08d49869cb45913328627",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9aaef08d21dff18f6d56ea1919d6739732c79b62249f10ba86e1f349d650603d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x836edf6ccf60588459f76a694e1134abc33aadff48cc72dfc33595177bffb789",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd108d820e02582da29b515b493a899055329a16797791ec4e80c33e656b8d47d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd6afd91abcb76208154ae965fdd917994c76bdeb7c8609932bdcaf91ed1de45f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbad589978d27ec91ed68d01eeccc44e26257e378cdd648a78371e587ecd47c99",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf3bc62f9d6fec0a7e2c01f488478a82522cfe75b93d932d22ec889e9c6e0f90b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeca59da257c3006c0476cf27d4c4d1c7ec7a0810ebc29a2fc145026999a2a277",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf9ee438eb092b171d48d8a72634e3632e943032188ef38a12d1fc0c6b29dc117",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x99ed777ac0bc2fb1270de91ecc86d1cb4c2721c10bbd723dfb801a13cde52dcd",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc50dfc1d3d214745e2df5ed87b2ff39763b9cb35fdd961ed107b833d87c584e7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcb6cc0d17b099d17efc40da554dc4f3c878ecf4bbb32fe38797be5918fb61615",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x904900d5e23859b58c5cbfc42f061940ae97cde08140e6e26ff33f1499c7098f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe8d246f98fb0ef1743ee6ad6b42ec2bb4f2cb455c17ba3ab9656e1d8ffbd7ee9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xecb996d8633bea6587c35c607ced449e522b62632406abd3cca25bd551194a91",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd40b6f70508f0972dc7503e9ddbc3f06a0beff1bf4ce327c674ecb594e668fa9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc276dd50ad3ab9a7c97fb189b105416e35e6450cbad74c23689a22f6a370c831",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb34da9cb54248b2187f6ea3ac8ae2b9c0b2c47d19e7d930d18a91226850a5759",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa91390996712d2b65b73f7f4b5220ae357f569d79424207916d384c9e4a399b7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9ef400a06ffd77efde345532c3217424e54ed61e9e9c75c83cc2e79d222100f3",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xde80df6252d86d5ab81531adc2b2dd012e70d346283b10c105a292a76ec373a1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8930de087113f8a106cf4f8f42a1b1ad7debd17fd826a80d76afe3f2fa95b95d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdb4f55616b27857df537b5324085f54f887a1366e1efd68ce4fed73c2922ce07",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xee169eca34aa9e829935a665dd945b063bf48c817bae4d940b0505ba9c20b63f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf3af73497f9882df76660c3d934bced2989962765cd5017a94739862ba0abaef",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe34352f0b98c7e2941923c631277c8498231b0e3e2b9305a3d40232eedfc305b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xabf3c32254a3c5723cc2d6197b274d18d9dfed2a6ffb0d0a3d57c59313aafae3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf4c78e527e172482160bf97790c8c6ddf93bd4b89442d3a8da96f6831d6b526b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x976cd0a3fa9b07cd909e7421ac9b8ba2eee3fe9a8bd69fec3dea3b28f90f0917",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9a0800fe69db83f4dd69f776669db0a51992dea99954398512ee3780eaa49d11",
+   "chain": false,
+   "note": "level 1: no 64-bit prime factor of p_1 - 1"
+  },
+  {
+   "p": "0x872ebfeda2908758783abdadef08a0637941bc9065fecafcd495224286a57293",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x81cc5afb9e4a8319a50b192172b13cd0bc4a37a265ff32b3f08f12bcb0e69959",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x85b0134f69c78600a40401c353fff1657ed00e3b577058f7010b1ca09efed507",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9845c4aec000566892ca284e255c65e4c136ce67c49686d313e3f5cb235a2b73",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd4224b680fe45a1cd8e589b24003e2c1a11578661f1230bd13b21271b16567a1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbdf77b9501c7eef15a714b75e9745c68a5bdf9e3f092e37d31753e4217634b9d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe9a244edfa5e5d487bb64f236a16bdba8f8650256575a4884a5e4146d802e293",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc579fd4afeb71710c51c5daf4494117057b58dc8cdc907fd5f29cbcbb88a5bc1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9d68971a381d853352c02bad99741feaa9cdbb9b373a48d04c8283718d38ac6b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe86562d9f252693619da27fc449dc416d4edac27a324dc29ce942992da90564b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9caafce4eddc1995f37f243d34bdd0e47706dee15d59d0d5033c7f34beb3ad33",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf8dd6bab0cbfea928d7b6730bf9ecde0182dacbe6c93cc2348d361cb1671d94f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa334bfd860154e7ab23383f48ddb2b9e82a45ee760742bc69271ee70cb71b0e7",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd26ec2086010f77fd7a73c918d79d0d988a48ab3a25fc594af7b09e77480f7fd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x945916c61bca292cb22764758fe058937cfe22c4845a1579ab1584d49fb06fb9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8815b750c6b15351b706a03f3be3e8e18488f00373ddface91aeb0f480fe6fd1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xead76bd33d857732616adbbcea82aba897ff815d944980a31f167a508c7bca87",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbd16d16d7b959b8cf472fe8beda2ac2ee4102ad087a9fddb95196d8026990e61",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x80d5b1b5069dc1f7314c420e2ae9b8601d8b6e0ecd7b296e6bc68f35faccede7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe6d95ecfd5b9bedf0f0c30a658a4008fac454dc75d01421db5e512747515235f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xef750a7bc82fa992e48aa3cc6bb11ac55098a898fcc5ea3c7aae86874e7d0165",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe93f115effae0926abad6fcdc41ce1aa42d2d06a1cc74cf1b0fc1c644c539f97",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe6caa40c0469c7682b4e8aa479127a6432cc80a9ddeb00671298d4dab4f2ce4b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x958073b9f74470b8f636128145a8da8b1b30c0a7604d4701b2ee9f760b747ccd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa172c513167fb8a94fd1c3a2d8ae37bd1405d60117d4df1fc48da9dd14e846ef",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdcec219dd04f11f1898e1fb1576e76859ef4324f3d9d1a252f33af510dac02bd",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xadf9e7c947bea8fe5c55a711a3c157ebb06fc52cde6038379737d67608a89c9b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe6b282e31668d4f25cf88026478cd859b4b148046a4b7694a1dd57820beaa253",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbfcd99ccb01788c142f80f2fa469576b1dde901768e6148fc806f9503cbe10a5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x91dfda2c47f34b0b08f6d7dc873e7db83d308e61f382837f38f3bf1fcbb0d88f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9f2bfb6f28a34870e2b480d36674b7b030c5e36e8be698264904125fd86126a9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xae4e6d103605c781193d573b4526a19bceb2727d47cf86c7d5d62194c4fc235f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8e3121f71080519e2f709576d32147554946687b34a3848c916c32f8a6678957",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc99ff1659a88d05652f2b0a4cfd5d11d284378211810b03bc1e5edcc81d41dd7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa90665f6265d100ad9423f06b70d66d5609d504eb0f0658e6384f17cd689b709",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xea5ccde15be49560bde7bc2180cd410bb871cf27ab0901612ff88bdcb7c686bd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x99baee04347320692a3ac7c764eb0eaad7b51168abe9f4dcd6636fd0ea5c02dd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x89bbd941765c22fea8ce8de310a5e0229d647ac31f14531fd0c90005b4aa9af5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa493f0e054fdb24a25ec7a37f8051f4b379f1b6cef02198116d49434947ebf05",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xae67461e2c5887cd02ae2f321817c207366122f45a2be05ea18d088b3f13a5bf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa0ce1dc98914f48ee70a8f96283222709927bc1b98bb7bfad11fb6c1df5f28ed",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf50d74a9c75aa34f4065778f010c7ac3d1e52ef19fab071219c2c577ce799a25",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x90a3b1f960521b7ac5f5b309a515a49d4805c1c7eff826f46433735fc71acdff",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc9c7b04cc638d1afc1b378da3884a5986814997f5e07d300109d949306116ec5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xcf01f7f7ab010dca3794a40cfd3d35306b30598c6c5fff985f2afdcd1815a489",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf7a6fcdcd31a8c246de718ad438cb9d1ba90529b741b3333ecce4f1f0f37cf7f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x832071b8ef7db412d5694777ba40227c3379275870622fd40b444a8c7dc4e4a1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe9f031e1f53a2112804bcfdf7c51aab2d73935375804426846e7338b437b3145",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8b7fb4a86d361520a1c0aab03dc54cad30d1d77ba9c8d2859b7053d80a88d401",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xedef8b5d1c7ca55247310fb95e71db283158c3ab214553971750828ac3718bf3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfff5c0c80bacbcead84461a2b2f447cbc234f959ad14028c0fe13c4302f4370d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc244573510516987be866c53e18585490a7cae33b45f033ff59b22195dfc2073",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdced7c7b0753ed85bb043bf9bb5838baaa67e4094dfbda152064b7e0ec2eca9f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe0a293c942614b325480938ebabcae9089f44835e5c250893ae52faf650d5fb1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdf36e6ede5712fa9a134cc27c763ad9f8275432506966dbeb1355ef403964a27",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcda93d375ea3a105201f8bcfa6103dec34c5e1e85c9a56df0f052a36dc6cc7ad",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc5bdec02d19ec0bd9918131a407e70a68dbb2d9b5b1ab8382f7ea633127ae425",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaecdec1210c64ddca0abfdfa2b685ed7d5ac4c87b1f9e66c8832df686b540c6f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x86896894d1abbd5305753ec438aa84c32ed66e73cf5f50a1ef61caa270336323",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8bc191a999e3cb65024e030dc9a6fdeb154fce3f116687a80120c223eed22fed",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd7a2bb4ebd9c03a7046401a95d045b4be244910cd63b4426e2e1bd61ed74c0ed",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbe577e0586996cb1ed092289d50629ebf54d1d816b65dba4e6272dc428f2c807",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x837b88f42596ea77ceb58b8a2354eec95ecc73b9a33a68f8a1c86e26ce8b6bd3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x93ecab56bd35ba86add0fa3f42f737e5940ab12f0cec6a161d76bdeeba256e23",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdff67be9cf1d20e422f487af9b09c8e1c99dd57042bf2beadd62200a5a14adfd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa34f2aba4a711cc30eb3c52b2be10aec1a8d25682870847b7011cfb8676f5fff",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe0478dbac5062aad5fead9cbae4ad7ceb107eceb2b13677e914a45831e121db3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc607a023870e786161c35cac86e23dcf6b3dfe5a8b0828a9bf6d4d10611e1679",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xee638e127b2dd078396bc33178277b5b2a02ff925f8ed7c09e31e2b93bbe39d9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xfd007b7a3cd9afd561bbd3a45d327e553d8fc1c627070f309d3b6ace4ff36ec5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd4408cf75a4e180cecfc84ef1757967991217382ba2bf695657a617c826fc591",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb945d3518979470a495d224b5e2f4f2bfa995f70ebe3065e5bdf94af12b4ad7d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x95d21c7df605b19073addab885a0aabd5e0240f5d9972270b60b77443d65c5f7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdcb2f8e9cca3e20734851bb105dc4298e21cf22bbdffeff6c162ae287973bc31",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc455f63922d06714c7cffe924b188b0629e30c308a718e0ee852348cd1103653",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe6ebe55518a2a7a0c9dc9a5db6ea39fb24d994bbbc7ab695bad0f6256bdb014f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb37df4b1a9c412cbb25f301586e67d3efcc3ca6886e6557cb3f0df2572e5293b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8f7347edf751ec170ee52177464aaa93a4c2d2e7b3b232f43335ac01d063c4ad",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd2d1c12c75d7577b0c4b0025cb3c14653ce5e9e2d157651365cc4776febd06fb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf6d55460e92f5eeace259a6ddf515d1321a98dd8def93d9ae47fb6b1877b31cf",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xcb4941521a702c949939c814621c839f7d1d787ce0dae3dca33cde40a1f1ddd5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa2500132ab1c795916d2477983a0efc9edd547d71f1bee5a285a15759c19a78b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xff686c0d47618019795f07fe360de03fa10f895c1bfff88610ebed254cfc9daf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xed6fa98d769e630abe6c6c6b5a07c9c2e5dbd77db776e0f2e196357c61d340e5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xafab09e7c84ed7ad6c57048d06d32076b51b2181d754a623081e3f00841b0a6b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x898a5522b627b76fad9aad236b9ee9f77c9cee2c2e5c13a84084aa35e7aec311",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd7d3b62f86d5c91acfe90d5fc4816fdd92e60b12143b525b7a8e3041b0c95157",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbd56586185c8a3379cafe68be23d8aa1872f66035bd0d64c7fae01eb206017d9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc42eb3058cda86cce1a560302f33efada0efb85747f2ab35bf80b4b59c31932b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x892803bffb06d1ddbc3282a693dc5e4412434cd6ff24bc3c87a35222ed6f0ac5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9012bb4054fc8ab637ea0e7aa2e8301bbe4b1ec012c98ecc6c50ce6700ad120f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbfcec55f94760bf08c824170e1bc8f29fa57134cdc77effa60c4b82bc6943517",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x896366c2a585239e9132a82f4dde9d5b47393ac2487dff8f2cc9bd0ef2641eab",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x87c119d9812d79234e1531dc5645fd52f53aac4dd5058cccbcd7e34afcef00b1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbc0f78499b2ad21a659ffc349d3e5eed08f310966568e1e214c640bfd3185e5d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdba522589a9b706e26656c4f0d1e90cebd2e3b3254ed293397fcfc4b9e057d5f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9a9ed4a70d705e8ec5f40576750f1f51ed96e13606c6a8ec3435d5b73fb1713d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf530e93d6de71a20c0426a30473be9f58847a8b36f2408a8923fe09be615df95",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xef7afafdc7e28761932da01149ec1eaeca38aa8d891315a16492320125d85423",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd1960f206a989ab8c09506a5bb58479db6abe4fcaae4e6b112180ab0a6debae3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeee34ecdbf2f9ea8af481537385129291f74f644b14593dc18199d9c1d244315",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xabe9214669e0fff857c85ec62d6516e6882268a779bda9da24756e0534c416c3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xce6907e32f2ecfadbda110e13958282c362dbff725804f25e09469b6cf9cd4c5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa4ad5b3c41debf29b1a55f9388e190c05a2ebc53e0538941d55e80d6cfd32bf5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc5648186bd6831998f876fecb864d18bf5dc075eaaac9a56d1f1dbe3a8933791",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa7bce34c3960c9e8ad29d0af10fa7e3750ebebfa92352677973aaaf7968edc39",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x98d02636fb762ed9a25a4ffb27961c6897104aba00aba2e2f94210019448167f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8379abc9d83fbd1962f7a222270b619598232586d1e73d7e8e46a6d9ecca89ad",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xab5ae03e8b8c77832b1764036b9e789eb76f73c7b34f3220691b36482ceaa767",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa489e6449f9dbd8d6eb4c278ddd9ddafd1c10cb182ac2783f2a5457244ed3881",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x89a5b2d0d9d4efdece455ffeb99e75e44c51673a4b290ef986dedffb639b8f0f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xdec0f9f67ee440b380a87e36a9dca42bd439a4dfa1cdcefcba831cf76bb2a0f7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb019b8e1fff08c69a75d73af5b707af0515d0a3cc0233eaaa11fcbfa5a26b1bf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8ebadc9e165007ed1b35ce375c4ce5e27743cf195eff89ef9a3fcb69515c9675",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe1507925b05eba40450a78a495311d4ae400aa393f71eb9e60a8645f88311a6f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x89cd9042b511eedbe97348590a553b7d0ac51a7f529828793fac2ce0fbd0b7df",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xee60022c9d2d2ac55ab1029ff7f01b46c07b45d1f679e12f4c46657dca523117",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x91d88063718bb327614ec90bc1cdc57cf49cee60ad1d47ff59dda8ae5fc4331f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9db7e35bc2d87799dc13c6df59708d05aaa4e62a37c200e51cfc33c939fb96a7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfc311e3da9bbdbc246c151123f9379b5ce382bb58545e618f202da3c1bea055b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xb5957d1a7becbb5ff9025eae6d81a42f5bf886110a128502d7c05518695dfa23",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa1e5d989cd645e04d4a601bd99e963de6335148515057ce64b16fa3af6f6832b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe1e9531609811a585da83cd706919dd726d9d90dce415a1997445a77be63590f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbd696c6a85c7fd9b2aba52578aba0ff0eb32ac4ebf084b572ab0442627fe0bb7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8666af72161aab6d9a7b1965d5807d8c5235818c13fd3144851b1f68d65794b9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x868c30b81e98cd8a65a1c46e64897b90f06c69acea2e74b707ed9b1405dc7ddd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe01bcc5c9e72596474131497786a445f8517ae3eb9acb334ac5c4bf59d7cd457",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9ffda07c252ac4c636e3a1d6fe9783e9e67eb4b14dc9c8ef97bc9a5c9d7760f7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaf03dcf2343ebb05bca9efe739d027be2409241b5a8b1c0df7a72c1ae90be02f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaa8732255a2916f7caeb7706a845c53957bb4d8f1c59f87cf88a10557952d30d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe30d642d32494b4e1f1856a2db1221cbb3a60cf9d6c3280d1d68abe6a0f461f7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdcedac1c276a7bfbcb9693ac16d80fa96e67bb608b8933bfad79878461012973",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd57e86a5aff731442caef8a5131b81ec6e462c0c19bba9a5dd538ac7a30bee3f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x93c48c193a204326a4e5f9d5c332db58c886de2dcc1841f57c917d5b42fd4207",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x98ab867a82e5c831943f1c6396c3444fd054ee660051a5c4463abcc165921855",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd4b4ee220cca6e65a23f5c3e0e08cd6b3c77b73d112541bde6f4c830ad6fbed1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x816b7c4f39e36c363924b8668687d62352aa30bca5fbe10aa2d29ad00cacc999",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8159f70f6d159e68da657736577f084b04f42f5f0c4e554dd424a898ca70d17b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaffbb2d2745b07ebc7dd0ba4c5d0e36026d46e6cfaace04321b7979a8e5fb9bb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd05a0fbdf6b670b413c621354af2298714c399d6327f18cf844b654749501029",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8516e9e04802d0fe291431ee8a3e34e13b2e0abb856928d0f9ac4cfa66cea501",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe1ff2e5f93bee8b0be2d2bfee3bfcd6c3c3c9faa833a0236ea1a018c232003b9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xac4781f0c56c91684530c11647bc6e939cd7c3852986b653d794db7eb7df6f8b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbf08e7f407f2a04657684ea33c2cce8346bac8931e7e87cb018a3d8f249031db",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xb426ed572e072912a94982155a82fedddbc041b7ed1194e90c761adfeffdf86d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xda7040851cd8a1698c700bf5f6911413fdf5fcabd2e3da0610f334472de06bed",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x941f4cc23a4d6855f2950f6096345a47323c7286382d9417f1330e9160ec947f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa8ce3e2421e43edf25fed3ce281d79decbf561f2bd7cd0320cffdb28f5240b35",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xde6e39bd9c9ba2fa22da8dbff93fa006826f63f461561748664921f1fba64c5b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb649cdb291a596a1cb3b798a4f2ab372db4b0ef2562355d5f979f96072de7c77",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd652b8056c35623bf37db71e0d697e5cbd2b9c338ef671fe9ead30f54640ba8f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeb7f2b3e9e6f42f2122f34005b59225d27f6a78f51ec13413b7923ab26b77145",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfe05427bacb1c1f283289fe8f4c949a54ec18ea10e8f06fe713ee725e6ba98af",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc5eae09ed5c28770a57882ef3e69c9e08639673574093c6feced99d55605431f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x97513456dfda5d3a18af7ee0cb1629afccfce857e7c6730fb0c5187637da2849",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa49a780d6943092632a6ba5cd4bf2a7b797fb16a43a5ec98bdb28fd183071ebd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe2f0a40c3065bfcc25bba746c35fcd7f2a72019d694c8f34d8c7d7d7ba915ae7",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd6dd60de16e6ac72217e4d25e983b9e5038968db3714a1e70a49388ad5d28eaf",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc7b96b582a22f35847f919477b15849d8c4bb75f54d227a42e19cbc717243b8d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xca23818eaea3234b06fd89e4813669f817f335e7731223b2d54be340ca70c1d1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb2492caa9910a8bb6a94f88702567992130a59fade08eca355a4717d5193f17b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xada51d29f1ec2c9c02739130988b19a5d51cfa5957e6a48f2930caeb3bfba14d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa03ca437ba8781dddabb8c21eb38a904420bf1b92835c00f3edf76620831ae73",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc3525c054c22c08896e594bec41f67a1a71481dba41264587a03029e86cd95ad",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa9fda2dca0105c76b9ca1b914e0537f7da449a0df625999302c566450b825a29",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd2a87e02435d8d66d0931218c56cf153f10f0eaed6cb6f0ac10f1e5138e66275",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd29e0fd00a2235d69f15d75008630583b5f1a8757510ce62486eda12ec9242ad",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe9064149ea7afbc2cedcc020e08042209cc014e96b01364f32c40af6197321f1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbbb7b3b72e1bd41d4e15158b80e9336bb098954983242202a5bdbcc98b8a116b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc3d5d4b748cf1b894aa23e667acf0091769f1c655f9b1def3aea39f7b9859489",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd7c9fac9838a529f58b4e7e9d4f7a55704930da892f71352f119b7980ffb051d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xfc240eea2bd7a2d59b6587705e035a489fe8fb2accb564c4ea72d2602c23d679",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xfde60e6df51fa125dc9f03abf1c276920f889457be816643d3d7105aa9e23255",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xad892583830b650ce8999ab5b4a4da39dbef5fa098b225479d7b9bc9282777b1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x9ca047d96acb0dbb7d6c0a6749911a7c9baf28a9f45d32e7169b575ed524ddcf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8dce3820d5d6e54b311b07c7e94cc7548e5fc451a8797b435e58d5e9aa3ffe51",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdee5ad2e993a7d7071b49935cd142882937f43c608a87afc95ccd167782cb8c1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf2e0f6119d1b6384220a0d50f894971233affd4c06534bd08cd3c0ec52064ea3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8aa3ca39e0d75cb6080e25784a2a03e667754f74bf78263be60415cff169de7f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf261f72deaa2a94d9d1432bf778a580d536aaf402a277ec62de6e4d5f5cc94b7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf56c297278e1255500e17ed66b53eb73d7c541f97444e8ce2a39a8cc07195d7b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcdf7165cb1b52354e5091a0028ccb8e91161b6d7c28c2c35a82d6d3f3e987f55",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa77094e3dc9464ab3010595be28d8ba22939e1ad1a8137599091d31af3d72551",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9a4dbc9d186c01f6af19d86fb6a2fceeb96fdbeaf0395725f02b3e72f18c6f8b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf94c3681ccc5edf839e14754a86b810a9ff31b1fa1d2c6294011375fa7066b2d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd59b2d5fcdd52e4e8173d93cf2fdde2853902edc2187a1df92daa76964af723b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9bae95ab77f3118c2a0c4aa33b79487ccef8d4b04af5cddac7af0b9965a71f39",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8cd9708086537af509213dc2309936d7f08a2e52287bfc880f74b199254a3d3f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbc7907c049d49b5183b8dfda4f522d7e133959c95fc5c229ce6199a20429e7bb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe2facc2b3f0fa67e0bc6dc82c1ec0f9b3632cee02659b5066d38b27f099f9a2f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe2290f29004e329bc1573394e067f0f0ef9aab5f20c67ccd860f9eb538692345",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe51d8a11a360661736267da9fed7fb56476815847a92bef14b566681b36f1a39",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcb822fa9c6e8c1de31f7d68c01a32bef34c61ebb28f19678a97dce37f3be9093",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x824003a5ecddfc822b1ef470fb37889d22695541dd73f751e1ac92ffb6dbbcc1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaa1793e55f6926404cfd275e9df59ce4de1e711f7dfb4bb8697f65f688b6f3a1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xebdfa4e7cc117797b477a7705640fa3215f4b845ef26cd94938289e274fd2747",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x996b91632bb65c194709595e6e602213259bd67ec291d8647c9b68f985dff707",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8eea554d92041cd29a586800cbe28d64cc5fd3599cf5babac4997d59c006bda5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf922cc1a3e8b439802180cbb34e65a595b40bf95dbf776418788df52b262084b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x98def432b416652d779fdca9a3032a3f54f6000315ce8925dbe464de027f4df1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xae2bf4a7d36f5fd846d80d00fdbb9616a5dcc3b0c0833017f4cd6197d23b16e3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x809caec65dd846fc7d0c1f943a075763f72ad778e030b79022a6a3c1cdad00bf",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xdc0915b71f564622950db04fbb40bf1531c7f9331d3c7627180e40999e40c4f7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8f3d6934d9d278b60999ea64e564816c2880967f6f74c97eb6dcc5e975d1dd35",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xb70ad8dbbc8eb6976ba0b40be6bcd8fbf30d538ba2b38882a277c3cc3655102b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe58c07dae98e8d8cf6457013c5411d3f947965aa5c31a28c09c1f1c0bcbb6cad",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9ad2a05c8600d030e98768017341c1b8736c4ffe0cf23b599a2a3b962235d979",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc845a6f3989a20feb6b131d43b3e2ebd4ed405257af4425c0881c196b3942215",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x972eee006128ebb5904d07225facc41bb7d6ce796436e6b0a76479a22720b255",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcf178ea57ffbcc6b9fb12a2a57c1a769db34b3a07844134dacaf38e168945587",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8fb60513e352f64a0adcb25210983e165fba844528e6a4df31355118a26e9213",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeba79f8281087cce0b4a26ae7e58cc983b9a4d3be0172775baec588c218a04b3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd901121b5b02fe0b873dce9fd3120360a70d5161069e1f19fe509e91aeffffbd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa3660232c2a116d73cb230b00e7936599526e6f1ffd5c33753edc0818a1d88bb",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa1a2f63eb35d95daa94a80db2ddb969a73bb5552300b23b09497c124be2c44d9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe310e32d5f0a9a5ec657b99caea8a5b0d6dd3ee94f9eaf164596f6f34a878eb3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc965c89af66fe50a294f4fb5c146e6cb1c6b5824d710f497f00f30161da27fbb",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xb9e3c7aeb8fda846ea8cc4ff416ada89a8a715bd01542a3175f8df3b49187a29",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb0426c00511d3ca5f39dc1ad51782b3433b73368b4e1e795e15ea0e63824ed77",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb1d46d5bd68877a52ea2f81261ca06152f608425ef3e6d7eacf0e181260f83ff",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x94f50ec2e46fe7a15133f4d1d291ac61dbe83370b2f241b203d2c9eba825fd75",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb5c003d2dc05c608f356c08598890803745a5974dc780b89eaed4abc7d065813",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe6ef72c492f80789351ccc0850375b0e3158946b49e17b2e1ac98ad839405b6d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8d74f9da3dc0bd04b43fbdbdd39095d28c4d14f8afa826e1d0480a1e9358b465",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x86319203f7b0d21f08d6681636f8b2c3e9a7a1602bcbaba6e9bf63bb994b203b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd76a49d60bedcd7ec17e9f0b46f83cd9f23c5c3a5ad849c8a8bcaf64bd067c43",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa9e698d56cb4acfb96b007b76555c521874ffa0d6714b745aba7a53dc0b10f39",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xefc3a5bd7d7d2738b1939c1ffb7d4d13c4e1d51f4f0555837088103fe7464ef1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdec4f6822d73e313f65119f16379d1dafdd4e2c5dd6095e8bca57ee0d6842d3b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdbcd256f1baaf9a10f87468973592f3b13f678782d369fd9f742cc8712ec26e9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xff36593169ab2d558d2392cf8867a6db40ce99bce85deb778c9d500a08f6f2c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa4f60e7034f4809065a247828f66d21f9f0eccbc9c69aa323edc72ff6722659b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x9c8835a856d582bce56a485b914db6eec08bb32ec2794fd1c941b12446aa524d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd2970f718b6bf772a8c29ec2471fa44dc2f47c560f95b96fcb7269102cfcf9cb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbc6efb5afb95dad10f5262523aca19f3028792d7bfb081dce259bc0aadeff0f7",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xdbfa45d143b2c48854454dd5c87d5addf7d4b0f701101ef0697f603736adc6f7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa136025a9d6d540c54a1e27d06b6d9ca2913bdcc17d16a707e47240181023933",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb47ee9a854cc085d8e60673c8c381560f627c81041034746c5f155f1468b08e3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcb12459c630dc23d82b601bd9f0f0307f7190c878c932991e7ddefb2ae7e11b1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xba9cb6f7a648f16fe917e1cf1e44d0702ebb0c0d2ed0da0c85d33f98dc1def23",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xce0dd7f08ea2c45fc0e57170b551859fd8ac0ec9cbd9fe897fff73bba69ae4fb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8ebdbe812339e95ec1db103d63e675c0d164c620ff73bf414d0b5d6e446ca0db",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb7739f836f078eecf65f349c540566785c63f4b87bccb21ff7d7cd07a8fd9dc9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeb6af92277ab0be04e3e2de6a45a509e94960f894f8c6d837601f0983b9ce2dd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9c2a7f6fd5f30a39f7c4b28df290cdbbc4e05b84c8d86b1b91f389f3df552f17",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb902b00d9121a311234bc25193540fd29cd5a7225cb6750be11ba219ed744cb5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc8c1e9ad71157ca4ffad8b0246150bb3464c0f00c3dcdc5625079e9d359c8571",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xec601b27b96d864ed2385f2bdd52da0ec9a23e740e6a66a2784a93b49f71b0e3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x88034cb32cf550a3982d9a3232161931e029eb12232eeea3058d541aea717a49",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xdeb718133f200b9bd739d549f3c80128baa5b043ba98aa786e05368f0a1a7e89",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8083e449c8b122d2c31b5a6812a8e6cf24dc9610020928ba96a8fddb6ecbac11",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9fa22a8dfd3442df3f5304f1bc48c5973036a31910495a498fe6acf2b06e36e7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaf3e4f15a3cb9fc3eb36705d1d9bcc65451a424074f6a552574f89164c41c451",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8509929db09ae0b38851cdbcf90cabc11f5c99c332d71d590c81313d289f3fdf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xff3f0f5fa0722b49e1c923a43d51962ce6c78ff57659b656ccd6f55b7e321ad3",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x88e180b06b8393d3b1f72d9723e6a7c4777353ec5fe81445a60e2a776355bf4d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe7bce569018ce8924e6cd6e360e9f3c7181848d1b6dee5a74bea772ffd4d5dd7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf5bfa04353d1d0eba4e6ad1ffd236d2b44d84804633835f9903692ece5b6d6e5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9053a063a86081c39ea1c777221928157b198a3784a07df9eb4a3fffd8f3b31d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xabe5ef29c66d203461a57e9d2a18b6ef75100d52c2585ba4da9a2a52ee2064bd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa05123abd3db51ecf0c5de70569b1cf4204327786ba745dcca907bb5569ffd55",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa1ae7dc29eb1a7c0d115013077eef7a38954e88b473c6094168b4ffe12fbea21",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd4b1128680c847e402c051a41cb26e26407445645c8caa46e3b27a639501a4bd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb18c7f325187293f2a33232c8c7cfdc7a819c0a8e53f295b968978c91565a60b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xcd2151c84164ae71f5a6c8d5ba593d1688deb0b76968ae3b343c9a518dcb2fc1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe79634bc082e23c9953772f23f13940cb17661dd11ff3b501795a879fea55619",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeb5293d0dfc562161e5a00b1e1a109febbbaf6bec8a919de4722924a353e90d9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf93633b5f3c481117447807eb041b44ce44652de2fba440085a8d4959f1c3f23",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xcc537c219fd8dc05074ef4e808636ab5093b33ac9cddfb7b648ec6a03868930b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe013c40a048f7f7132b8ba940b807cdc5e4889fc0a6b040f8bc975265a44ade9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xde3e2088db38bb8aa016309275b21ca62b58ba7a362ef9e0286a34a8afca3539",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa17e9cffada37d1ef06039abd5ce7fb987ab028b9c316f7e0417556e5e966f4d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa5c009f343de3bb24818b766649d16d8fca9bfa2be5e3e6a91b7a984053bc941",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa595241d739447fafcc2fb9f1a04b5e14789acffe9fe50864c5ab774ad70676d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc5a029923f4db69c633d375d42ac0639a8c6fe7227eee97371635f61baf30a27",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc99fc1e060b5e7c3c7367c1c5a964c816880620b1688ead15d2cf8a987ae0f01",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x91f7dbd04044bea050228db4869e5f802305ededca64c20d00332547d8fa1001",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8439814db76bfb72c9964fe6af3bb7e7c67ed18a2e22d76dbafd268ab09e9123",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xeef9e576056a18abffe317c8ca2c1c68482ffd705e025c9de12b448b41e3a2f5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd241def31ae533d40bcd14ed280590a1c18ffed6f0d0a184ceb6019d0b75b15b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa8b49462f13bf3523c371f1079e0093bc5772d315a2e6486c1ba2d48892ffcf5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe1b5a51e2923f8a8f94bed16e9a829bf3a859c6e370132f5ffb63c04f12718ff",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd09c4cdbf47950df58819c3a10db58a07c513fa9b1028d726e2a0e880553bb17",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdaa429a16a0c82e6d9ee37f313d9140aad31f6056326a503cae55e659f2da9f1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8d198e7bdae1031ba54520d0a6b1fd49ecd7ef14925ec6cdc2fe49b720f29717",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa0278b95e9a291ab8c5eec053bffff6bbbedcdb8c5eac2b464ccc7f254f68a65",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x959ea498edc35fed51696cb49878deebe0be7c5796dd885d34ca2efa7d189015",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf44278550cae40c4f5af2f9a6839f199b25b7bce2d6f4193ab4dd2a68e91effb",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe063fa378df2f7a2f65ef5247660c0f2ed4a17f6f3f8f83bea5290810530bd17",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfc582ea9ece09eda079b7ffbfe3cafa4f2312dff14297a1b37c96e1964f6edbb",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xecf4f806593720908f402f592a8d3ecd3ea62ee4bc42ce688c0181b3d60431cf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xca24fe9cb240db8bbbad454934672abc0ca7bda3c039cf3117f7798399d55543",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x99077738f76710bbf76ae134aa13e8de8b224c432afe9030767cdb98c747214d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb76cb66f9e7b9ae34eed0f5a9f93bb751700f93a1f08956d0cb22a75c63f07c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xabe5ef89895a17a7a500eabcae6473680559d3a28d74ec1b6755f9376da7f077",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe2a058c039ef2196adf09bee9d466dc9667f71fec7be422109645b8caa8f7f95",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x96703cfe6d19dbe5a42159b5d6a59146e296e34860d91e057baf4f1d806efd81",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe80c43045e6435a9c9f1e1634dc384b04fed4b6b73ec497069fbc6958129be0d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe475c819c84d5a80af48c92d0f66c865271e1e9a2a9fb4ec752d141e6b29796d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc68ce02fe8aef3d27284195efd020103dfc8f1e3925cfc68ba63b8579c29a6ad",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xae2469389e8eaa1d8d774efb8bc76b3659ea18c6977a25692a0cbddee166e361",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8c71039d9b68e744dfa4cc633d069ab3e8d56b1abf11193b325041943837b571",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x88f21b21989f7a63c3f72e0505558af4af2ff8d076fcbd032c4300ece2ba2647",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe812637e4bae55c6a56560a88d3cce07eb16afe973831900fa7ef5ef278cc1a9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd5fd282d3f679aa333f4074b3aa8cb65a06fe3dc4f688d7b4b259a67a872d5a9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xec63d0c11db3dc563c58a349df570e54bd095b4ebdee0b057e9602b56c79a265",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9c4b39b3c621d2aab2cf77004c1ac4b5176412c7b64a5a4091cf8f83bdf4abe3",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xca392df2c25c02ec0def91ae33edc47fef6f9c77bdb9cea478fbbdcc64af3c81",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd610b5b340d6d76e3db15e77fde2bb5dc0c41b71d1e5db1dbf6c7f4f49150219",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe64d53f6dc6fc7324a78223dc58d257f0155220914d4b3050b2d434302437ee3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcc2fbe6a9df2fb4dac5021e2b41760c77767b787a659346352cbfd7cdb51ac87",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe025038470cd299091131b5a9c502d31faeddfb9ae946dec68e98a3e3d040ded",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xba4bb388fb40b09136a110e879b636268507c58c500adfb1c66d27af2ddfef3b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x96e0acc475d9be62fc8abfde6a5a8c7cdc35facf42999b9ac95625ac1268a83d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xfc04e205bafa5a0d3b266f4894285d61e2a0fd80b1a1c179a1fe80376554fb5b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x802a12b28d26dec33c4212ef7e54ecb2cfc4fdb506113ef73b9b8078d43f2c9f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xde86aeb9795f5d5f8f3937f4848ddfbee799f2d391415cbce1d726c90b68ca69",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x84b6a26d9fc6bbe35f1219eba080c68ee853287707d608cb2d9edb65829b8bb1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe3e631dcbc5b05eb9fcee8b0807b5249cce6f32b427c05d1f9fc952b3ef7d691",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8740a7061605e955c73e8f71e4c2e5abbf37d2b8026aa6dd1b9c207dc3c14779",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa0ffac014166923dc353dcc4c41ec60c21d636691e955260f42a702e93828d83",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc23a619d1d31e64ae51d206dac372520922f9bb88cf74e127c24c01208c3bb2d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb3d72ec61cc7d0b7aa81de4de190c238d71d0934f3ac6a48a68b0440aad7a1cb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb774e7aff4452b16da8d27c84b13ae9021e1fe3736fa2d05bcd02256df7a0d8f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb804083836e17edb5b63b8db5271875e5bb49e4847e85a1b401341f9bd79f4bb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb8519837e8804f6f0dfa72f6d34b41e289769d550ab9ed8b3f2f64bd8748ab89",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc481ec49d87e5f92371dae8ab405d608ff08ef6deb2cee40df437ed4c9a4e343",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc7b6d769cd6c0f157d07241edba651a53d2c313ba07d2eeeb2c3e685cb9ed25d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa1dca89bb89c2fa696c845b3c76a1a50028c469ed80e34959933a2e0e0fe6dc5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb7e0a4c0c8971cf86ded77cd64fd6da4fd08f026660fbcf1a27beb84c5e1aef7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbd30ffca8acb320d9fad308f1b7e0c6b1f959fe11e2d6f094a7f63bfbc800d75",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xee6744d356df1cb454cea690fac3bf5d10c53387557b66492d45a6e3f6354ac7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x90d89a8b3adbac7021cce2386a29bf068cf44cba72475a806d0f2cc7f368db2b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x865b7954b061a950e9d1b653889dc742bea27acdefdaadbccd693f7661d1bab3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9f07db0fe4f961e34a0dd820225248917f97327c178f09d84262abaa97873b75",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xac8be4cb8084c552173423c843fe2dd77c617efb9b7158641cea9f43ab5434cd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbaf5c0561818c2bda393c6adb36199e3847da6176fb9f2aab3a5f1f349d3ec03",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x96ca0ddd2fa3bf5cab1c88a980453aaa11751c90ecdd968b8aac9ce94d4b71c1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x895a41838328428bdcf7098c2f89234c23459706c0e695e8df3b053d9c36579f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb61a2401808ab3b4eae5a5c69de185cf03456248695d3290f6bf78bac51d5f7f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf014dc3eeeb0f17d200385d8598fb89461c35ffa2a1367f538b01c7d613b0905",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfb38233e056844397502881aa3f5c3d471c73ee1a604484c8e5220df43a7de79",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xccba06937e8f8e820c39b90b8f3f4910d8483c41531ff4fbd35df5b388f9bdd5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc17dc1a41b99aa4e4b619883d7f55d7cf52c9e0eea8a542ff3496b7fcffbe251",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf6399ff7679bd751f94d60c5de234367795afec7fcde80ee1a4513e1d59cddb9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8c3d6284ed7653c2a0b1d2ab54d9a70a469463075d5eca6806691ce5acb8188f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd033734eb1dff3f6fcc60b4612bfb9a6247d6d36c8448469dc935410b310d8ff",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x86e0bf38e35aff6dec64e3be4fac62eca281b82152a14b3a4354696b200f19fd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x99df9d9c9987b77726bd9e810e599270ee3c31f8d9fdc1ff61656331646a41c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfaa27c728900ef2300fbdbaa1aef42f003597b513d2db7ccecbfd4bb2707a2c5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf637eccb3302f5fb9e4fc09b62a73ffb1d6183c815e16166542474f86cd34a97",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xdddb107460bae1947e777769abf79941375037777e24a674fb8ec05926d3630b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc7fe257f2f1aa39e97a2162749f3b0c875c43cc4a8f7baaefd3a790d07b8de67",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbb995ae88c6834111fa86eb80895ceb2c40f4aff540607ed0ec37baa95b7851f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbb90b3184e6075a143089f51c1c558ab9028e27353e2194dd4bf1d2ad6a473c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb6c2b6b2c7d73a2d2c48ceb7466d70e65eb9114b6a1b92a57863d5ee86ebfee5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd3acd288976d69cb771d4fe9fb4c22676b1d95b8544f58ea54e269b8b6b76df1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbc670a5be9ddedab9f64615d8b4fba0f85f15b867d1380fb9975d04dfe1f4b7b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8a3af0650cbcf5cc6c980463ee6e32bc7e28404388d81c388796c2371464fcb3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb84fc773ca61b7577bf579d387c6e1a83ccc24667e3b37af7e54fdf09ed66977",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdc43a1522195669cbb418e61b9b60d2dd27d8c1227fd1ee2a2b23db6c713c945",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd6c823480a6dcd3394efc603032e6c2365080e39f86a3e43fc9ab3856906a667",
+   "chain": false,
+   "note": "level 1: no 64-bit prime factor of p_1 - 1"
+  },
+  {
+   "p": "0xd5cb03c21b24808eec08306170e2638a08ceefbdb590b7f6432d2567a53cda03",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe23e790ae0702878a4f587ed3e3bb4fe4d269600a59174cbb7c57d4ba0799db3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x87e89b31f47fa7283c72841fb7e5a05dd0f0ac058240d14510279a46eae17e39",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x902dd0f6c3d57bda867bf4152ddf200d6a971d8636dbe9b82b9a8e700c8df977",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc53e672c509d43275fdaedc8f2c266da8b746483974be7a676d10f6bfb1d39ed",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe78eb4cf2e93e96bb9752cebeffde4a486ecfbb620816ac5363ab4078cfc21fd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc4453e963bd55422d22dd7d43f321b99b234b0a3774780f981884a01b4a170bb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcbf466c0c6f2506696485b127feec1e10ca2c7c62995359bb2c3743e6c2735a1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8a420bd9d4d83ed09e66099408bc41f5c6045affcccccc0f95dc2c938955f5e9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa6bb8615341a5bd02b9712df9e15e618ab2be7c40174571d264ad824e8fee107",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8c727858bf0ba4a2264025b81f5fdb105890cfeb9fd42274355097dfaf836997",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x829674abacdc61a1a00a3b8b18cd6785cf2ad4cabb13f5841e32541501c027d1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf518079d9a0f069bfe90614d41bec6454a032d50ee729be80b4ec595ca1cc8e9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa525c4506ac4d7735e08804182c1d5416c7eb1561f7c3d9c06ce617e92e1e6b1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa8682e56cda055d4a5a56e609f0be55c28c98f8b0565347e77ef35a53aed280f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc8af7a63f2898baa1c73526e6d90abcf5e5493d8b217d026c9f6d2d4cedaabe7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa0c85e1ac74f885b6d71541d12e36f5395cb82862e779650facf2b020d5f240b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf339f090cfdf5c1d02d5bc077b1efd38bd1ba763661c0996ffef407fa675a86d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x997aed35b3bda1ddc6b4cb55ade00b0e231059e3863f7e8951d19090be7e6c63",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc8dd38b4b047f299ffcfb280644f99b1de84653e92dc33a156fc925e80232abd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcc304f660c900f740c224dc957a580fe20a17dabd575f570e8d66a2e2d699005",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xebee50d59a1681cc28abf65d8caf5e7bc3ea3324fc0d19f97cc5a3fe265a1a35",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd7503a44669211cb8d2fd7a3397393c5f0665b36b3a22cac2e1e4f367ca6a659",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9ce57665be7d42928c6999586a90e5d74f7576cf4c8a6f97546e0c27a9b4d575",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf1f1a647a3c2dfab825709f6169dff71bc24bab768075ae3e71440abd3f781d5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe9213a8af17e4e319aacdede2b972d58fe15fe5b6202bb0c63656c6b31b106a5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x96196a5cd4d8234b9035a401877ad976f5fa12bd10132dcb746a4b6f1ecc3205",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc2009e8b14ae1b9fd5fb327fa643aa750aa247df74dace3cd0489cc6e58b8691",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf2d1181cab0d5d402f95335ec9e00c3d5c35c34b10daf1ea7b292d32d84386fd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc95a69667a71826bddcf2b1f6c8ae3af1a84c0d7d79bb537a6d0f2245c989f6b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf1c7c38c2e567967fd562d506004f6ceb6bf6ebb245e4206438e924f23a8e259",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbd3564be45a9e65c1f8afda99b5cf17e1eceed9aa839c6e7d4214c46756074bd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc914fce97706965af3ebca433001984208db2a1c50ce4814e1c92362cbb8907f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa9f6a1306d17d0e8bb8c068f5b68818496ff79a5e9cffde1e2b926b19cedb5fb",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xeab7e0938fcb07472bcd1fe59e128fcff259f29b789602c94d737ffd71ac1f79",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd4d1c84385579350a490d5b0888b08730a98464c6d71b7212c1133307d001f6f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8ab82168fe094e2a0d4971153bc3f51c692d03dec2905e97668183d8e351febf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9f328f6b026d5495b795cba6cd11f3ae3d7e7be0efab81fa87f72005511231ff",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb1a35caf10a7703f267e865de10141fdb5ebd2b7e7cce1b84abc67e88d28d635",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xddc123555cee8982d260451b23b37e499b711f831be3b75b150d47f783625319",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x83519a6d288acfe7114a65570192e5aa09744189c7d8dda376122aa2afb6cebf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x98cc665ea8267391e6e29dd5b99b166fa94fcb400e0106df2278b654ed475971",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb15092d2b2a33fe516e9451bb4c770c01bc5b27819f8aaf01b0aa185943257f1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x96810b41c69122e2c5eac27ed6aa3d6cd798cf80886ff026ac2d07c6c7f46d8d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaad613424534dfcf4119cd0b7fab1a1bfa87be9e217bbb0175e45bf379ec7603",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc4f11dde5ac586082f6f4cad29e13b6eb4e8c7765de88aa913a43358e32f0939",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf087da684956cff8fc2030d8b50e7b158fe99baa0047d4040eabf881f2eda6df",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x929af6c3066dac2135f62b632dc448c8e85c7c9f3e6512a9f7c56c88c2dfa5d7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbf744a882cca3caf0ac1227e05cdc1c459fbf474b6dc51370ae05b78ca6e90d9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x94d3fa3a63ba5298e38a59f5a5c1af25e9aa7483957fff8e5c0a95be7e95df19",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaebbbab6f02e84c35fe1ae9231dd701ea9069217111c49ac520f19173674e197",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdf0ca1b88f3d2c204733b6492c72f52b73c9b531e5872b898f9b6d9ce57368b7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf4b04e8afe0c5588a75707aa6677a797f53bc0ddd26c330a440d0ce55a5ad477",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8bdbf0f79b341fadd5d9b4e9368a31a736f586e8f2681b87002c99c779fcb027",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb35df2be737d92ff7910e3a250b7d140517b9e8910c49ed8481eb388e5d54545",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x9aef9b9b54d3d009b8dd043fa0d2e7d699a193407310135b26159a5b24789c05",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x989cb0b88ecc6e615203453d55b69479d8d499ac83014d8eb021f8443b28e203",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa7b80aca5e26a3077d67c5f9b5b5e8d05cdfd63c018e9183dc3e212a516c5dc9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8e1815ae25470ddbc6360f0588a15cc61b5f99c502bfbf3f8d4342b923cf78e9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xed52108fbcb3a471bde73dc4957078b682a8fd6616ff2fe9ab37bb70c95c18fd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf4db24ff466c11849a434565759759f7a150297fa39bc2541848fa88d33bcd83",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xac160ae1f29180bbc48bc73f8325171cd53ba6a659a13c5c06d15c39b617fd51",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbcbd67f0ea98178a50eba756e0c5736bd541898873c80deb658640b9a9590005",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbc6d20ddf46dc3f8159f534e8e707e3b9d08aa9329f71843c7fdde03cb9fa493",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x97db62ccc208ac22efb6d8d597b63d82ce2446a1e990ffe814a92ceff53024c5",
+   "chain": false,
+   "note": "level 1: no 64-bit prime factor of p_1 - 1"
+  },
+  {
+   "p": "0xdd1abe4efd549b4e5449b1730a9a5edd96a5920c3667d25c864358f29399c537",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe77045e275015baec0a3f83e15bc16e55bbf278d179e4b08b95f189fb8bba573",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdbafd69c7dc33067c770902204061f867804d8c663697d8ce22598689677f999",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaaad435caf3342586a6463a98e2a5c8bc3da2a9b7091a0d273ce9b8a08aab567",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xef77dccf6dda41e2fd6d5141666d123111c5512804f95b79e4a719d35ef5ce4f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9d45c08ff81ab97137ccbe21b1575d521d2120ad3563e700a0783a1cc22e21b5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xdc2cb256bf1bd8a17ea5e9317487cf37c6c7a6554625353dc25ccf0bed803759",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc0b71e5974ae13ac6ed30ae35c33f1113ae293c6cc788780d708dc380eae3c77",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc84f903a6984f745170b06ffc93f07bcd78026c2c4df7c7477e5842d3e00f905",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xda5ca6e0c924ebac854996f655fc90b6cf9e1296ed409d5f42ea9e84f1ffab63",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa78fde0b50c1fe08088b597c9ef95999cf90f26020697bf03bd16f09802b69ab",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8a7250549ba5da0bddbf359a21d358e53335ef95f6a732cae7867a95856b49fd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb807d8c5cfba4afa1bdc86bb4656fbfcfaa8f109de33f0ed896b21ab9bd19fd1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xb73e3eee835f3fd96f60f199495962b3cf7c58a191e03978282429b6c6ba770f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9dadf7a5e96fe21af321ea5be1684001655f1c7b5e0f61363c0a8594966f1997",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcbd8b8083a85ae97463b238d1551e8ba1d24b8d49bdd25994097e729c0db6a81",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9d8a14d836fe71d40a563c96085ee497dcd54d8398bc6b91100f48c658d08bdb",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe27f189d9eb37bc3c99a430faf04fad1d46e7d627aa30f4fe4bb293d1943d017",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xce7cb1c77d5260a3e188d75afbd201f1c27fec340f9f4481e5041f53e4100f41",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe17617ba96955c3fc69ce44253c5919bd6bb30ad3c0900fcdad2751da95b0db7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbf9c909ff728eb9f111bd1cb74afc107e965180a6f9b23c7ed7994f367161163",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe34c1309987b18a17f3f096521748abbb162dceb0f729d8e157f834f21257acb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfbc61f87d9a4b5f13880efd447add582e443b94413e1409e707ab67d25de32ed",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf6edf2fec4f25cb52b23a8831562e7d6c04f360a91d6e7c06cee07afe1056a19",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd0ab86ac8aa18ac7613fe7f9a37c3cd6451c1c93adfe2136dac85e44f0e63245",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb5fd97c44f3463f1324b8987ec6380bddf7780beb8a9c426ab9a0e8a504206a5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9e8a6aaa7cbc10329e48f684d4b1c1f14274f26c67afc1198bebf77e7baa5a4f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc7dea0b13f86bca63cfa01a508ec3d7381ef28ddf19a68758f8e2e53ffa7eab1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd7e1d55adbf7f03562035cc15c314d1ef8198e1e60c02c6ca94e952baf4a65c5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe6968aeb3a54d9aae73c1eadd872027dc3385700f56a3aa8c1ec0bc6321dbbfb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb0f960d82370e8fd0ffb7c94578e9292492de26bb846bf7d3b8cb10c7968df07",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x83ece701d51af717f5b6decb9392e2e1708873fbc4f96553b098387ba5817403",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8c4f3ef273c1cc28b1cf6c39db217902ed0a0a1bc59a741eab8fd835d28d843d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc221a86f59fcd26646ba3c971544f53ab61e46aa115719468141b3920dca61a7",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x9cec39ee32ebb7c95501c75943e62c9e27de3b85554586e0eaffc77c0eed8077",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf886f257c4e30ac771e295112d88f5a57699af27cad6cdbf6a43fcd5ea16e2e9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa3b81c338f7018198e7d6c5360bb4c5b382efa7ef2c6118521c3e0a471634e3d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd51625e8538711041945af338b8c95e5bcf670801e9f579828f8aaa2eb4589f1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x9600f56e1de7a355e490bf3066a0392fa94db36f3184dc30bb2312a2af9f0ba7",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc7c8a39e1c5f272281de196a6fbd999d62c3f1be7a908e6d96b4dffbfe3b7353",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbb87247d97da9d9000d3e50f9106c4709ceed1d6cd71eba6feaf3f058a1394f1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd24a653cb92cff61ed1edd461e1761ee0fc6bf52cd6c3e3c30527aee6de3add3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf3bb0ccfe4645dade8789f10c9662ff956268071a7096458f016f72377912d43",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa5557414de583ab5df12315369a5c5274b1df84b736f289fa5516594fce854fd",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xca08750550ae42ed821ddb224f2012e899f14c5c37820f03501c8f4c64ef1361",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdfa8f72cbfef39d4cc71f6bfbe451dd7cf2b2112c52dbe6466cdb74249b4e627",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x83013bcb51a0296ce01006bd435eeebacc56cc58ead6903adf98ecc03a91d503",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9621d4cf8a801275cbd67758c6ee6850a6a86ab6cbe4a3ae98a26ea9d88b6871",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xce6319595efd63de3689cdc1f63ec968a2cd80e853c5f4aa0e8d440ea504b97b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa975ca1b78d05bad21c993bd979a2b1576d83e1283b28357cb2eff4756e2c4d5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xaace50768a862a2f2c1131ac80479cdaf2810acf5f99feea1e9f35591070eeb1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd957e997da67992344506d2a2b94f459c12d4ba491a88bbad9bf3c5b12007b8d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x97dd9a6c33edb27dc20779d4f717f87ba98e96083195ff065f543f041817fd7f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9eabbc4b1cd1714b4275c933c9b647c34fd5d4acaf34eda196f51bf136ffa02b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf2b71459ce13d8039612b5baab2b9438affdd0b8c8b63cdf19fe54659dba1941",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xae483d572883a90cbdcd56cfee5d4b7e9f7a02e0a7f74bb8848c8cb00bab24df",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbf53cc7952eceeda6dc1f70f1d9555d61be47d7fc1f630c13f1478dcc7506f45",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x817eeafc78b428d813ba44ddd943920bf76454d194c8fd06bcbf45888c9964c1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xab15ec881ab09d34edb7bb54fd79abc32b42c10f3ed9d8debbeee3edd1c244f1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9c6d73eaaefc424b51c9678971b67bd864d37d1324238dc6a2f607d6724cf6ed",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfc821d96c079847c536d3eb7d52e045b0ecc0caf61eadcc4fc2e3fc26050309d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x855344144aa93e6d560083548150127122e652bcd1d50d588a1a3957b502e765",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbfa73cb9cb4caea605d87f35d9684b9b42309a93c0d962acc9d50f4485b5b54d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd813e02406683f97635b8bb8b1d94e06cb65b964321f8eb029801a6f4cb12315",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x91f08643a94b6c93b6ac0be13ad374e2122ad3d1e62051df94077ac3166ee213",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa5a57223d058eeb1bad36b4ed413ea2e079c6d210c6c588679f5b779d2088d8f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd9f60c55e408797e668358088e1d4fabf949206d8acc77bd93ae57c0a448bdaf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x82571f298ed0c88713045b18cb7fcffa9656260e377a2d9b1c8ff63bfa56aa5b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xcf3f1927233378b142bd478bf9cbabd81b2f7a25e63019742927bd3a101e545d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf151fe195dcdf55f4cfb9979bee6bcdd6095ad563ce31628dc9ebd2f47fa1103",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfdeb4a1869f3d7166c54f801e4b0e213095e9b091ec5d65af8ec0aa8ba074037",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xed77827e0711f85c613c8ece19f875fabcd3c24f48faa9161badd997e7f6a14d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8a7393e149be39624764a3d4f6ddf7ab2ca282798c0241a741e09df038048e69",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe79fc22651e4ca05b64e877321c69f73ca04968aa9f805ac0aa58db6eae04f93",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcfbfba795f73442a5be147b898e7f6188a2e3787f03a9875a0a773553d2a258d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8281f1cb871e163dac3430857de10206c3bf90ea572811e4df58661e3f7d6a3b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x973360f26c179074bba12902ac553aa5174ff3761b3c106976297c89e5b823b9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x9147dba4247610edb1ace980c049c00294e2c13715697d0fb1ab8e843161dd15",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbc4b9f2d8831d5aebf47b010a083f0ae8df3dbd7df2e651f5d78ec65433a6f49",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdbd7d6cf78c256401adee6d9548e2bd59231e75e64d183c03625eef9740e8d8b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa22d2b29e1238c914a3cc6ee19b103c272683c08280c8762f111a19ca24a9d7b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xab5906f5826bdbb1570a026449d15ca0c860c07d523c6a2b18f25b41415c670d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x927a2e728925bb4e136bd72bee16da12b5692aff3a454b9c6979258b1a4da77f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd164d3f0e79d9ab6cb98bb91783e9ef57cc1e04f8a0ec0c5161c0f2c2cf1481d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd7515a21ef50b2f556054207b6dd50abe8ee8a44e4b29d1b6c33d233dd738199",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfd7a8183a1270e3282eb2b44770b8a0e87ba656d1cc5d7a37f8d9a4de00bdc57",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc0f4efc2d3dd067c8ebf1e1cad61dfd9c4b987ed4efe980d8e8e167ebac0023f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xebd44358108015fc123560b88e4bbe2b4c253edbd1d96b8a7161f507de2dfd31",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe0c24ca00d1c4ae605b43ccf7c2b32a51af8727ee13b98348da88bebc3837e0d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf1df965978775d7c9c45d8cdbf68a831cbc88250132c83d151f05f6fd93360a9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe702d28c67258cfda20cd6da208db17d5fa31bfbe3c287e8218f6a1d02869f33",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x920995e905fd2e5b42735cac2585894744bb5486bf4654be70becedae9af186b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf164b23e2a2ad17fe4a25856edc38b3bda030cb9e0aaf0d520da80216881eb9d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf274b089d2b0f5dc184b8014aca7eea5107ce69e18fa6bc6227b4321285697a1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf08d5d3afcef9110ece6bd8bf2c8a511bbefe93f2b373415bf69be22c6f017d9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8eb039150a3e54dc20e8bf88755579f05ce0aca3c6d8c6ab65b88821289d3287",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf055934a5aa2ea232b6e4818194a5ff4a8fbd18eb4bad407b4ce3c33eaca7339",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xedb3c051f2cdc7f3dec7f6ec50c1ad8aaae77bd8382533e903408ad2e6f3d28b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x92f99705c9217de341e34ab055f88a6bad7c081a52b75309659a4f1a124410db",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xadf111d19e9c6ef88c200abf485dbbf7381dee07c511e5f6f3a4aa2a8dd0d3f5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8bd6de3c121305a72c539936033255f7b965a26d3f6cb69b3a2f99e976643423",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xfebc4698e5c6ded1b33b7598a05b93a5f9981a803ec839838e5ff1490d33500b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8e1386de48353a8bf311754878ffd7183c840f407d26b762221e36d636da7c29",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcc63986e980f479b2aa73b99f6c8cbb024c7fbf691f42e9a678b6b5b4ba54949",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xcad85c0c580f436b04757575e1e7a138cefdc68b88304b16b80fc9009940b76b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe4f82215fc7b077b57c4908eeb389badc41dae2beda026ccf8896ed30ed86ec9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfe0ea59c384b2e682e5d8a274a6eae89c2e33386a26f0b62ff84fc76d4adf493",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa3b0c7dd0393cb119b96ba4e24fba17f4cafa097c029171b9c70afc7329ec461",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8952abbc89e04850b394f9d4543e6fe2dca66996e4712936e6d7b53a0ec4312d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd09fd157f3dad1ee5a8ae827b377bcbae6a3d80a04c09477885605bae3fa06ed",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc29100d1d9e4e76cdaa1afc945d94b4f1bb7719280d7b5b39b3aa3593b9f045b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc5d0c7bdb205c30466d4bdbfdbdf46802633058f70f64a070bc7a4f6799b7503",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc55c000bacbf817a36aeddaca900fb7a56cc513269d02d2d14acf6ab0a3525e7",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xee95e1049599df175c5307b943517cc70d0b5caa701daaf265c9af56238d9d4b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xafb3560c4240a97d6a6ddd8bc80c0471ac8745824e5f1f79a0c355d17b1a016f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc18e956d7e0f234787bba5a00ba967847282cc052d30b62db6c04fad17d64dd3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8c3a347aee2edbf58bfe8cdafdc5d1faecb261a34e5deba4ebf9a20371f12bd3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd42ba943419235b946962be5d01fd3936189930d3d50cec3ef5c2a52e40eba09",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xab6fa2f091d788287fc4e55a0802fe236d360c79d3ae29bafa167850cd7cb035",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf2e2c2b7de77336295a07e12e7066d3dcaf34e5c2823b7d5875f1ed9e9c1c435",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9303150453d14bd4cfb5e44895106b1dd61775b9b9197c987217f1ecf6148981",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbdd4a3c65a43efb8bc13f9e41b1f4bf39960d1fa9fe17dd9f88bbbbc91bf07eb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb842acb67c9abae1701eed756ae3ea9b43687fdbf59e0c639791fd251d3fbc31",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xcd5ef3a183ea1fcb8ffe76354b47fcc6de695258323b05b2bf022fbc998e6f2b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x829f99954729173f49f6619fe47fee4a3259d7f9f5a7fc7fb69e2f7382c86673",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8f894a4a2501140b2d483b98ee8d0f7ebe7eb0531214ef54422dd16b1c12b4af",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x810d8baa83ef969e7ac1db641c295cce2a8a7dc0d33cfa565d4b28ff7db03557",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8712e88f1f49c338b4da4a410b030824e76c067e05acea02f5346ffb03ff5e3f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xee5524c174b1ad3aafd4b77234152f333185ecfdeb7777ce31f425eda9057275",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa771ee8a596e689544ba490be228d9cbd7f62badf2acf11cafd1093fb89ce15b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcf0b457750249f65521c9726bd92c0dfd7031984ad8134a236f3be245ebf506d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xba2c7e5cee8f899ddcd9bb2ecd6511fe7908c22ac7d50343c19e62d76f68dd1f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xafb72cb26711458af875364d74e3bfa4190b75f18561f304e0a262495e13df27",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe9205d18a18778269648a0a0e5d76d1311591c19843fe5e3ce75e69700eab375",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x949c8ebe944c5bf2b3a49f29339cd1c6dd13548aa9fe985ed8352336cadd3d95",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9ffe8b43d8c2e81deb5e1bfc7dfe4e344dc33ac2eca6f5b2f3107da48666cbe9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9ce0d043a39a61765d372eabea2f8f118dea0a2d8cc6dc2f8d588e5ee29e87c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8c842922c736a31e9f0e2e372f511c0f32944c7935f21f47fcb773abefaa5551",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8a15b1c4c79caf0a8814a07ba38f2142be8c7d2fa2f6af4350e2b6ffba35c0f5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd96c85bbb695064f785e1ac746451cb5a122728a2bfec381b68adc285a9d0653",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbf3432de609b810f2ade9bdd699d334f97bb6c1822b7beab810d420b46bf936f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8a64ad4d75b2a19451ad4991511ae71cc7e2dc6d81e199ba8cd2b0f31ba02c5b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x83d0b2507d0a0d3efad55432b9dd5033a7ac9e9d22f33839b5c6d6eb78bad46f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdd941949ad9dc3aed24fed615245a8f1b7ba174fae167186b349fdb1aab479b9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf512dc865dc358ebe34cfdde05878401157358ca53e2c66025af8be14e3313ef",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb64b1b92f982829869c117f77577a23d118dc6b81b6281e86302d9dc3b0d1d01",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc7ff32db171baf86af2566af2851ae53964904855a5f2d291d29dba28f666e35",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9ec9bf433372b05a346b9d9804461fb5f18c003c06c6daaa3a286a5f28b660f5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xac2535e934a57a6de71ad52d559f19cd322bb9bf8daac44a93d245779c2db805",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xddb28ed5adb6bdd77467dff41d1dc9d9656a63cf131b6a36c90678f585cb9145",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x939be695bdecf584bed26a76aa128a03236e53b6843bbd5516b3c41782660721",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd849c4573fab02c155fe6e7d1e28bfcf041a92c4abaf2fc1778f0e04d63b685b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbacc5f8ca951407020f31d51cbe11dc50b1b847e6cc0b040069485201aa5778f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa488e13bbcc9f5c25bf04f19230da4e71ca5679c9266b9a0e9fc371ddf7a1d83",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd799866618c68e4c0d897403c17c21ce48a6dd3ae52057bb0179ea8f5283228b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8e714b075d588a4943be5e3741b278efd3784091c295e88bb0cbc674c95aca75",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc814fc9c365518d6bdb02467c0dd8607fb87ab2719393b9041e41db0489fb2fb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x907b6b910c7e349b4753e45b9cd8b9034624fc03b39e7393735189f141fa2217",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfd933682c5fa3122cc9ce2c9b6521935df8950821639f611a552696ac424d3c5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa6b80acdcb618528569d670d227ded35aa38aa07eb1a2c01f711a0fa0e7506ad",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc16bdc7462128208638067ff2f1c315782c5dc4ebe26408513ac7513cf42758b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd492969f7d6ce9c9ec528f5984cecd421cb61db10d275320b5e711949c86f7c5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x996129f8078c889793fb6f46aec121817aaceadf89aa20c5a1b4d2b894b629cd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x913f9205bdf15ce0067eb5b0a20544d77ae5997c55b19c748b6a90f2c6a4fd1f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc572481596cf3edbd7df8625c87e984790a1b4c169e27d6563f43ac09eb44a2b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc49c37337a452bdb7e18a51a923f221a4c09fe93088c173149c65c567d777321",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xb9646c5ad24978563edd3190ae42ff068254c46a91d024173047527f7c479a5f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc7bd7a99802ea65efc4d2f9d7338b2e392f6ff41a1a9ebfaee6ea27b7d3d0973",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd9cfbb75aa16929cf2080d1e832509ed0f09dc3f31631d717bd22e927e44b823",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8d4b609ad709ad6bff1458952c7532c2ca0bd7984256121b6464110e1b1ce40d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd8f2e2573bf2123024e6dc4fb642bb359da30041adf315f4b1af3c65eaa8d919",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa58617c058af6f803f726967931ae26fe6f93da3ae613d75bd46a2981d1f866b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa45ced2aabae76f88af0dab85608f8d1d41d31443be292362db048c924e76591",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc9849d297e6409173f2642599f2ad18fe00944f0332cd404d18a6537c27e19d5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xabbe07146b835cd1434380a2adf9137e4ebfcbc5a12f5ada5d75bf713cb1a107",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfad7eb70fdf293fddb92405fbbe6dfc2d01f3bf5ff0cec17fb3b727e3fe70891",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf7523c942084ed40b1dff10bd31e1d697f7970e73b6ef6c8831f83da9b338151",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x85a601e2bbb1c06f251236dbc8e6f4df7b68d731ab13c4246efe7f6b858897d5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc6c7e3f8b117190c517db51c2ee5dedacaac84d2d12f46e8422a8a90c6906179",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf90e5ce6070bc35be2cc26496f5a24536fd0d9d085b93da7fe94d20267308193",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8afb4871ebf63a6890a13a9b1b37478eb8a6060eb78c129f8ec2524ec66f6245",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xca5a135e037bf8508c52bfa89323fd3212f1817285e14dad2fc87d655e8ab7f5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xad4640d9813331cbf3bfa0a83dc492dd225d54fc505c9edd781061b0c2882fa5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x881e492625c1dd2355a4bd7c275cdceea6292cd8a82bea551f2de8647df9dc5d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa0758c424b77ffd4684f7e39f1de9d66b746d43b205a59dbd454b0ff5f297e51",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd82920fe26d2efe6e1570ad211c702887eaa1fbc2841a51e40ca27f0f9ce6781",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd6640f9bcb25bc1418dbc8bd31239fe7131f17714748898b9591473c71f32e8d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x87ae970ab9cb10433a492ad96d582d238a3fd66a1e9d4359f9e30547dcc169dd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xda7f9d475707890d37f96f3897c6e0f9173f17682731399928db16852fcd7fdf",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe69133fe5bd9a20702a93308247ab23f70ac495c13a04e07e62251d03b9283f9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfe81532a549879b5db42d415d595533ab74205a012535066bc90b65a719b6583",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdbb8f55f7f22b8544e5b5bf61a7de0e852d59eeb354ef5076e8754ef45a95f61",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9e2294ee2ada4caf68c1789bc96162a43ffe66c37319c05469ba034c67ad4ba1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb37034a4822fde1d2730b3bc41fa8dfe89f2a48b3caa1771656d24c387b2871f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x97e5814f6cc4a974703a71d2d39cc1929bff59c7caa9ed706b9a2a3c43eb7be1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x94794f5bbc511a8c36c5898f75305cc54620447565d3e700c42b8d8cd2cd9799",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf05155abf9d3c81510a823249d6262ab63a7e65792ab09460767fd648efb059f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xb71f362d07066f559b176ebdaa7d86fc9ca5004e178bfbddb417cbfb886cce39",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc5dff670d80c2d81a109f15a3364be457e2ee59f36dde361fa7fef9075bdf53d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbf776c0570554291effa998711588fa6dc988b6d6c02dc3a0f974f3017e1a2c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb92da55dc2ed4c2bf36ea336a44b4e8e5d7eaa8051afa8430fe123d105374f17",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc766dce8d563045135d873282e95009557ad3b4abd08291eaeab6b6e5cfcf21b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa2b7fca1d981ab5a1896ea8e8c66ca44a52b27ee805cee61334abf57434bbc89",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcbc373a733f9cfd843d63d44ace74f6cde84b068a78dcfb77e00ad5075cac111",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf73afb67f86219dc6d200129007234eb780c645d1d42b1a46bed003f1f94a7e9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xce66793f440bcc8cf9f70a6896560f3a5bb21dd46acf4d611778ed4bf2b7308b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8c8dedb805816db36712b6ec9783f07951d7d932adf60bf1d653cc17a941b10b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x83451b226c82ba66c672f6fb8f42cb251e934b2075bad40fd081ff3b796aec3d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xddcb5d64df9eb9da8a22d40b16c47ddf4ee7ad87e99b2aa8aeb11654d0299773",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x91ad446b4c9abb437a43a6da958a91f909c6efda16daec0483699494cb5dfd25",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfc8e4652e5cc463e4318f0e21e2ce817b364c77a6e2bcf5b7669cc73618191c3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd3d3cff960a57ad35dbe9b9a9cfa13c13c54aab6872622efb13a33f64862f163",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf517f0e17a91238bf84e48eec009494174cd713039e97075ae868ea22575929d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9a1a17af805d8e163a1c32964db55cfa2bf9093dd5fdbc30846d7ad6efd727a9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb875cb74fe0b2b49732bc45b8bf9a5d544a748251194a6b3894efe0e19d92297",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc4c72d1d8c2ff22f24c210670cdb41f31c9a53f27b9ce4c24200bb80a26b6205",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb127f6c80f9a6de82163bb72a4bc6923f03750756256737bc06d3055ac669bbb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb7e133d43b027a47bf90887ed7b16bdceeb379e20504b778e9079fb2bfeb80a5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbaf0abae888e601a80a4d00f6d80476292c055a986a3d289016b6e28143f9811",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcca3c3b9076f6c2619099c6aef3fa6fcdad0577aa2e777b9cdad26d04d753d59",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe7c0b18c360714ef4019d8aa48a3bf893f50f369a90bcfc85e6dfc4c57e99451",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe82f13221eac5a03d7e91ccc8e1b5b2efeb25e00a0ca7b0d6f13501c9b0dd66b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9c32736df72187d8d2b6087ab81d1d1b2a80fbb2f2b13ad6be529c4e19a088b9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfa1d67363f1214700f8c9feb95a05eedd8d41369177774c66b467245b20e6519",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8bda6bf64b4ef1b6241b34831031d2cb8ea2e6efe308a7cc8216300bb25b7f25",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8ea89e5d1acff1ecff766b682afa0481b06b309acfc071a061c93217cd813545",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd9f2bd00f40e70671f960391f3bf561c4a8055d1b828777379634b5c5099f933",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe6f2f9bab650540a929a510895a244c2582873b56cd5c438522784738525f021",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x804c5618fcc89a5dd20ef814ec6049508cff3d6e3bdcec903cb6ab44c57f3fcd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc7557af2f3a8ca29060fe98a6c8e26e656db9dee7d67586777f2ab7977485231",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd810ab5adc087cf91bef749f9ea267db603b9b2aafe0fcdc962d1d3aa39b15f5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x89c9790f90e6f3bc1e70e5f92ac3cdd252f8c32e61d8716099934ccbd422879f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe22568cb594f1084b609374161be1412e299014a197e64413a803376167cc917",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe9766cca8af48908cc8b9af6bb09d53be10bd5641fcfcabd32cc1ba976bee375",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8eab836c4c5468178d8cf98ea8d9b6f0ea94a2ea36e329347ae8285b30276ecd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xad48a283a85d9094de34842e326ea9ce98ae6497c2dde8699e4eecb3ea8b36bb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd8247c250bd541b82c74dbb4d829cfccb93f4a201c91f76708cb1f7b2f9934b5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa6cfb2f14055418655765b17dcd0c7e6e62b6d7d9bd72ce7f6faa920a95a8b0f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xac79588d1f2a13fe8db19bfbfbeeb55da8399a8ac3989359d08d3f892d26244f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd9321dc5afd9934866d4455a10a270f6f63441b7236279e781481a22dc40508b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8c1469296dd85decae9799596f4aa2445994f1753bb892d97599770b77e42cf7",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf443b1cc238ec08536205809dda31f72921d4effdbfbbcb1ccf85bd41cc4f607",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xfb7f8a5d3e0bcf2321797f3c817d516ba8404f3fcf4ad2cf5b29ee0557fb15bf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf377970673d15e2ace69d6d3231bdb88bad1e1f60df0a1d459094c806b941a63",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x926ff228adc546c82ec62274bfcf4c27af8ad588af278d139a97cf70b53a82f3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8577e7d345a56e5536391894575019e00e44d20d794c216581dd1ef8c65164e9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd53a6fe444ccf7299a16ade8fdc5f9848531bb1166ed40609623b1dba8275a1b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd2c2547667d5a9dfe1f67620c533435ffe28d90aa6093a9d695478ab9e5623f1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe82f87af5ac1b8f844de1e921d7c0efaf2d62f8a137ddad3e5bb3e9e011f1459",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf1bb93c10e4ca066d9f8441d17c9a4fe53188d0801a12f5a56894bb37330c349",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdb6f8cdf7a83a0ec71a810d9b011e2dc03ca8c6733ee627ab719dac0270049e5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc099b204aba3cd59aa347151927b0ec257adc292e958ccce197314a23e61bd87",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc1217b3cda0c7cb0b8d2eb2b43c4018ff9a5f023b82f7646a4398fb2fa15810b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x846904324c0e6168fcbb2b7e87f43c05fa962adcdd238531a15a0290de208079",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x901365d2b336ee55a5ddafb78833c4b680e5b05ea585ba03f301461fe8d30f3f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa550e059c61b44bcc6c0cc7506d61e097a9f95169814b14c22058a957d4c1d15",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfbcb696ce53cfe7abf58f21c23780cd6bb65b2ccfd076d725537dd424ffefafb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfbf666c46fedbbb13f76adefb5757d6c2d461a0d0f02c890dca9d928bd8809b1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcdc4ea33bfb5186ea3212faff78c538269572221d1d54281f7fe5ccbf6839173",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcf3b5753546da26f02316114e3b2e454b3750e3ab8392037c9cfdaa228e193b9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb26e950af70f84a22b06a1dc4fa4d1dc97121bc26932028d49056568495fa3b9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xeb74b5c45d86a797c54b22f5d62953da453ce9519975a036ea283cfbee5b4b0b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9c4a0acee8d34594006d671ab888771ff1746a243d8088cb19f7012708f191c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaf88e2fa16182409addf41491b9b800c505b52997533b8012417e400c919840b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdbf0992b4c4f6afd5c93e0001674ff5102c9bf14efa5832aeb502d7287e03823",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xca99c5ad367c1a58643b750df886085a8fe3a5571aa28fb6346904e1d4c5c0ab",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd8b88e661a0fc2a2b388703bdd10bc0d38e2d00abab1157de94f13e304fdcf53",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe9c4e3cdf9a516b7b4154f4b80f33e54cb58b55d17fdf45ee216c54f16a14875",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfe7bcdf02ebe7a7a221573727636c28bb1f44e4d5315177478143042286c9389",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xac00af9511dd539721606190e24fec49969719fe3e19b50571c833c21e909659",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x87ae93580fb876f25ba3f0b9cea6a7bae866af28c02be548594414fe5ba8d24b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8193fb327967c127422068eb3328c279d064cc9b4dd40c05ae80d3ec426e48a7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x96b8ae0c652508f80a7ccc27462dbbb0974e5880d3164c8238cbd78116cf1aaf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x989cb04139e48ece8e58e26cf44519489df915695e4ab69f5c9b98a5d508e629",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x84a5f4d10166631b1aa49c02f136fa1924f5d12d7f632b89384b9ed82e1dedb7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x97eeea3a925d2762af252a9cc7de3e7c2185377d86ae643b53e6203cbe4fbfdb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdc3764593fd88e8a4b01a18d399e745250b07bcdc9fdfffa566bb2127820d98f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xffb46d887a0742a39137507476c82edfee15093cc211c3c559349718b33d45c3",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xce84162d09a4cbbef2291d0ae12dd9fb8c88b448bccbabb293ae84430110cb37",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbc10ffc1222f10637c79114205c8392377b2b549d60ce5de6d02b32252cb5cb5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc1f33f27fe471addcc1e3c1e193f0b2f25169cfcc3b73c9da1f2b576a187be9f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf890afc33dbade7c5e39d8ad2c1f7b590bde3240926b7c4a58f7ba24ed5146b1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xee9b62eb3ee8f4c9390dffc3c8837d8f9090c3e4d5a7eda7c432251d7fe962a3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc619e6b571d04e5f1ad21ebac36b0d84bd8430e8a7dbd4f579bd039eb77edb7f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9e83e5f686ea8b6b8626045a328b0e70a5ab6e8c1bcfadd49c516368d633758d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb704c1ebc68af1c719aacc19d171c02d6bbe5518b129fc96264bd257a57e76a9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbcff7bc646658966b9ad32c1383714b8fcb2b7edc762bb7ef84ef2f75e10575f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaf696284e8b3b8cb9bcf45b8e20c1cf73de0c85332f5cbea7189e6f18d6b3b19",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8675f2ed11db6a888448a27c74b01317ab4e88a2ecdb42baede4722578821a9f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcc3e0dd678e9afab57d4cb2ae4e7b13b9f5484be399358ad5755e4a7072dc9d7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf40a1bbb2974d3f6ec934bd84ffae7d31db758ade1c7f4e0f7aec693c16fc805",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcd2f0760c851d10655b8922a3307db8c372b8b0419490fe6c7c92e7cfb68a5bb",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xadd3051cb0d30966494030366bcc3014b3649103c0dfe1e077108de9dc48d323",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbdaadcc878031fb96b04324de1489d8b768e8d77e5875c952faa26566a2e2dc7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdaa0cfcd147cf3645930ce53fa81534cc0baddfb998b8e1c0e2b8d7364d332bf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa5aa2a8848ab03b74085da033c1d10c9d0f00f9f3238046168267c3db6cfff5d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbfe70ee82c7faa6f3b49d576a137779933696f8bcda0961878cb7275f37ef581",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xab0df0627c52df470e1952bbc1f10f91cdf900b5627a8b979957b800f4af8213",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbbf3a24b87a1ede7cc74e621bd4be0abfee4b0b92db7fce6d40f25ef3e09c6bf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa7e7bd3401e1142e65a040ccbe330edb4bc9de416dc1055c3a183fc5068c364f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfd6370837740b7ba9b3752cbfbe039a9e0ccf85068a7fd764d7b539d3cd55b6d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9e274f3cb6563a53b27ced48a0e03cf68a745d50324015d54652dc685fef1e61",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd5ff5a390682bd30bb65127a6d7a815f2c5417b2ddb34720129c5f5ee73d0553",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xae3b4bd46109e12ce924f1b6c177f6cb03726f91e3b5b61c560d96a001cce63d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc474d3090cee6464f1fe5b011425bdbbb996958fb03d497fb6477e98cb9a1049",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x88f48f62ab02bcb35bc969b5c107370aa893cefe9f5e0b9c900efef08659b987",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9871408a04e68d96f3de930040e10652caaf04f199c23a3422801c71734bd891",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc81d14b18ccc928ceb88811e35af714d2ab0d8dff947cbf1295df8d679c6b14d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x9465a0fdd3ee7f24795abe529103cc314c854c8668ac627c6f79f4ed11de4f8d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf23f0edd19a23368d71e92dc15eee110a85739535e83373367f44dba34b36beb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf3161c8b3eda50d78e72b8b0b8c372c980a1662d3bef5aea83471005f60e9a0f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd6c495f7a65dcddc8aa6c7302e67b782f47bbe21d97a05491ef44be9e8b05297",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdd308f63cab841e213b7d2cbaf1bcec57193770abc2885de6318f9ab9f19e9b3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc10ce2e310145b5ae945370cb419e7d28df45810aeee10fa4254b6e2edb3334d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd280be76b12c4dd5aa8970e240fb6987d34ff97e41c582e56035c5c0dfc2d67f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xffe7a7fb1e6d4d91dd3cc95812e0c98eb74778b10717c28759480f24850d52ad",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xca53beef79999457e3c3466688ec67a55f31eab319f34329b23ab27686fbb051",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb260d9d1f9f00ddad8bf4470fd44f994340e1f641ca6338defa7004895eaa791",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd898b35b7a31a8130247cbcd88efe874a78a314fdbc81fa3e042ea5ab9137d4f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x872347627102aca96ee2baf6fee94ab4a5e8f719d0856eed64e5e13c6012b149",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc4c98fd94b0345dbdf420e177b6bb88fcf7cf715f64652ed0251f648c2e88f6f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xce4fb9ba24f308c5870ad0d92fbea4b7c252bf5e5dc1ae39fd3b634828aeb691",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf34229fca6c6f6b4765f4f75b9e3e5238a99cea1860a60dc47d322e97a4743e3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x999ed8190e8aeac6d56a1a621476ad244c68cae0ad87dfca5495b14550b5533f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe9ad4eedd71e43439d2520fd9e7b772f2e1ee903af05f04dc0abd99a7a00007f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf79fc21d70792e3637679b0c9cbc7e5df465c873f46cba03e6b1a1dadb8ee235",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xac7e7eab386826c814f5359256cb4bcc9494a15424b3b7d2f0d71260fce744e5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb10db18f7d4888bff775fa0250ac24998cde5045ee248a5990a0e677b4367417",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8862373a19d00a15add2d7445c5e8804aedbadd46785ee26c2ac13fd825dc34f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xebb7cb2ca2588eca8b0d841e3a6f9b89c65dbb021406086f98e0d31edc73f96b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb367b8760b4c338722fb712ba91876f0060dbc8105106b1df3c2b65045e2fc31",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf14dd99502d96026e9e5603426dc14bcd39770c05cbfbb5c513898eb16a4c8a1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa45120e029eda1b355b5e0186fb9bb8738d03b3e77308c655aa37ef72e4cbe45",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc3021bbea88f0e764587cb37447de44e1c12226af522a38d104b8de0e3d99b89",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcd0c070f84afd93e62eedf6cbff1f0018b683e93ffeeaca7b8dae8d520b1b529",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd19e1633ea523df2a646c9dd959d5f366478338d08c0ec41864649dffc6fb233",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdabfaec44c1560834816b1532e2fcb823a1a4afbee319c00f7030a05817d33ef",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x831bc47b8a7796d5bf0f5ca333575917c3ec1460f421c5160dece3f88d23639d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcecc478dbf18614b66d2e95579731e467a6e23c088e2fba00c06ff68f50b9da9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf480d5e24c6066a21afb851be02f610597b0e9003460a190ec109f904be56513",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8c19aa8a2996c7ac0b7caa92882610a47352937de472ae260fddeca9020ee893",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8e17369f9c99b98e9a834ce61b641831c3391631d87bf9ffab072f22fd1f7fa5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xee5b207919f0c9faea96b80fb2c543ee7d6c67aa11a495d30f134573789c7157",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xccc00caf1dfc0c134bdf5edf74979292450d90926c278e01a4059cd99edba679",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaedab45189d846643fc355bc1b57774884499ae82068d381088454cabdbafd05",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xea74b4544174c6adf30ba98925f4927b8d193624b62057bf73e8f312350a7e41",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc9640116a9d117272b224e3329a0ed500e6caa7819111b5c2156f66be4ee6de9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xde2134aae5e5a010674b90eefae85712cbf1455196052a1142e0aeef6b0a7f17",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x80a7b3cfdd67b60a4a87025303bbe4139ad8229cc0ac705969e710b17ab663c1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xef7223b201f3e2d48a8d29d549614aaf8cf3226b8c2e3468d3ef305824ae8a01",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8316811d3497cc7387b4a42baf7486d5d227913b9db932679fb32bf62ab15c61",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdc496d29474f8a9a8eaf4fd2e8f58220fc83dfd423eba11d7652f357d14f3503",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf50f441674d7ac04b0f943dae62c40e79ad1b11c8bd23482e5af7e674497c703",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd3d86a894900c08a6cf095d764a1a1fd5b8386be6ef760fccf72d6d909e8dc13",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe9368150c712491ffaed48b248f941c4b8af45fd8262659b629c8d0db7ca09ab",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x854359395c92b16df962fc5038208f42fc4301928558c1fe11d7700e6dcdcc07",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xdb0afcd4cf37132037971e40bb1f28182758a3e0dc2199f161bd6dc25cad7f49",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd1c6bae15e44f4261eabbeb0bedb48be731e211fd6afa8d2d664b1dfe22e5db7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf1ef93d2aabda189f02540bfb45bc47adf60d6e1cfb8c4b3f59ad44bad1e848f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc7f93bc15f9e52f1f096bc5f4f4e10271276643b85f27501a34054a5aba97489",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc4ce9a3fb316c42937b5487495b200ba166188df63920b8b67c1a48735ffac6d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbd5afeacb1e55b07c88aad32cbe9b68ff0a35473732eaff22d7deb9f6bdae923",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xbdbdff1112dcfc55f91dec334c2d93c19b9ffcc787a905aee704748efc258f9b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8d63bda7d61fa4c809b36026557524ea16f34efba8b39112a9a9da5888585bd1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc8383e838e4e149bc64c47a038af9f3b35564b29ccda900bf0a782d5b87544b1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbb18b53ff407f8b5deb9170366cb38543b2841dc27279af7fe0ada6fc113c03d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8a6823e928f75797e877bc330dd432624f0d99988100a9857e2ea34c26e20c59",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe4de46e7109606acdc8fd26a1eadd990e9748fc17316418ee861cfb1549394e1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd6d9030816fb950bc192834bc4a68e402e52bf3f90f9131c2e159c37ae0d5cdb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb86466bd11e9451928b8a58febfa2dbf20aa066172cab2907c92ee7e3274a04f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb57300b5710ffb86c596b3bf036d9b964d1970fb486cf82539b4f8a71ea5dae5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x845d03960b874728a58270f488bca2b1f1e46de1f4168ec97009c93783fcd9a1",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xdfb0b701d83a8806aa32b6eaf073233826d115c4f395f599e9412dca2cdb49d3",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe6949b9895a38c32e5d88ecfbf47f8e1567f9b0befc0f1063230a06092454129",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa42d4846660354ab0615456cb56682fc58da986017c44ed08780f9a8f63afad7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf2213c58a2fa6f4a26c052c98a768c5d2bd1a98f7067333aa95c3ec045a17d2b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf8d88c55c6eefe0a131f8372d377ccc21e8dc08fd17130fe99e60415a962c7af",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcbcd544a671606fd2e045600441c507627fdb875f21545fabf8428a40944afff",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x836d044e92687205747b45a289f195e56d553dbf567c75007dd2aefa8c5f4dad",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x85fb8f90cdb8afc91331d748a8ae248a8e4618dc7517d23bec3b52f3668d53ff",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9bce4a571afd6734510d787df477ec805d0f78978e007e287a0f2cecd048fd5d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbb93cc7e5d4223a352971f9aa820227bfa9621b1aaaae050e79c86a78018356f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfc4e4c9ca33ff25a64d81a5a42293e56e78eec2bfac965b8a60215f2515b53cb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe63e1c4735d1c5d0e0ba7a3667e776a89b09d0e28024a8b0e5f0b20bc0abe55b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x823e61f5710d20be1d99e6087a9561335f0a3bfc62d8ef72cbf08b97b40ef245",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeb20ec4ff6fa6bf482137dabd7bf91579cbd203daaa9600cca1480b8c4b60ed1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeefb5071f643775b1fb8809c2901672634396daead60b692b85dc44bbce6d841",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb2e96d6a64a5e426a3ab2617dea4a9d8e1be2c0a649abbe5df10286b489e75b5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc0c17104a323b4282dea9aac90539df573200fb82d375679c1edfb2534802195",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdb02484e383fe2be2268794682b2f6e01f88dae2c9063512e576adfaf2d84a4b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf72e09e0797cb1a8d3ec7819bf268015abdfdddecddffbf33ae619ad76b05e05",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc959068ec7eafea499fec72e188bd0b75b53bdcb24d368f5cfae73a04d4ab00b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf3b7984647412747c2b61396c66ee70e20be92c4555f043e37e870ffac2d2403",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf551fe3d5a398519eb430c6b8ef39c9a691cbecac09c1b53f435bb2413a72529",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe55b89a30445b4fefef25f21e8b7c96856f9503fe6e7013f567307c21b3258dd",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x87945ecad7648aa1a79f04ff6c6cb714c9bf1495e521fd810182bbd11d998257",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xeb9254649bb468f170a4f5848089073e1b06703f9f2f884436f3ba94d9c9821d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xde4be2cf164c4544dfc3d9e6409535115aceabbeb1d09872f59a31b583549c05",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd56e455ca13f9c4762bee895f1f6879477a525da859a3b274b5d390afc955fd9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x82c3c2907de676fcb154966cf6f7218c8b1a0d57c617fe40974abbba944fdd03",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe49a7407d466bfb678ca0cc5cd8eb508645b1f6f9a7af3dcf1570cb33ff6ab79",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb870496d35d03416a3a91ae76203eff0ff5ff694bb554b0cc6297d174358470f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdcd252b59ffae7228b75a6f742b0f3771324b279c4851617a1220dd46a033625",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf139bb01f1d81c70adcc400d45fd0e8b8d36ede504f0370d568e8a4d80b5605f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa96c3537b51fbdb132acfda9a1624eea8ad87d0a8fc088112274ad9672a33201",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x82f40c960e601df45d27a9c984f4451e86f16df6e5fc3b6cfe77098d7ab519ad",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x80c3bedce73b887c7b119562608ddbb56e118b1afed757f4f38589fa2a1716c1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe14aa6da9c0db4ee4b814ef93db8a0bd76c90d83e044dc8ec93feeaeeeed8727",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8a0ff5dafae247b20234c5c6d0cdffd681a3eb3f1408e0a4dd3eaa8497dd4f09",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe53a4e71f971b22b33ea5248e2f2ced318bbaede1f1b3579725c97e59205d459",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xff7748f2aa06c3fa33b2274b016a6e9b5d286d58262c445d93da1091ed09b42f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe8ad883ae4d85260ef61c1422153aec105b15d7d91863cd9f8b26fd239b46043",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcdc212f0718d2b7b7e2831047dc5457851e97ae44107dea40e1402c61a98eb11",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe1505cbbb1f72f451bdec32ba3112e96d87e809bf96c6ea84ed4b1799b69e255",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb801ca70169491f0de94a765bbb3c09b07c6e3f6973f197fc66c005e8f33b453",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa06ff260efaed0900d9ebec9f70fc3dcaedd9683fdfeb774aabb4ca3bc810f87",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd9a45246268cf8050a17acfe588b6805656a658ec69fcf536acd3a39f0027503",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe528c1b8208a91c3505a4518f21df5fb09834c9dc1120e06cf9e0c0abb601d19",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd29fb7c05bc8441d0e1128edd2f493862a02593984297010c77d0f3a80f1f443",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa5015c9bfc9c5a35bc8da9b6e9ab0bcbf755636705d7bbe128d31a737d878a05",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd6b63f46b9706080d673f7ffeeecfa22ec9f24a4a3d13c1447fb2fb4de8a78e9",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8e7861b22713f74633617b1a10402c2d23bc70b528351a0e13f2b8ef9a377eb7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf6ceca4f6e574827d0c8ef7487098fba54bb6e38adbcbc32385bb48c23710e7d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xceb698fcf5874cbf5a9f85166b68ce47fd00b5b44d9771a10412a4300d9bba11",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x92bd6015c9e52ce08006b0aeae96a23070256a3024e87a24c57d91e27cc3415f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb5601224d39e40fb048fd49874909869bc9d1d9e8dc46a2ee68894767a344bf7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe9a67c1df0b8612750ddba1fcf7d79b2feddb146f8f014bd2d46773f981da8cb",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd1ffe04f2c60213e196610c846d482af6b80534b6dcabe1e72670ea93436a32f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe5d137cae9dbcdaabbc44e98b143fa9c556ea685689bb31668b54c25c6d4dc91",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xecd572eb6fa2863f5bdf1b8356f0d35d54826f7160c14d2220580f8ad23944fd",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xfc13e5f053247b93015293ba32e2329fd491aaba1008e0a7d463cf8863efc895",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa684409dda0a2f9c91af9ef6eabcfaf49d7d7b277cfea7113094d4508465b711",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xad2a71b7dbfc418d1220528d53022a8f6fb3e2cb098965465029764d104d98fd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe8c8dbf0be4d32e4349ab918bde1ad254fc505c722207d6ceeb3f30e3c8b7a2b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc9ad46506cf43e614fe5f28e19e773f02b7585d8ce37473d4ae912a307c84ee7",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xfaa9f115ae2b9dba0cac0ee652138521e48fa1084efae7be25d20a3a37d500e5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc2377020d0d660f6dfaa8b16af4b25c2e94bfc7963d69aa1f66b75d009ef4443",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb03bae8ed387e187050954f6c6f3e6731a178c1a1cddc9bd339662916e04090f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xac0e1d8044e47fadb82c2eabea34e866abba121ce9ee2f6edff61eb40dea2c9d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xaceea8b7ead862da51be3fa105ce8e4c867db0b955e8e2b845b218827604f781",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe271d7269f42acf164bc4672afafde92d849ff5ec94f901b610df03761a8b6ed",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc1fb6b9e1c087339c4050ddcdfdd349ea421ed9315e705d3b5ac5f257680c84f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe8ed56078b661291d20f86fee8061c1d70c0073509f9ade6ec2f04edf01a1c59",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe987d499f9c857b398e7f4a198ced9282b1dc10e2a5579a7a3e238b2c0008c53",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x8046dabed602252d1d99ea8e728823f60bbd372d8e9f2831acb200bc98dd026b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd6071355f3ddecab1df1383a69ee723ba558d95ec10b6ba3a4c586f23da8c6d7",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xf4b68377881bc760f5467c1874dac6cdc718c5c1c15e4f792c2194b18a9b022f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbfdfc53a83d3a65d256b6bbf7b1ac458f0ead10948188684bb4f23adc1a437cb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcf25d3ead484e4167cc7a97301739eb2589830436cb0926957d50878dc8831e5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcfa8afb9d82d1a18c14ed2f42094fdfcf0abd4325e6071bf4f75a0ae20cd98c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb7e9f16028623838379c10f79e361fedaecbe82e461ee1939d79b52be6b5a153",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbce5c01438e82dd91f37306d25656eb80f13cb35e3f1d803fe6fe19b1fcbb3d5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xea6072e166a56b3fa5239403c847289888fb632b7f34e637a6f0c0fb79f224b9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb3546a90a12e7bd3e6142e20e579103f4102f4663229e54d319b38e7295a4043",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x921e99ce90c1cb302d110a5d134cf627c6deb30a0e17966f7d56c198a06220e1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe38bcc7eaac5094f0358336fb9c08789d7ab13b95608ebb3baf5b2cb5c9120fb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfc031034276af8474c4d41e5fcb03d3391bf8357e12d678ea1b4e28d4c563cd1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9240527e283b4be1abc1ed38f15e66402853a51b6bf68decd438ada415f15b23",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf54482c17f424a555999d78f5925820f93de8cbb62fd938b4888c9215e9670d9",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa3d802fa3de74385aa244157b8001e2a992b895b5b4053e708b7348aac216301",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfacbf5c19bfa62972416536265dbf6cea1661655835486440334f4d6bfff4445",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcfc322f474fdbca4515c79a84b72ff7213616586ba9e874a3477e73a6338a443",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8e0730fe50b6e7151d092585f15c957992edb3e6331d23d33f28185f5b8f547b",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd80f49ea1b46e47906c81b5e5018d01f7809385ba2bfbb9d78cbb7bd9e4d690f",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc016adb624c53b3d000537f093db7385d4a34e9d56029726ec5e660b95b5c94b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x892a7244fb4760a655e444b48273019f4f6073d883ee866d70530976fede1085",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb1b33c579950367561e5fb1ca3d63cd7e4419520a7afded38914c1f0c880d91d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x99e7e151a91fb5a6bdf6f7ee63a35ce828e49bd86867d753b524e1fdf1c1ac8d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc1c1ba8ed3911a34d7b69d9eee06184d0da48c7a17a915b22023406f87d7934d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa37f73ed03b16a1b5ee5253c1cf7719bfc580b0b4fb8b952c70c8f0be73ca431",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcd55e6cd9bd3f76458abf2701b37913f3e2f936af4f9e622cc3fb7c0cc6585f3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfde3bdcb369d4f9a350cf27ae7386b50be9a02c302621fa2b3b08157d4bab9ed",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe609f86d87020471526b4972b6e1e66f61b86281ca54cba4fed73efed084afcf",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb039a9dc5fd1b1abd99f6e3ae41b9100ae7240b44cf293276d82f9e95849400b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc95bdd3f7b7bfd99e50cb12a41f7671be3d2cd6423fefd9d3d1e9c5501bf7ac3",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe52902f3fc625dc5a0d45c55df51c8218ce3fbe6daf54268340d66af2cf28e01",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x81ea469c77e6325f708f4f627e7e768f41f90df34a534880088cb9ea25e2abab",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb71c2b7a09edd63a182815aff6762afb37bfea0ec99954846583abbcadc8cb43",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xcf50e056a904a70d2fe6b77a5766465e761d2bb426190aa9c77ff2a4b8146db1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb7fea5eeff2fa8c28c5387da1835b502dc7e2497583b8bbcf9633f9d6a28728d",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xe4ce523e60bdfef3ad4487c54bbde474fffe200e54fc580377e7e0010e8496db",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe0714699a078bb166a13378980227cb699044b9faf712cf1bac16b7eb5bfa65b",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x93d5a481a963fe53b3d299acdd78d192e8372d10bc88fef005cc5f5bcf5616b3",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x9d316ae03314c10acd3bdb498af4418bd5ab26389d3c2ca3b763e71135314691",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xb7021c65a7d2adf350fb2aebaf674d6a67ca6726bf49c3c86bb3683ba87972dd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x87878b78e6f32cbe9bf1215ba1fe3a9900fc8ac1977b8eb2f3826fbbd8d747cd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfb999d9b92eac6537556ea648f653ff68ae3e6c02d7ecddab0e1a3cd020b0c6f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x939ae5a4ece4173e80104b817e3bffb998b12ddcea8f4d4bed22fa52dad9ee75",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x90813cfff214d0dea3b986021f997aa7a8f86073ac8dcdef829e3f30b5106603",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc334b313de9c6ef82da5c2af6116fee64383a8946d1d5a7c448f7516893df875",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xdd67991a50b4e3b0e5dfc9efde4f16c1dcf02a3385c757f3607292fc0191ca3f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xa400479fed4ff3f4f057b7f249a9ac0bc581e6a92ba163d58fe331307e725def",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xee70247b549790a86aea323fa29bd893dd83107852053babcc6763e9fa40b915",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x805ff05960266cbdc7df9e1ccd4f1166dabec3c26b5714fc375f8e57f0464e39",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa4d484f4684d78bd25373a6f4de91b327f066c8996a7ab84dc87ab2caef2ce53",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe7101db45b36c7d53d3f03fc0647716b096ff8d6035a5f9a008ccaea8b1e52b7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x8901de257b8deccadfa3c24ec13195df92d1abe42b5288609c5754f9186358c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd95017974fa4c9d9cca2ef9d884f5ad12d4141319692d9ca27720a0f9d063721",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xd7cb2bcffc097b1f0cf11f07edee6645b1986bf55f4d56a95a61ce1fe9da87f1",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xfd5e7b874a28d2b09e29e771986840c0fe125ff37142142c3606a199363b472d",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc519fac8265a6587ca9b0ece7bc8239a6bb99fe552f6bb4cb0e985a05d68c5e5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xed815d65eb977025a84bb22f31416b41007f93618196b9f01aff7625fccf7d95",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x903bace6527fba9b82225ee669dcc8f25eecbae3a8b0edeb186f0902cbbb6321",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x90211020a05cb277e9a771b21696c814811c40414b3948bb2c416c716757b345",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x96b743cca8bf0998c6052551b9c04aadf1c8d7069049c4938d38549373ac5049",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa40b35daa863eea804ea7b4bd6035d1d80511926accff4894a3de3d6e4a73c5f",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x882f9ea7f61d6422e179b59f5c95dc2a7b3487ff3f76050f2c9992b6fe628739",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc785bf22afe43c57acb278fcee03e1ffa5dfec593097d6cf83af96e75af7ccfb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe59f7c088a78ed15b0a7d7711e97ca2af0b14a91a9e90824ff3ad3d5c5739b05",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xd26e9e940dc6c278da2cade053065c48a612231ca36ed1ea0521b2036b29e725",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xe2c818414c82e14a4eb5700f604a9931e40c32042a43e1469cad4eb12ed973c7",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xec4f1b2e938737d284d20cea64cb8464f4fc8209d9ede5dda2cd6a03c74148d5",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc986a3742dc7263105a97f97692ce5e724ad7e5bc2270eae653497933d534353",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa16f3ed32568fcf208ca7e467060cdac455fe14a02b7d5ddf28817ecc14c8cc5",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0x926b4d096d49763ce0721171cfa3df638428aea6f2ca5dfef622a9e9ee1e8927",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xc9eb1344e4a316d1febdfb743514decc78eea9855bc2804bb151dc31c29d3955",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xbe5fa3bca31f790b2e4f2a5c7127fec748522b8c97b1c4572f8e482e64eec369",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0x995a1e027765856b566261955fab17b886b204eb1e414b152ca0ec12bb9bfdfd",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf468548367195add43439ecb692bca4458758d7fc5232730960468b33183fb15",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf3cb2c8be041ef600276aa3406514d3bad8c9036c82b5ac498bf79676f50c415",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xdf6b129deaeab6bcfba9ccaddb42571744ce813a15ecf26fbf3a81ec70bb71bb",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xccbf26f1a3fb06ef648973abafa065246958a4ac6a734596147ea0c2de4cd489",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf67e388426f60e622c0f843836411f69ca2e4c604e66fcffd79ea1186e30c645",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xaac78e448b4eab7d8e1654ae7d3f1ba53d735be685df01fb19ed442cd31780cb",
+   "chain": false,
+   "note": "level 0: factorint timed out on p_0 - 1 (undecided)"
+  },
+  {
+   "p": "0xc8e2c5095ffb164a9fae0e6c0a7c2197dad05928e2629262d04a931d67b644ed",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xa615711ba53d8708ee6cd9a89be15850224c51cc600d2b76754e50f2b9cb0173",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  },
+  {
+   "p": "0xf09c9561b3fd66f478f58f55897de430df2fa9554b9acc1e90cfcbe1446b02af",
+   "chain": false,
+   "note": "level 0: no 128-bit prime factor of p_0 - 1"
+  }
+ ]
+}

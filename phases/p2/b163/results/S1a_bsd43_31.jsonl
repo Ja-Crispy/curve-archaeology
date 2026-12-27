@@ -1,0 +1,8 @@
+{"stage":"S1a","gen":"bsd43_31","tag":"FP","seed":940,"position":10221,"target":"plantedS1a_97","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"bsd43_31","tag":"FP","seed":22491,"position":22346,"target":"plantedS1a_97","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"bsd43_31","tag":"FP","seed":24654,"position":49768,"target":"plantedS1a_17","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"bsd43_31","tag":"FP","seed":25243,"position":25098,"target":"plantedS1a_97","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"bsd43_31","tag":"FP","seed":44763,"position":64947,"target":"plantedS1a_17","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"bsd43_31","tag":"FP","seed":47930,"position":19803,"target":"plantedS1a_97","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"bsd43_31","tag":"FP","seed":59813,"position":63132,"target":"plantedS1a_97","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

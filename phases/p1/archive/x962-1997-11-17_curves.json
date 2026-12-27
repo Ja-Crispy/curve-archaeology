@@ -1,0 +1,322 @@
+{
+ "document": "ANSI X9.62 working draft, cover date 1997-11-17 (archive.org item x962-11-17-97)",
+ "sha256_pdf": "0c231d5176fcf0b239b44732213d281b518a0e16cc6f13f7bd4039ec99807b6e",
+ "prime_field_examples_H5": [
+  {
+   "section": "H.5.1 example 1",
+   "bits": 192,
+   "pdf_page_first": 98,
+   "pdf_page_last": 98,
+   "p": "0xfffffffffffffffffffffffffffffffeffffffffffffffff",
+   "seed": "0x3045ae6fc8422f64ed579528d38120eae12196d5",
+   "r": "0x3099d2bbbfcb2538542dcd5fb078b6ef5f3d6fe2c745de65",
+   "a": "0xfffffffffffffffffffffffffffffffefffffffffffffffc",
+   "b": "0x64210519e59c80e70fa7e9ab72243049feb8deecc146b9b1",
+   "G": {
+    "compressed": "0x03188da80eb03090f67cbf20eb43a18800f4ff0afd82ff1012"
+   },
+   "n": "0xffffffffffffffffffffffff99def836146bc9b1b4d22831",
+   "h": 1,
+   "matches_1998_pinned": "prime192v1",
+   "agree": {
+    "p": true,
+    "seed": true,
+    "r": true,
+    "a": true,
+    "b": true,
+    "n": true
+   }
+  },
+  {
+   "section": "H.5.1 example 2",
+   "bits": 192,
+   "pdf_page_first": 98,
+   "pdf_page_last": 98,
+   "p": "0xfffffffffffffffffffffffffffffffeffffffffffffffff",
+   "seed": "0x31a92ee2029fd10d901b113e990710f0d21ac6b6",
+   "r": "0x15038d1d2e1cafee0299f3011c1dc75b3c2a86e135db1e6b",
+   "a": "0xfffffffffffffffffffffffffffffffefffffffffffffffc",
+   "b": "0xcc22d6dfb95c6b25e49c0d6364a4e5980c393aa21668d953",
+   "G": {
+    "compressed": "0x03eea2bae7e1497842f2de7769cfe9c989c072ad696f48034a"
+   },
+   "n": "0xfffffffffffffffffffffffe5fb1a724dc80418648d8dd31",
+   "h": 1,
+   "matches_1998_pinned": "prime192v2",
+   "agree": {
+    "p": true,
+    "seed": true,
+    "r": true,
+    "a": true,
+    "b": true,
+    "n": true
+   }
+  },
+  {
+   "section": "H.5.1 example 3",
+   "bits": 192,
+   "pdf_page_first": 98,
+   "pdf_page_last": 99,
+   "p": "0xfffffffffffffffffffffffffffffffeffffffffffffffff",
+   "seed": "0xc469684435deb378c4b65ca9591e2a5763059a2e",
+   "r": "0x25191f95024d839546d9a3375639a9967d52f1373bc4ee0b",
+   "a": "0xfffffffffffffffffffffffffffffffefffffffffffffffc",
+   "b": "0x22123dc2395a05caa7423daeccc94760a7d462256bd56916",
+   "G": {
+    "compressed": "0x027d29778100c65a1da1783716588dce2b8b4aee8e228f1896"
+   },
+   "n": "0xffffffffffffffffffffffff7a62d031c83f4294f640ec13",
+   "h": 1,
+   "matches_1998_pinned": "prime192v3",
+   "agree": {
+    "p": true,
+    "seed": true,
+    "r": true,
+    "a": true,
+    "b": true,
+    "n": true
+   }
+  },
+  {
+   "section": "H.5.2 example 1",
+   "bits": 239,
+   "pdf_page_first": 99,
+   "pdf_page_last": 99,
+   "p": "0x7fffffffffffffffffffffff7fffffffffff8000000000007fffffffffff",
+   "seed": "0xe43bb460f0b80cc0c0b075798e948060f8321b7d",
+   "r": "0x28b85ec1ecc19efe769eb741a6d1ba29476aa5a8f2610957d6efe78d3783",
+   "a": "0x7fffffffffffffffffffffff7fffffffffff8000000000007ffffffffffc",
+   "b": "0x6b016c3bdcf18941d0d654921475ca71a9db2fb27d1d37796185c2942c0a",
+   "G": {
+    "compressed": "0x020ffa963cdca8816ccc33b8642bedf905c3d358573d3f27fbbd3b3cb9aaaf"
+   },
+   "n": "0x7fffffffffffffffffffffff7fffff9e5e9a9f5d9071fbd1522688909d0b",
+   "h": 1,
+   "matches_1998_pinned": "prime239v1",
+   "agree": {
+    "p": true,
+    "seed": true,
+    "r": true,
+    "a": true,
+    "b": true,
+    "n": true
+   }
+  },
+  {
+   "section": "H.5.2 example 2",
+   "bits": 239,
+   "pdf_page_first": 99,
+   "pdf_page_last": 100,
+   "p": "0x7fffffffffffffffffffffff7fffffffffff8000000000007fffffffffff",
+   "seed": "0xe8b4011604095303ca3b8099982be09fcb9ae616",
+   "r": "0x1df491e44e7ccaf4d1ead8a6b90dae09e0d33f2c6cfe7a6ba76e86713d52",
+   "a": "0x7fffffffffffffffffffffff7fffffffffff8000000000007ffffffffffc",
+   "b": "0x617fab6832576cbbfed50d99f0249c3fee58b94ba0038c7ae84c8c832f2c",
+   "G": {
+    "compressed": "0x0238af09d98727705120c921bb5e9e26296a3cdcf2f35757a0eafd87b830e7"
+   },
+   "n": "0x7fffffffffffffffffffffff800000cfa7e8594377d414c03821bc582063",
+   "h": 1,
+   "matches_1998_pinned": "prime239v2",
+   "agree": {
+    "p": true,
+    "seed": true,
+    "r": true,
+    "a": true,
+    "b": true,
+    "n": true
+   }
+  },
+  {
+   "section": "H.5.2 example 3",
+   "bits": 239,
+   "pdf_page_first": 100,
+   "pdf_page_last": 100,
+   "p": "0x7fffffffffffffffffffffff7fffffffffff8000000000007fffffffffff",
+   "seed": "0x7d7374168ffe3471b60a857686a19475d3bfa2ff",
+   "r": "0x3a4f9dc9a6cefd5f9d1193b9c9968c202430003c2819c2e498618dc58330",
+   "a": "0x7fffffffffffffffffffffff7fffffffffff8000000000007ffffffffffc",
+   "b": "0x255705fa2a306654b1f4cb03d6a750a30c250102d4988717d9ba15ab6d3e",
+   "G": {
+    "compressed": "0x036768ae8e18bb92cfcf005c949aa2c6d94853d0e660bbf854b1c9505fe95a"
+   },
+   "n": "0x7fffffffffffffffffffffff7fffff975deb41b3a6057c3c432146526551",
+   "h": 1,
+   "matches_1998_pinned": "prime239v3",
+   "agree": {
+    "p": true,
+    "seed": true,
+    "r": true,
+    "a": true,
+    "b": true,
+    "n": true
+   }
+  },
+  {
+   "section": "H.5.3 example 1",
+   "bits": 256,
+   "pdf_page_first": 100,
+   "pdf_page_last": 102,
+   "p": "0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff",
+   "seed": "0xc49d360886e704936a6678e1139d26b7819f7e90",
+   "r": "0x7efba1662985be9403cb055c75d4f7e0ce8d84a9c5114abcaf3177680104fa0d",
+   "a": "0xffffffff00000001000000000000000000000000fffffffffffffffffffffffc",
+   "b": "0x5ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604b",
+   "G": {
+    "x": "0x6b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c296",
+    "y": "0x4fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5"
+   },
+   "n": "0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551",
+   "h": 1,
+   "matches_1998_pinned": "prime256v1",
+   "agree": {
+    "p": true,
+    "seed": true,
+    "r": true,
+    "a": true,
+    "b": true,
+    "n": true
+   }
+  }
+ ],
+ "binary_field_examples_H4_seeds": [
+  {
+   "section": "H.4.1",
+   "m": 163,
+   "seed": "0xd2c0fb15760860def1eef4d696e6768756151754"
+  },
+  {
+   "section": "H.4.1",
+   "m": 163,
+   "seed": "0x53814c050d44d696e67687561517580ca4e29ffd"
+  },
+  {
+   "section": "H.4.1",
+   "m": 163,
+   "seed": "0x50cbf1d95ca94d696e676875615175f16a36a3b8"
+  },
+  {
+   "section": "H.4.2",
+   "m": 176,
+   "seed": null
+  },
+  {
+   "section": "H.4.3",
+   "m": 191,
+   "seed": "0x4e13ca542744d696e67687561517552f279a8c84"
+  },
+  {
+   "section": "H.4.3",
+   "m": 191,
+   "seed": "0x0871ef2fef24d696e6768756151758bee0d95c15"
+  },
+  {
+   "section": "H.4.3",
+   "m": 191,
+   "seed": "0xe053512dc684d696e676875615175067ae786d1f"
+  },
+  {
+   "section": "H.4.3",
+   "m": 191,
+   "seed": "0xa399387eae54d696e6768756151750e58b416d57"
+  },
+  {
+   "section": "H.4.3",
+   "m": 191,
+   "seed": "0x2d88f7bc545794d696e676875615175973391555"
+  },
+  {
+   "section": "H.4.4",
+   "m": 208,
+   "seed": null
+  },
+  {
+   "section": "H.4.5",
+   "m": 239,
+   "seed": "0xd34b9a4d696e676875615175ca71b920bfefb05d"
+  },
+  {
+   "section": "H.4.5",
+   "m": 239,
+   "seed": "0x2aa6982fdfa4d696e676875615175d266727277d"
+  },
+  {
+   "section": "H.4.5",
+   "m": 239,
+   "seed": "0x9e076f4d696e676875615175e11e9fdd77f92041"
+  },
+  {
+   "section": "H.4.5",
+   "m": 239,
+   "seed": "0xf851638cfa4d696e67687561517556513841bfac"
+  },
+  {
+   "section": "H.4.5",
+   "m": 239,
+   "seed": "0x2c04f44d696e676875615175c586b41f6ca150c9"
+  },
+  {
+   "section": "H.4.6",
+   "m": 272,
+   "seed": null
+  },
+  {
+   "section": "H.4.7",
+   "m": 304,
+   "seed": null
+  },
+  {
+   "section": "H.4.8",
+   "m": 359,
+   "seed": "0x2b354920b724d696e67687561517585ba1332dc6"
+  },
+  {
+   "section": "H.4.9",
+   "m": 368,
+   "seed": null
+  },
+  {
+   "section": "H.4.10",
+   "m": 431,
+   "seed": null
+  }
+ ],
+ "census_hits": {
+  "H.5.1 example 1": [
+   "prime192",
+   139,
+   "prime192v1"
+  ],
+  "H.5.1 example 2": [
+   "prime192",
+   6013,
+   "prime192v2"
+  ],
+  "H.5.1 example 3": [
+   "prime192",
+   5228,
+   "prime192v3"
+  ],
+  "H.5.2 example 1": [
+   "prime239",
+   2185,
+   "prime239v1"
+  ],
+  "H.5.2 example 2": [
+   "prime239",
+   2320,
+   "prime239v2"
+  ],
+  "H.5.2 example 3": [
+   "prime239",
+   3048,
+   "prime239v3"
+  ],
+  "H.5.3 example 1": [
+   "P-256",
+   1842,
+   "prime256v1"
+  ]
+ },
+ "all_prime_examples_equal_1998_pinned": true
+}

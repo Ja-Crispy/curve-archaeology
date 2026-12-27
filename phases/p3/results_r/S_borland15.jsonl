@@ -1,0 +1,6 @@
+{"stage":"RS","gen":"borland15","tag":"FS","seed":4903,"position":63346,"target":"plantedS_67","off":0,"f":2,"e":0,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"RS","gen":"borland15","tag":"FS","seed":50393,"position":2324,"target":"plantedS_67","off":0,"f":2,"e":0,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"RS","gen":"borland15","tag":"FS","seed":52614,"position":28211,"target":"plantedS_26","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"RS","gen":"borland15","tag":"FS","seed":54471,"position":38170,"target":"plantedS_26","off":0,"f":2,"e":1,"rev":1,"matched_fields":4,"match_bits":64}
+{"stage":"RS","gen":"borland15","tag":"FS","seed":62904,"position":1109,"target":"plantedS_67","off":0,"f":2,"e":0,"rev":1,"matched_fields":4,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

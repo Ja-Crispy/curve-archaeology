@@ -1,0 +1,463 @@
+F2 done lrand48 tests 885300
+F2 done mrand48 tests 885300
+F2 done mrand48_long64 tests 449460
+F2 done lrand48_lo16 tests 1103220
+F2 done lrand48_lo15 tests 1103220
+F2 done lrand48_lo8 tests 606090
+F2 done mrand48_lo16 tests 1103220
+F2 done mrand48_lo8 tests 606090
+F2 done xsubi48 tests 231540
+F2 done ansi15 tests 1103220
+F2 done bsd43_31 tests 885300
+F2 done msvc15 tests 1103220
+F2 done borland15 tests 1103220
+F2 done borland31 tests 885300
+F2 done delphi32 tests 885300
+F2 done delphi16 tests 1103220
+F2 done delphi8 tests 606090
+F2 done vax32 tests 885300
+F2 done minstd0_31 tests 885300
+F2 done minstd_31 tests 885300
+F2 done randu31 tests 885300
+F2 done pari23_31 tests 885300
+F2 done pari23_chunk16 tests 1103220
+F2 done borosh32 tests 885300
+F2 -> /home/user/curve-archaeology/phases/p2/b163/results/F2.jsonl in 446 s
+F2 done lrand48 tests 1300
+F2 done mrand48 tests 1300
+F2 done mrand48_long64 tests 660
+F2 done lrand48_lo16 tests 1620
+F2 done lrand48_lo15 tests 1620
+F2 done lrand48_lo8 tests 890
+F2 done mrand48_lo16 tests 1620
+F2 done mrand48_lo8 tests 890
+F2 done xsubi48 tests 340
+F2 done ansi15 tests 1620
+F2 done bsd43_31 tests 1300
+F2 done msvc15 tests 1620
+F2 done borland15 tests 1620
+F2 done borland31 tests 1300
+F2 done delphi32 tests 1300
+F2 done delphi16 tests 1620
+F2 done delphi8 tests 890
+F2 done vax32 tests 1300
+F2 done minstd0_31 tests 1300
+F2 done minstd_31 tests 1300
+F2 done randu31 tests 1300
+F2 done pari23_31 tests 1300
+F2 done pari23_chunk16 tests 1620
+F2 done borosh32 tests 1300
+F2 real-only recount -> /home/user/curve-archaeology/phases/p2/b163/results/F2_real.jsonl in 4 s
+X done centre 863711343
+X done centre 431855671
+X done centre 863966734
+X done centre 431983367
+X done centre 871002724
+X done centre 435501362
+X done centre 871696354
+X done centre 435848177
+X done centre 872952608
+X done centre 436476304
+X done centre 891607927
+X done centre 445803963
+X done centre 446413329
+X done centre 892826658
+X done centre 446413432
+X done centre 892826864
+X done centre 446413509
+X done centre 892827018
+X done centre 446413564
+X done centre 892827128
+X real -> /home/user/curve-archaeology/phases/p2/b163/results/X_real.jsonl in 85 s
+X done centre 892826864
+X planted 0 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_0.jsonl in 1 s
+X done centre 863966734
+X planted 1 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_1.jsonl in 2 s
+X done centre 892826864
+X planted 2 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_2.jsonl in 2 s
+X done centre 872952608
+X planted 3 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_3.jsonl in 2 s
+X done centre 445803963
+X planted 4 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_4.jsonl in 1 s
+X done centre 435848177
+X planted 5 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_5.jsonl in 1 s
+X done centre 446413329
+X planted 6 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_6.jsonl in 1 s
+X done centre 863966734
+X planted 7 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_7.jsonl in 2 s
+X done centre 863711343
+X planted 8 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_8.jsonl in 2 s
+X done centre 446413432
+X planted 9 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_9.jsonl in 1 s
+X done centre 892826864
+X planted 10 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_10.jsonl in 2 s
+X done centre 892826864
+X planted 11 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_11.jsonl in 2 s
+X done centre 445803963
+X planted 12 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_12.jsonl in 1 s
+X done centre 863711343
+X planted 13 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_13.jsonl in 2 s
+X done centre 871002724
+X planted 14 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_14.jsonl in 2 s
+X done centre 871696354
+X planted 15 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_15.jsonl in 2 s
+X done centre 435848177
+X planted 16 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_16.jsonl in 1 s
+X done centre 436476304
+X planted 17 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_17.jsonl in 1 s
+X done centre 871002724
+X planted 18 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_18.jsonl in 2 s
+X done centre 871002724
+X planted 19 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_19.jsonl in 2 s
+X done centre 892826864
+X planted 20 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_20.jsonl in 1 s
+X done centre 435848177
+X planted 21 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_21.jsonl in 1 s
+X done centre 445803963
+X planted 22 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_22.jsonl in 1 s
+X done centre 436476304
+X planted 23 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_23.jsonl in 1 s
+X done centre 446413564
+X planted 24 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_24.jsonl in 1 s
+X done centre 435848177
+X planted 25 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_25.jsonl in 1 s
+X done centre 436476304
+X planted 26 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_26.jsonl in 1 s
+X done centre 891607927
+X planted 27 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_27.jsonl in 2 s
+X done centre 892826658
+X planted 28 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_28.jsonl in 2 s
+X done centre 446413564
+X planted 29 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_29.jsonl in 1 s
+X done centre 871696354
+X planted 30 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_30.jsonl in 2 s
+X done centre 446413329
+X planted 31 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_31.jsonl in 1 s
+X done centre 871002724
+X planted 32 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_32.jsonl in 2 s
+X done centre 435848177
+X planted 33 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_33.jsonl in 1 s
+X done centre 872952608
+X planted 34 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_34.jsonl in 2 s
+X done centre 435501362
+X planted 35 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_35.jsonl in 1 s
+X done centre 872952608
+X planted 36 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_36.jsonl in 2 s
+X done centre 431983367
+X planted 37 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_37.jsonl in 1 s
+X done centre 446413564
+X planted 38 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_38.jsonl in 1 s
+X done centre 445803963
+X planted 39 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_39.jsonl in 1 s
+X done centre 431983367
+X planted 40 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_40.jsonl in 1 s
+X done centre 446413432
+X planted 41 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_41.jsonl in 1 s
+X done centre 446413329
+X planted 42 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_42.jsonl in 1 s
+X done centre 431983367
+X planted 43 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_43.jsonl in 1 s
+X done centre 446413564
+X planted 44 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_44.jsonl in 1 s
+X done centre 436476304
+X planted 45 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_45.jsonl in 1 s
+X done centre 871002724
+X planted 46 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_46.jsonl in 2 s
+X done centre 872952608
+X planted 47 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_47.jsonl in 2 s
+X done centre 445803963
+X planted 48 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_48.jsonl in 1 s
+X done centre 891607927
+X planted 49 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_49.jsonl in 2 s
+X done centre 431983367
+X planted 50 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_50.jsonl in 1 s
+X done centre 446413432
+X planted 51 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_51.jsonl in 1 s
+X done centre 435848177
+X planted 52 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_52.jsonl in 1 s
+X done centre 863711343
+X planted 53 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_53.jsonl in 2 s
+X done centre 892826658
+X planted 54 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_54.jsonl in 2 s
+X done centre 892827018
+X planted 55 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_55.jsonl in 2 s
+X done centre 446413509
+X planted 56 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_56.jsonl in 1 s
+X done centre 872952608
+X planted 57 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_57.jsonl in 1 s
+X done centre 446413509
+X planted 58 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_58.jsonl in 1 s
+X done centre 445803963
+X planted 59 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_59.jsonl in 1 s
+X done centre 445803963
+X planted 60 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_60.jsonl in 1 s
+X done centre 431983367
+X planted 61 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_61.jsonl in 1 s
+X done centre 892826658
+X planted 62 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_62.jsonl in 2 s
+X done centre 436476304
+X planted 63 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_63.jsonl in 1 s
+X done centre 446413432
+X planted 64 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_64.jsonl in 1 s
+X done centre 871002724
+X planted 65 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_65.jsonl in 2 s
+X done centre 871002724
+X planted 66 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_66.jsonl in 2 s
+X done centre 871002724
+X planted 67 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_67.jsonl in 2 s
+X done centre 871696354
+X planted 68 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_68.jsonl in 3 s
+X done centre 892826864
+X planted 69 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_69.jsonl in 2 s
+X done centre 871696354
+X planted 70 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_70.jsonl in 2 s
+X done centre 872952608
+X planted 71 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_71.jsonl in 2 s
+X done centre 435501362
+X planted 72 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_72.jsonl in 1 s
+X done centre 436476304
+X planted 73 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_73.jsonl in 1 s
+X done centre 872952608
+X planted 74 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_74.jsonl in 2 s
+X done centre 445803963
+X planted 75 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_75.jsonl in 1 s
+X done centre 892826658
+X planted 76 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_76.jsonl in 2 s
+X done centre 892826658
+X planted 77 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_77.jsonl in 2 s
+X done centre 871696354
+X planted 78 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_78.jsonl in 2 s
+X done centre 892827128
+X planted 79 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_79.jsonl in 2 s
+X done centre 446413329
+X planted 80 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_80.jsonl in 1 s
+X done centre 871002724
+X planted 81 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_81.jsonl in 1 s
+X done centre 871696354
+X planted 82 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_82.jsonl in 2 s
+X done centre 871696354
+X planted 83 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_83.jsonl in 2 s
+X done centre 446413564
+X planted 84 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_84.jsonl in 1 s
+X done centre 431855671
+X planted 85 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_85.jsonl in 1 s
+X done centre 446413432
+X planted 86 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_86.jsonl in 1 s
+X done centre 431855671
+X planted 87 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_87.jsonl in 1 s
+X done centre 431983367
+X planted 88 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_88.jsonl in 1 s
+X done centre 871002724
+X planted 89 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_89.jsonl in 2 s
+X done centre 863966734
+X planted 90 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_90.jsonl in 2 s
+X done centre 436476304
+X planted 91 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_91.jsonl in 1 s
+X done centre 431983367
+X planted 92 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_92.jsonl in 1 s
+X done centre 431855671
+X planted 93 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_93.jsonl in 1 s
+X done centre 892826864
+X planted 94 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_94.jsonl in 2 s
+X done centre 446413564
+X planted 95 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_95.jsonl in 1 s
+X done centre 863711343
+X planted 96 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_96.jsonl in 2 s
+X done centre 863966734
+X planted 97 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_97.jsonl in 2 s
+X done centre 872952608
+X planted 98 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_98.jsonl in 2 s
+X done centre 431855671
+X planted 99 -> /home/user/curve-archaeology/phases/p2/b163/results/X_planted_99.jsonl in 1 s
+X done centre 863711343
+X done centre 431855671
+X null -> /home/user/curve-archaeology/phases/p2/b163/results/X_null.jsonl in 989 s
+S1a done lrand48
+S1a lrand48 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_lrand48.jsonl in 19 s
+S1a done mrand48
+S1a mrand48 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_mrand48.jsonl in 21 s
+S1a done mrand48_long64
+S1a mrand48_long64 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_mrand48_long64.jsonl in 24 s
+S1a done drand48_byte
+S1a drand48_byte -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_drand48_byte.jsonl in 20 s
+S1a done drand48_16
+S1a drand48_16 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_drand48_16.jsonl in 24 s
+S1a done lrand48_15top
+S1a lrand48_15top -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_lrand48_15top.jsonl in 19 s
+S1a done lrand48_lo16
+S1a lrand48_lo16 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_lrand48_lo16.jsonl in 21 s
+S1a done lrand48_lo15
+S1a lrand48_lo15 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_lrand48_lo15.jsonl in 21 s
+S1a done lrand48_lo8
+S1a lrand48_lo8 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_lrand48_lo8.jsonl in 21 s
+S1a done mrand48_lo16
+S1a mrand48_lo16 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_mrand48_lo16.jsonl in 23 s
+S1a done mrand48_lo8
+S1a mrand48_lo8 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_mrand48_lo8.jsonl in 25 s
+S1a done java_next32
+S1a java_next32 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_java_next32.jsonl in 24 s
+S1a done ansi15
+S1a ansi15 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_ansi15.jsonl in 23 s
+S1a done bsd43_31
+S1a bsd43_31 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_bsd43_31.jsonl in 32 s
+S1a done msvc15
+S1a msvc15 -> /home/user/curve-archaeology/phases/p2/b163/results/S1a_msvc15.jsonl in 32 s
+S1b done glibc_random3
+S1b glibc_random3 [53251650,65371371] k=[16, 15, 14] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_53251650.jsonl in 83 s
+S1b done glibc_random3
+S1b glibc_random3 [65540492,70399938] k=[13] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_65540492.jsonl in 31 s
+S1b done glibc_random3
+S1b glibc_random3 [71002200,76266599] k=[12] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_71002200.jsonl in 34 s
+S1b done glibc_random3
+S1b glibc_random3 [77456945,83199927] k=[11] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_77456945.jsonl in 35 s
+S1b done glibc_random3
+S1b glibc_random3 [85202640,91519919] k=[10] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_85202640.jsonl in 38 s
+S1b done glibc_random3
+S1b glibc_random3 [94669600,101688799] k=[9] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_94669600.jsonl in 44 s
+S1b done glibc_random3
+S1b glibc_random3 [106503300,114399899] k=[8] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_106503300.jsonl in 53 s
+S1b done glibc_random3
+S1b glibc_random3 [121718057,130742742] k=[7] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_121718057.jsonl in 58 s
+S1b done glibc_random3
+S1b glibc_random3 [142004400,152533199] k=[6] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_142004400.jsonl in 75 s
+S1b done glibc_random3
+S1b glibc_random3 [170405280,183039839] k=[5] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_170405280.jsonl in 90 s
+S1b done glibc_random3
+S1b glibc_random3 [213006600,228799799] k=[4] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_213006600.jsonl in 117 s
+S1b done glibc_random3
+S1b glibc_random3 [284008800,305066399] k=[3] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_284008800.jsonl in 162 s
+S1b done glibc_random3
+S1b glibc_random3 [426013200,457599599] k=[2] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_426013200.jsonl in 248 s
+S1b done glibc_random3
+S1b glibc_random3 [852026400,915199199] k=[1] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_852026400.jsonl in 507 s
+S1b done bsd_random3
+S1b bsd_random3 [53251650,65371371] k=[16, 15, 14] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_53251650.jsonl in 98 s
+S1b done bsd_random3
+S1b bsd_random3 [65540492,70399938] k=[13] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_65540492.jsonl in 36 s
+S1b done bsd_random3
+S1b bsd_random3 [71002200,76266599] k=[12] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_71002200.jsonl in 44 s
+S1b done bsd_random3
+S1b bsd_random3 [77456945,83199927] k=[11] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_77456945.jsonl in 49 s
+S1b done bsd_random3
+S1b bsd_random3 [85202640,91519919] k=[10] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_85202640.jsonl in 50 s
+S1b done bsd_random3
+S1b bsd_random3 [94669600,101688799] k=[9] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_94669600.jsonl in 54 s
+S1b done bsd_random3
+S1b bsd_random3 [106503300,114399899] k=[8] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_106503300.jsonl in 65 s
+S1b done bsd_random3
+S1b bsd_random3 [121718057,130742742] k=[7] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_121718057.jsonl in 64 s
+S1b done bsd_random3
+S1b bsd_random3 [142004400,152533199] k=[6] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_142004400.jsonl in 81 s
+S1b done bsd_random3
+S1b bsd_random3 [170405280,183039839] k=[5] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_170405280.jsonl in 96 s
+S1b done bsd_random3
+S1b bsd_random3 [213006600,228799799] k=[4] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_213006600.jsonl in 123 s
+S1b done bsd_random3
+S1b bsd_random3 [284008800,305066399] k=[3] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_284008800.jsonl in 144 s
+S1b done bsd_random3
+S1b bsd_random3 [426013200,457599599] k=[2] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_426013200.jsonl in 244 s
+S1b done bsd_random3
+S1b bsd_random3 [852026400,915199199] k=[1] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_852026400.jsonl in 464 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [53251650,65371371] k=[16, 15, 14] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_53251650.jsonl in 127 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [65540492,70399938] k=[13] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_65540492.jsonl in 45 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [71002200,76266599] k=[12] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_71002200.jsonl in 40 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [77456945,83199927] k=[11] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_77456945.jsonl in 46 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [85202640,91519919] k=[10] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_85202640.jsonl in 48 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [94669600,101688799] k=[9] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_94669600.jsonl in 52 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [106503300,114399899] k=[8] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_106503300.jsonl in 74 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [121718057,130742742] k=[7] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_121718057.jsonl in 72 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [142004400,152533199] k=[6] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_142004400.jsonl in 84 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [170405280,183039839] k=[5] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_170405280.jsonl in 95 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [213006600,228799799] k=[4] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_213006600.jsonl in 118 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [284008800,305066399] k=[3] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_284008800.jsonl in 167 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [426013200,457599599] k=[2] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_426013200.jsonl in 232 s
+S1b done gmp2_glue_glibc3
+S1b gmp2_glue_glibc3 [852026400,915199199] k=[1] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_852026400.jsonl in 496 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [53251650,65371371] k=[16, 15, 14] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_53251650.jsonl in 114 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [65540492,70399938] k=[13] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_65540492.jsonl in 37 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [71002200,76266599] k=[12] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_71002200.jsonl in 39 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [77456945,83199927] k=[11] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_77456945.jsonl in 45 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [85202640,91519919] k=[10] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_85202640.jsonl in 55 s
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_53251650.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_65540492.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_71002200.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_77456945.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_85202640.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_94669600.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_106503300.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_121718057.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_142004400.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_170405280.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_213006600.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_284008800.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_426013200.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_glibc_random3_852026400.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_53251650.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_65540492.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_71002200.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_77456945.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_85202640.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_94669600.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_106503300.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_121718057.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_142004400.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_170405280.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_213006600.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_284008800.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_426013200.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_bsd_random3_852026400.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_53251650.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_65540492.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_71002200.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_77456945.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_85202640.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_94669600.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_106503300.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_121718057.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_142004400.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_170405280.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_213006600.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_284008800.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_426013200.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_glibc3_852026400.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_53251650.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_65540492.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_71002200.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_77456945.jsonl (complete)
+skip /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_85202640.jsonl (complete)
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [94669600,101688799] k=[9] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_94669600.jsonl in 70 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [106503300,114399899] k=[8] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_106503300.jsonl in 63 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [121718057,130742742] k=[7] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_121718057.jsonl in 70 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [142004400,152533199] k=[6] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_142004400.jsonl in 85 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [170405280,183039839] k=[5] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_170405280.jsonl in 96 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [213006600,228799799] k=[4] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_213006600.jsonl in 124 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [284008800,305066399] k=[3] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_284008800.jsonl in 165 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [426013200,457599599] k=[2] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_426013200.jsonl in 242 s
+S1b done gmp2_glue_bsd3
+S1b gmp2_glue_bsd3 [852026400,915199199] k=[1] -> /home/user/curve-archaeology/phases/p2/b163/results/S1b_gmp2_glue_bsd3_852026400.jsonl in 483 s

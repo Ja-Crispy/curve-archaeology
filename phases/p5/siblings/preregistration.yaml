@@ -1,0 +1,147 @@
+# phases/p5/siblings/preregistration.yaml — GOST sibling targets (builder key gost2)
+# Written 2026-12-25 BEFORE any search (CLAUDE.md rules 2, 8, 9; PROPOSAL §2 rule 1).
+# The SHA-256 of this file as frozen before the first run is recorded in
+# research/gost2.md §0 and in results.json["preregistration_sha256"].
+# Nothing below is changed after the runs; anything learned afterwards goes in
+# results.json / README.md / research/gost2.md and is tagged exploratory.
+
+version: 1
+date: 2026-12-25
+phase: 5
+key: gost2
+sources:
+  rfc4357: {url: "https://www.rfc-editor.org/rfc/rfc4357.txt", sha256: "384473bcec574b8934e45346006d91efaff7f92bdfd868ec3913cc713f6e21d2", parsed_by: "phases/p5/siblings/parse_rfc4357_seeds.py -> rfc4357_triples.json (cross-checked against gens/vectors/gost_rfc4357.json: identical x0, c, d for all 8 sets)"}
+  ec_params: "phases/p5/gost_ec_params.json (RFC 4357 §11.4 + RFC 7836 App. A, cross-checked vs std-curves and gost-engine by the gost agent)"
+  wikipedia_lcg: {url: "https://en.wikipedia.org/wiki/Linear_congruential_generator", sha256: "dea0185a65506c4e9a3029dd754fee5e8bba57e3009adb6934f6b922b87d058a", use: "[FS] Delphi/Turbo Pascal Random constants 134775813, 1, mod 2^32, output = bits 63..32 of seed*L; the only reachable source"}
+
+# ---------------------------------------------------------------- targets
+# capacity = bit length (treated as uniformly random before the search); best
+# reachable tier from capacity alone (PROPOSAL §2 rule 1: < 80 bits cannot reach A;
+# < ~20 bits accounting-only).
+targets:
+  T1_pairs:            # x0 || c, each 32-bit big-endian (little-endian handled by the byteswap consumer)
+    - {id: pair_cpA,   set: id-GostR3410-94-CryptoPro-A-ParamSet,    bits: 64, best_tier: B}
+    - {id: pair_cpB,   set: id-GostR3410-94-CryptoPro-B-ParamSet,    bits: 64, best_tier: B}
+    - {id: pair_cpC,   set: id-GostR3410-94-CryptoPro-C-ParamSet,    bits: 64, best_tier: B}
+    - {id: pair_cpD,   set: id-GostR3410-94-CryptoPro-D-ParamSet,    bits: 64, best_tier: B}
+    - {id: pair_xchA,  set: id-GostR3410-94-CryptoPro-XchA-ParamSet, bits: 64, best_tier: B}
+    - {id: pair_xchB,  set: id-GostR3410-94-CryptoPro-XchB-ParamSet, bits: 64, best_tier: B}
+    - {id: pair_xchC,  set: id-GostR3410-94-CryptoPro-XchC-ParamSet, bits: 64, best_tier: B}
+    - {id: pair_test16, set: id-GostR3410-94-TestParamSet, bits: 32, best_tier: accounting-only, note: "16-bit x0 = 0x5ec9, c = 0x7341; accounting only"}
+    note: >
+      A single pair gives at most 32 fresh bits after the first word is consumed by state
+      recovery, so under the window test (stage F) a pair alone is BELOW the reporting
+      threshold by construction (noise); pairs can only be explained through stages S/D
+      (seed + position < 64 bits of hypothesis) or through the cross-set streams below.
+  T1_streams:          # the fourteen words in RFC order A, B, C, D, XchA, XchB, XchC
+    - {id: stream14,   layout: "x0_A c_A x0_B c_B ... x0_XchC c_XchC (7 × 8 bytes)", bits: 448, best_tier: A}
+    - {id: stream_x0,  layout: "x0_A .. x0_XchC (7 × 4 bytes)", bits: 224, best_tier: A}
+    - {id: stream_c,   layout: "c_A .. c_XchC (7 × 4 bytes)", bits: 224, best_tier: A}
+  T1_d:                # the optional d values (generator for a, procedure C), big-endian, word-padded (ceil(bits/32) words)
+    - {id: d_cpB,  bits: 672, words: 21, best_tier: A}
+    - {id: d_cpC,  bits: 63,  words: 2,  best_tier: B}
+    - {id: d_cpD,  bits: 223, words: 7,  best_tier: A}
+    - {id: d_xchA, bits: 414, words: 13, best_tier: A}
+    - {id: d_xchB, bits: 255, words: 8,  best_tier: A}
+    - {id: d_xchC, bits: 288, words: 9,  best_tier: A}
+    - {id: d_test, bits: 2, best_tier: accounting-only, note: "d = 2 for the Test set; accounting only"}
+  T2_seeds:            # TC26 twisted-Edwards 96-byte seeds (Alekseev–Nikolaev–Smyshlyaev 2018)
+    status: "NOT AVAILABLE IN THE REPO (gost_ec_params.json and research/gost.md hold no seed); fetch attempts
+      2026-12-25: mathnet.ru (connection reset), ctcrypt.ru (404), ru.wikipedia (429), semanticscholar (429),
+      GitHub code search (no file with the seeds found). If the seeds arrive, they are run through stages F/S/D
+      exactly as the T1 streams, as 96-byte targets, with search_bits += log2(2) for the two extra targets."
+    - {id: seed_256B, bits: 768, best_tier: A}
+    - {id: seed_512C, bits: 768, best_tier: A}
+  T4_siblings:         # Weierstrass b values of the 2001/2012 sets (rule 5), big-endian, word-padded
+    - {id: b_test2001, set: id-GostR3410-2001-TestParamSet, bits: 255, words: 8, best_tier: A}
+    - {id: b_cpB,      set: id-GostR3410-2001-CryptoPro-B-ParamSet, bits: 254, words: 8, best_tier: A}
+    - {id: b_512A,     set: id-tc26-gost-3410-12-512-paramSetA, bits: 512, words: 16, best_tier: A}
+    - {id: b_512B,     set: id-tc26-gost-3410-12-512-paramSetB, bits: 511, words: 16, best_tier: A}
+    - {id: b_2012_256A, set: id-tc26-gost-3410-2012-256-paramSetA, bits: 254, words: 8, best_tier: A}
+    - {id: b_512C,     set: id-tc26-gost-3410-2012-512-paramSetC, bits: 512, words: 16, best_tier: A}
+    - {id: b_cpA, value: 166,   bits: 8,  best_tier: accounting-only}
+    - {id: b_cpC, value: 32858, bits: 15, best_tier: accounting-only}
+  T3_choices:          # structured-choice accounting (PROPOSAL §2 rules 6, 7): entropy and rank under pre-declared orderings
+    - {id: choice_c_0x123,  value: 291,   bits: 9,  best_tier: accounting-only}
+    - {id: choice_x0_3,     value: 3,     bits: 2,  best_tier: accounting-only}
+    - {id: choice_b_32858,  value: 32858, bits: 15, best_tier: accounting-only}
+    - {id: choice_b_166,    value: 166,   bits: 8,  best_tier: accounting-only}
+    - {id: choice_p_617,    value: "2^256 - 617", bits: 10, best_tier: accounting-only, note: "capacity = log2(gap to a typical 'k-th prime below 2^256' choice), ~10 bits"}
+    - {id: choice_x_3_512A, value: 3, bits: 2, best_tier: accounting-only}
+
+# ---------------------------------------------------------------- generators
+# All constants from gens/ (verified rows) or, for Delphi, from the fetched Wikipedia
+# table [FS] (no primary Borland source reachable; vectors = the documented recurrence
+# transcribed in C and in Python, agreeing with each other: single-path, tagged [FS]).
+# A negative touched only by the [FS] Delphi rows is reported "negative ([FS] generator)".
+generators:
+  lcg_windows:        # (name, a, c, m, shift, width, field, seeding for stage S, default state for stage D)
+    - {name: lrand48,        a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 17, width: 31, field: 32, seed: "srand48(s): (s<<16)|0x330E", default: [0x1234ABCD330E, 0]}
+    - {name: mrand48,        a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 16, width: 32, field: 32, seed: "srand48", default: [0x1234ABCD330E, 0], note: "java.util.Random next(32) is the same window; Java seeding is listed separately"}
+    - {name: drand48_byte,   a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 40, width: 8,  field: 8,  seed: "srand48", default: [0x1234ABCD330E, 0], note: "stage F via solvers/fingerprint.py lattice path (40 hidden bits); stages S/D in C"}
+    - {name: java_next32,    a: 0x5DEECE66D, c: 0xB, m: 2^48, shift: 16, width: 32, field: 32, seed: "setSeed(s): (s ^ 0x5DEECE66D) & (2^48-1)", default: none}
+    - {name: ansi15,         a: 1103515245, c: 12345, m: 2^32, shift: 16, width: 15, field: 16, seed: "srand(s): X = s", default: 1, note: "C89 example / V7 / SysV / Watcom"}
+    - {name: bsd43_31,       a: 1103515245, c: 12345, m: 2^32, shift: 0,  width: 31, field: 32, seed: "srand(s)", default: 1}
+    - {name: msvc15,         a: 214013, c: 2531011, m: 2^32, shift: 16, width: 15, field: 16, seed: "srand(s)", default: 1}
+    - {name: borland15,      a: 22695477, c: 1, m: 2^32, shift: 16, width: 15, field: 16, seed: "srand(s)", default: 1, tag: FS}
+    - {name: borland31,      a: 22695477, c: 1, m: 2^32, shift: 0,  width: 31, field: 32, seed: "srand(s)", default: 1, tag: FS}
+    - {name: delphi32,       a: 134775813, c: 1, m: 2^32, shift: 0,  width: 32, field: 32, seed: "RandSeed := s", default: 0, tag: FS, note: "raw RandSeed (Random(2^32) is not expressible; this is the state itself)"}
+    - {name: delphi16,       a: 134775813, c: 1, m: 2^32, shift: 16, width: 16, field: 16, seed: "RandSeed := s", default: 0, tag: FS, note: "Random(65536) = bits 63..32 of seed*65536"}
+    - {name: delphi8,        a: 134775813, c: 1, m: 2^32, shift: 24, width: 8,  field: 8,  seed: "RandSeed := s", default: 0, tag: FS, note: "Random(256)"}
+    - {name: vax32,          a: 69069, c: 1, m: 2^32, shift: 0, width: 32, field: 32, seed: "X = s", default: 1}
+    - {name: minstd0_31,     a: 16807, c: 0, m: 2^31-1, shift: 0, width: 31, field: 32, seed: "X = s (s >= 1)", default: 1}
+    - {name: minstd_31,      a: 48271, c: 0, m: 2^31-1, shift: 0, width: 31, field: 32, seed: "X = s (s >= 1)", default: 1}
+    - {name: randu31,        a: 65539, c: 0, m: 2^31, shift: 0, width: 31, field: 32, seed: "X = s (odd)", default: 1, tag: implausible}
+    - {name: pari23_31,      a: 1000276549, c: 12347, m: 2^31, shift: 0, width: 31, field: 32, seed: "setrand(s)", default: 1}
+    - {name: borosh32,       a: 1812433253, c: 0, m: 2^32, shift: 0, width: 32, field: 32, seed: "X = s (odd)", default: 1, tag: implausible}
+    - {name: gost16_c0x123,  a: 19381, c: 0x123, m: 2^16, shift: 0, width: 16, field: 16, seed: "x0 = s", default: none}
+    - {name: gost32_c0x123,  a: 97781173, c: 0x123, m: 2^32, shift: 0, width: 32, field: 32, seed: "x0 = s", default: none, note: "the CryptoPro-C increment"}
+    - {name: gost32_c1,      a: 97781173, c: 1, m: 2^32, shift: 0, width: 32, field: 32, seed: "x0 = s", default: none}
+    - {name: gost32_c0,      a: 97781173, c: 0, m: 2^32, shift: 0, width: 32, field: 32, seed: "x0 = s", default: none}
+  gost_unknown_increment:   # stage F only (algebraic): full-word GOST LCG with ANY increment; c = w1 - a*w0; match on words 3..n
+    - {name: gost16_anyc, a: 19381, m: 2^16}
+    - {name: gost32_anyc, a: 97781173, m: 2^32}
+  large_state:        # stage S/D only (hash-table sweep); 32-bit or 31-bit words
+    - {name: mt19937_2002,  seed: "init_genrand(s)", default: 5489, width: 32}
+    - {name: mt19937_1998,  seed: "sgenrand(s)",     default: 4357, width: 32}
+    - {name: mt19937_1999,  seed: "init_1999(s)",    default: 4357, width: 32}
+    - {name: cpython_mt,    seed: "init_by_array([s]) = random.seed(s), getrandbits(32) words", default: none, width: 32}
+    - {name: glibc_random3, seed: "srandom(s), glibc2 fill (16807 mod 2^31-1), TYPE_3", default: 1, width: 31}
+    - {name: bsd_random3,   seed: "srandom(s), 4.3BSD fill (1103515245 X + 12345), TYPE_3", default: 1, width: 31}
+  not_covered: "Maple (base-10^12 words), FreeLIP limbs (26/30-bit), GMP-LC (64-bit chunks), PARI xorgens (2011+, post-dates RFC 4357), Wichmann–Hill (unverified), MIRACL, VB Rnd, MATLAB — none emits 8/16/32-bit words in a layout a 2001–2006 CryptoPro tool would have written; recorded as uncovered, not as negatives."
+
+# ---------------------------------------------------------------- stages (slicing / consumer / seed space / search_bits)
+stages:
+  F_window_consistency:
+    what: "For each target, each byte offset, each field width f in {8,16,32} with value width w per generator (zero-top signature when w < f), each consumer (in-order, reversed, byteswap, reversed+byteswap): recover the hidden state bits of the first field (brute force <= 24 hidden bits in C; lattice via solvers/fingerprint.py / solvers/lcg_lattice.py for the 40-hidden-bit drand48 byte window) and check consecutive-output consistency of every later field. GOST any-c: c from the first two words, check from the third."
+    reporting_threshold: "match_bits >= 64 (signature bits + value bits of fields after the first); stream/d/b targets only — pairs cannot reach it"
+    tests_per_target: "~ (56+56+28+28+14 offsets×slicings) × 4 consumers × 22 generators ≈ 1.6e4"
+    search_bits: "log2(m_max = 2^48) + log2(1.6e4 × 22 targets) ≈ 48 + 18.4 = 66.4 (48-bit-state rows); 32 + 18.4 = 50.4 for 32-bit rows; reported per hit with the generator's own state size"
+    controls: "planted: per generator, 100 targets of the stream14 shape (14 fields from a random state at a random offset) → ≥ 99 recovered at the threshold; null: 1000 random 56-byte strings → 0 hits at the threshold. drand48-byte lattice path: solvers/test_report_full.json lcg_controls (100/100 planted, 0/1000 null) + the four binary seeds."
+  S_small_seed_sweep:
+    what: "C hot loop: for each stream class (every lcg_windows row that has a seeding, java_next32, the 6 large_state rows), seeds s in [0, 2^16), positions [0, 2^16): the rolling 64-bit window of consecutive fields (2×32, 4×16 or 8×8 bits) is looked up in a hash table of every 64-bit window of every target (all byte offsets; big- and little-endian field order; 15/31-bit rows require zero top bits). A hit is extended forward over the rest of the target."
+    reporting_threshold: "a 64-bit window hit (then extended)"
+    search_bits: "log2(32 stream classes × 2^16 seeds × 2^16 positions × ~3000 target windows) ≈ 5 + 32 + 11.6 = 48.6; margin = extended match_bits − 48.6"
+    expected_false_hits: "≈ 2^(48.6 − 64) ≈ 2^-15 per run"
+    controls: "planted: 100 (class, seed, position, layout) windows added to the table → ≥ 99 found; null: 1000 random 8-byte windows added → 0 found."
+  D_default_streams:
+    what: "same loop, one stream per documented unseeded state: rand48 SysV 0x1234ABCD330E and glibc 0 (×3 windows), rand() rows at 1, Delphi 0 (×3), VAX/minstd0/minstd/RANDU/PARI/Borosh at 1, MT 4357 (1998, 1999) and 5489 (2002), random() srandom(1) glibc2 and bsd; positions [0, 2^24)"
+    reporting_threshold: "64-bit window hit (then extended)"
+    search_bits: "log2(25 streams × 2^24 × 3000) ≈ 4.6 + 24 + 11.6 = 40.2"
+    controls: "planted: 100 windows copied from the streams at random positions → ≥ 99; null: 1000 random windows → 0."
+  G_gost_chain_continuation:
+    what: "Structured hypothesis: a CryptoPro set's x0 (or c) is the LCG state left by generating another set (the final y0 of Procedure B′ for set k, 32-bit), or the first LCG output of another set's (x0, c). 7 sets × {final y0, first output} vs the 14 published words."
+    search_bits: "log2(7 × 2 × 14) = 7.6"
+    reporting_threshold: "exact 32-bit equality (margin 32 − 7.6 = 24.4 → Tier C lead if it ever fires)"
+    controls: "null: 1000 random 32-bit words against the same 14 candidates → expected 1000×14/2^32 ≈ 3e-6 hits; planted: n/a (equality test)"
+  T3_accounting:
+    orderings_c_0x123: ["O1 smallest c with p ≡ 3 (mod 4), x0 = 3 fixed (prior sweep_c.json)", "O2 smallest c with p ≡ 3 (mod 8) (prior sweep_c.json, exploratory)", "O3 ascending-hex-digit constants 0x1, 0x12, 0x123, 0x1234, 0x12345, 0x123456 (rank of 0x123)", "O4 positive integers (rank = 291)", "O5 printable-ASCII two-byte readings (yes/no)", "O6 date readings d/m, m/d (yes/no)"]
+    orderings_x0_3: ["O1 smallest x0 with p ≡ 3 (mod 4), c = 0x123 (prior sweep_x0.json: rank 2)", "O2 positive integers (rank 3)", "O3 smallest x0 ≥ 2 (the smallest seed giving a non-degenerate LCG start) (rank 2)"]
+    orderings_b_32858: ["O1 smallest b with prime group order, a = p − 3 (DiSSECT: 80th admissible; SEA sweep over b = 1..32858 is NOT run here — compute budget; registered as the confirmation test)", "O2 hex/ASCII/date readings of 0x805A (yes/no)"]
+    orderings_b_166: ["O1 smallest b in [1, 166] with prime order for p = 2^256 − 617, a = p − 3: re-verified by early-abort SEA over b = 1..166 (≤ 2 processes)"]
+    orderings_p_617: ["O1 k-th largest prime below 2^256 (rank k computed with PARI precprime)", "O2 k-th largest prime below 2^256 with p ≡ 3 (mod 4)"]
+    orderings_x_3_512A: ["O1 smallest x ≥ 1 with x^3 + ax + b a square mod p (rank)", "O2 smallest x ≥ 1 giving a point of order q (rank)"]
+    search_bits: "log2(number of orderings per value), reported per value; all values are accounting-only (< 20 bits)"
+  T4_cross_target: "the sibling b values are in the target table from the start (stages F/S/D scan them in the same run; their windows are in the same hash table), so search_bits above already include them (rule 5)."
+
+era_plausibility: "CryptoPro, Moscow, 2001–2005 (RFC 4357 Jan 2006): Windows/MSVC and Borland/Delphi tooling plausible for a Russian vendor; Unix rand48/rand()/random() plausible; MT19937 (1998+) plausible; PARI/Maple possible for parameter work; RANDU/Borosh implausible (tagged)."

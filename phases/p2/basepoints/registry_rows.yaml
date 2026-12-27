@@ -1,0 +1,165 @@
+# Rows for registry/hypotheses.yaml from phases/p2/basepoints (Phase 2b, builder `ysign`). NOT applied to registry/
+# by the builder; the lead appends them and fills `commit`. Schema: registry/SCHEMA.md. Code run on top of 929b0f0.
+# Pre-registration: preregistration.yaml sha256 3b6000d1…a105 (2026-12-25 07:56 UTC), checked by evaluate.py and
+# test_basepoints.py. All numbers from results.json.
+# Relation to pilot rows: p2-freelip-state-xg-* (state-complete CVP, NBITS 26) are NOT superseded here — the
+# in-repo re-run of those is solvers/test_report_full.json; the rows below add NBITS 30/62, the call-structure model,
+# the structured seed lists and the default stream. p2-freelip-ysign-lead is scored by p2-ysign-rules-six.
+
+- id: p2-ysign-rules-six
+  kind: hypothesis
+  phase: 2
+  target: freelip-base-points-x6-y-sign
+  target_capacity_bits: 6
+  best_reachable_tier: accounting-only
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: "sign bit s_i = [published Gy == alpha^((p+1)/4)] for the six FreeLIP points; rules predict y bit-exactly from (a) deterministic root conventions (canonical, negative, smaller, larger, even, odd, X9.62 D.1.4 Algorithm 3 Lucas with P = 1,2,3,...), (b) Algorithm 3 with P = zrandomb(p) or zrandom(RADIX) drawn after x, (c) 13 single bits (state low bit / limb top bit at draws 1, 7, 8 and the draw after x; x, x_raw, k, seed, c parity) x 4 mappings (canonical iff bit, y parity := bit, both polarities)"
+  transforms: []
+  parameter_ranges: "61 rules fixed in preregistration.yaml task_a (9 deterministic/Lucas + 13 x 4 bit-keyed)"
+  search_bits: 5.93
+  search_bits_basis: "log2 61"
+  era: "FreeLIP 1.1 SINGLE_MUL (NBITS 26), the May-1997 base-point pass; X9.62 draft D.1.4 / D.3.1"
+  tags: [exploratory]
+  controls: {planted_trials: 61, planted_recovered: 61, null_trials: 1000, null_hits: 604}
+  source: "phases/p2/basepoints/preregistration.yaml task_a; results.json['task_a']; PROPOSAL Phase 2b y-sign bullet; lip.c zsqrtmod (sha256 46dc2047…206d)"
+  provenance: repo
+  status: noise
+  match_bits: 6
+  margin: 0.07
+  tier: noise
+  result: "2 of 61 rules reach 6/6: f10-m1 (canonical iff seed even — the pilot lead, reproduced) and f5-m1 (canonical iff the low bit of the zseed state at draw 7 is 0; coincides with seed parity on these six seeds). Histogram 0:2 1:4 2:11 3:26 4:11 5:5 6:2. Null: 604/1000 random sign vectors have >= 1 rule at 6/6 — the family saturates a 6-bit target, so a survivor is the chance expectation; margin 0.07 bits. Deterministic conventions: canonical 3/6 (FreeLIP zsqrtmod would give 6/6 if used unchanged — it was not), negative 3/6, smaller 4/6, Lucas first-P 5/6, Lucas with stream P 3/6. No confirmation artefact exists (the NIST four have no FreeLIP stream); the lead stays a logged observation, never a rule."
+  commit: null
+  wall_time_s: 2
+  confirmation_test: "none available: both survivors key on the FreeLIP stream/seed of a point, and no later point is a FreeLIP output (p2-freelip-seeded-sweep-nist-xg, p2-freelip-state-xg-*)"
+
+- id: p2-ysign-nist-consistency
+  kind: observation
+  phase: 2
+  target: [p224-base-point-y-sign, p256-base-point-y-sign, p384-base-point-y-sign, p521-base-point-y-sign]
+  target_capacity_bits: 4
+  best_reachable_tier: accounting-only
+  generator: none
+  generator_verified: true
+  slicing: "stream-free rules D1-D7 and the x-parity mappings applied to the published (Gx, Gy) of P-224/256/384/521; for P-224 (p = 1 mod 8) the FreeLIP root is the zsqrtmod Tonelli-Shanks output (smallest prime non-residue)"
+  transforms: []
+  parameter_ranges: "11 stream-free rules (D1-D7, f7-m1..m4), fixed before evaluation"
+  search_bits: 3.46
+  search_bits_basis: "log2 11"
+  era: "as p2-ysign-rules-six"
+  tags: []
+  controls: null
+  source: "phases/p2/basepoints/results.json['task_a']['nist_consistency']"
+  provenance: repo
+  status: noise
+  match_bits: 4
+  margin: 0.54
+  tier: noise
+  result: "P-256, P-384, P-521: published y is alpha^((p+1)/4) (D1 3/3; the pilot's 3/3 reproduced). P-224: published y is NOT FreeLIP zsqrtmod's root (D1 fails, D2 holds). Lucas first-P rule D7 gives the published y for P-224 (P = 5), P-256 (P = 1), P-521 (P = 1), not P-384 (P = 8): 3/4. No rule is 4/4 on the NIST four together with 6/6 on the six. lip.c fact recorded: zsqrtmod does not terminate on a non-residue when p = 1 mod 4 (the m == r guard cannot fire), so any FreeLIP D.3.1 for P-224 tested zjacobi first."
+  commit: null
+  wall_time_s: 1
+
+- id: p2-freelip-seeded-sweep-nist-xg
+  kind: hypothesis
+  phase: 2
+  target: [p224-base-point-x, p256-base-point-x, p384-base-point-x, p521-base-point-x]
+  target_capacity_bits: 521
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: "zrstarts(s); D single-limb discards; x = zrandomb(p) (L = limbs(p)+1 limbs at NBITS, most-significant first, mod p), each rejected candidate exactly L limbs, until x^3-3x+b is a residue; P-224 additionally under X9.62 D.1.4 Algorithm 3 with P = zrandomb(p) draws (variable consumption, simulated exactly); hit = accepted x == Gx"
+  transforms: []
+  parameter_ranges: "seeds [0, 2^20) + 154,885 structured (8-digit dates 1997-1999; the ten srand48 timestamps under t, t/2, 2t, +-3600 s) = 1,203,461; D in {0, 7, 14, 50, 57, 100}; NBITS in {26, 30, 62}; 4 targets (+ P-224 second sub-model)"
+  search_bits: 26.76
+  search_bits_basis: "registered: log2(1,267,891 x 6 x 3 x 5) = 26.76 (actual seed count 1,203,461 gives 26.69; the registered upper bound is charged)"
+  era: "FreeLIP 1.1 builds SINGLE_MUL (26) / default (30) / ALPHA (62), 1997-08 .. 1998-04, the program that made the six May-1997 points"
+  tags: []
+  controls: {planted_trials: 120, planted_recovered: 120, null_trials: 1000, null_hits: 0}
+  source: "phases/p2/basepoints/preregistration.yaml task_b H-B1; results.json['task_b']; research/mechanism.md M1c (7-draw primality accounting)"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "0 hits on the four Gx. Controls: the six X9.62 points are reported by the same pipeline at their seeds with D = 7, NBITS 26 (6/6, candidate indices 1/4/0/2/1/0 as known); 120 planted targets (random seed, NBITS, D, curve, P-224 sub-model) recovered 120/120 with the generating (D, sub-model) among the consistent readings; 1000 random x: 0 hits at any position/layout. NBITS-62 rejection events: 0 of 6.2e8 draws. At NBITS 26 the sweep is a subset of the state-complete CVP negative (solvers/test_report_full.json); NBITS 30 and 62, the discard model and the Lucas model are new. CPU 1,912 s, two workers."
+  commit: null
+  wall_time_s: 960
+  generator_verified_by: gens/test_vectors.py (six base points at NBITS 26; compiled lip.c at NBITS 62)
+
+- id: p2-freelip-position-free-scan-nist-xg
+  kind: hypothesis
+  phase: 2
+  target: [p224-base-point-x, p256-base-point-x, p384-base-point-x, p521-base-point-x]
+  target_capacity_bits: 521
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: "any window of L in {limbs(p), limbs(p)+1} consecutive limbs, top-first or bottom-first, reduced mod p, anywhere in the first 512 draws after zrstarts(s); NBITS in {26, 30, 62}"
+  transforms: []
+  parameter_ranges: "same 1,203,461 seeds; ~500 positions; 4 layouts; 3 NBITS; 4 targets"
+  search_bits: 34.8
+  search_bits_basis: "registered: log2(2^20.27 x 3 x 4 x 4 x ~500) = 34.8 (actual 34.76)"
+  era: "as p2-freelip-seeded-sweep-nist-xg; covers any discard count, any number of rejected candidates, any per-candidate draw consumption (Lucas P, single-limb P, non-residue searches)"
+  tags: [exploratory]
+  controls: {planted_trials: 120, planted_recovered: 120, null_trials: 1000, null_hits: 0}
+  source: "preregistration.yaml task_b H-B2; results.json['task_b']['H-B2']"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "0 hits. 48,567 anchor-stage survivors (26-62-bit field matches) over 1.2 M seeds, none verifies. Planted 120/120 at the generating position; null 0/1000."
+  commit: null
+  wall_time_s: 960
+
+- id: p2-freelip-default-stream-nist-xg
+  kind: hypothesis
+  phase: 2
+  target: [p224-base-point-x, p256-base-point-x, p384-base-point-x, p521-base-point-x]
+  target_capacity_bits: 521
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: "the unseeded stream zrstarts(7157891), position-free scan (as p2-freelip-position-free-scan-nist-xg) over the first 2^22 draws"
+  transforms: []
+  parameter_ranges: "1 seed; 2^22 positions; 4 layouts; 3 NBITS; 4 targets"
+  search_bits: 27.58
+  search_bits_basis: "log2(2^22 x 3 x 4 x 4)"
+  era: "a FreeLIP program that never called zrstart/zrstarts, 1997-98"
+  tags: [exploratory, implausible]
+  controls: {planted_trials: 120, planted_recovered: 120, null_trials: 1000, null_hits: 0}
+  source: "preregistration.yaml task_b H-B3; results.json['task_b']['H-B3']"
+  provenance: repo
+  status: negative
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "0 hits in 2^22 draws (332 anchor survivors, none verifies); same scanner and controls as the seeded scan. NBITS-62 rejection: none in 2^22 draws."
+  commit: null
+  wall_time_s: 10
+
+- id: p2-freelip-known-six-pipeline-regression
+  kind: regression
+  phase: 2
+  target: [prime192v1-Gx, prime192v2-Gx, prime192v3-Gx, prime239v1-Gx, prime239v2-Gx, prime239v3-Gx]
+  target_capacity_bits: 239
+  best_reachable_tier: A
+  generator: freelip.zrandom
+  generator_verified: true
+  slicing: "as p2-freelip-seeded-sweep-nist-xg at NBITS 26"
+  transforms: []
+  parameter_ranges: "seeds [0, 2^20) (the six seeds are inside); D in {0, 7, 14, 50, 57, 100}"
+  search_bits: 24.4
+  search_bits_basis: "log2(2^20.2 x 6 x 6 targets) — a regression, not scored"
+  era: "FreeLIP 1.1 SINGLE_MUL, May 1997"
+  tags: []
+  controls: null
+  source: "results.json['task_b']['controls']['known_six']; gens/test_vectors.py"
+  provenance: repo
+  status: reproduced
+  match_bits: null
+  margin: null
+  tier: n/a
+  result: "The Task B pipeline reports all six points at seeds 20000/20512/20517/20420/20507/20509 with D = 7, NBITS 26, candidate index c = 1/4/0/2/1/0 (research/solvers.md §5 table), and at no other seed, NBITS, D or position in 1.2 M seeds x 512 draws — the rule-8(a) planted-style control for the four NIST negatives."
+  commit: null
+  wall_time_s: 960

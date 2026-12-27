@@ -1,0 +1,4 @@
+{"stage":"RS","gen":"java_next32","tag":"FP","seed":2226,"position":17577,"target":"plantedS_74","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"java_next32","tag":"FP","seed":13004,"position":39872,"target":"plantedS_18","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"java_next32","tag":"FP","seed":21320,"position":53823,"target":"plantedS_46","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

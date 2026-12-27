@@ -1,0 +1,4 @@
+{"stage":"RS","gen":"mt19937_1998","tag":"FP","seed":16954,"position":62667,"target":"plantedS_78","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"mt19937_1998","tag":"FP","seed":26938,"position":12911,"target":"plantedS_77","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"mt19937_1998","tag":"FP","seed":28422,"position":61214,"target":"plantedS_66","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

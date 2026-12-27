@@ -1,0 +1,9 @@
+{"stage":"RS","gen":"delphi8","tag":"FS","seed":4699,"position":5152,"target":"plantedS_35","off":0,"f":1,"e":0,"rev":0,"matched_fields":8,"match_bits":64}
+{"stage":"RS","gen":"delphi8","tag":"FS","seed":13551,"position":41702,"target":"plantedS_11","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"stage":"RS","gen":"delphi8","tag":"FS","seed":19895,"position":60635,"target":"plantedS_14","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"stage":"RS","gen":"delphi8","tag":"FS","seed":25100,"position":41541,"target":"plantedS_11","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"stage":"RS","gen":"delphi8","tag":"FS","seed":27867,"position":41064,"target":"plantedS_71","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"stage":"RS","gen":"delphi8","tag":"FS","seed":32201,"position":13638,"target":"plantedS_71","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"stage":"RS","gen":"delphi8","tag":"FS","seed":40346,"position":22449,"target":"plantedS_71","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"stage":"RS","gen":"delphi8","tag":"FS","seed":41783,"position":20756,"target":"plantedS_71","off":0,"f":1,"e":0,"rev":1,"matched_fields":8,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

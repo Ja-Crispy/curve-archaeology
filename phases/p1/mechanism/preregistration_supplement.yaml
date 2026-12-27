@@ -1,0 +1,49 @@
+# phases/p1/mechanism/preregistration_supplement.yaml
+# Supplement to preregistration.yaml, written AFTER the first evaluation (results.json) and BEFORE
+# evaluate_supplement.py was run. Everything here is tagged `exploratory` under PROPOSAL §2 rule 5 /
+# CLAUDE.md rule 10: it was formed after reading the LiDIA ECO source (fetched 2026-12-25, see
+# research/mechanism.md §M3d), not after looking at the labels, but it was not in the original list, so
+# it is capped at Tier C and counted in search_bits. preregistration.yaml itself is untouched (its hash
+# 17095d32f18249cc1843c0a20790b1b89e4c5eb124c40081ef87d0f77c0a85ec is recorded in results.json).
+
+version: 1
+registered_utc: "2026-12-25"
+supplements: "preregistration.yaml sha256 17095d32f18249cc1843c0a20790b1b89e4c5eb124c40081ef87d0f77c0a85ec"
+
+mechanisms:
+  - id: M3e-lidia-eco-abort
+    family: M3
+    tags: [exploratory]
+    claim: >
+      The prime-field counts were produced by LiDIA's ECO package (Müller/Maurer; authors named in the fetched
+      source) or a program with the same stopping rule, and a candidate was skipped when ECO aborted with
+      "Not enough primes available": ECO adds primes ell = 3, 5, 7, ... (those with a modular-polynomial file;
+      the fetched tree has 61 files up to ell = 293, MAX_MEQ_PRIME = 1019), an Elkies prime contributes t mod
+      ell exactly, an Atkin prime contributes its candidate set, and it stops as soon as the product of the
+      moduli used (Elkies part first, then Atkin moduli in order of appearance) exceeds 4 sqrt(q) with fewer
+      than MAX_NOF_TRACES = 9,000,000 candidate combinations (trace_list.cc). If the available primes run out
+      first, the count fails. The binary program (eco_gf2n or Lercier's) is different code.
+    predicate: >
+      kept iff, with the 2-part contributing modulus 2^k exactly and odd primes ell <= L_avail taken in order,
+      there is a point at which M3 * prod(Atkin moduli needed) >= 4 sqrt(q) with prod(Atkin candidate counts) < cap.
+    parameters:
+      L_avail: [101, 151, 197, 251, 293]
+      k_two_power: [1, 2, 3, 4]
+      cap: [9000000]
+    hypothesis_count: 20
+    search_bits: 4.32
+    search_bits_basis: "log2(5 × 4 × 1); plus the three continuous features already charged under M3a/M3b (F6)"
+    checks:
+      i: "21/21 required; the contingency is reported for every parameter choice"
+      ii: "the same rule on the four binary curves (q = 2^m) — informational, different program"
+      iii: none
+    era: "LiDIA ECO (Müller 1995 thesis implementation [MU]; files dated 1994-2001 in the fetched tree [FP]); the 1997 modular-polynomial table size is unknown, hence L_avail"
+    controls: "null: 1000 random 10-of-21 patterns vs the 20 fixed vectors"
+
+  - id: M2c-null-control-completion
+    family: M2
+    kind: control
+    claim: "Completes the rule-8 null control of M2c at its declared 25/25 threshold (results.json reports only the 21/21 null, which had 2 chance hits in 1000 as expected)."
+    predicate: "for each null pattern with a 21/21 hit, evaluate the hit hypotheses' binary vectors; count 25/25"
+    search_bits: 0
+    search_bits_basis: "control, not a hypothesis"

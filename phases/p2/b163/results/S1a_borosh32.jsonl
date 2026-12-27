@@ -1,0 +1,8 @@
+{"stage":"S1a","gen":"borosh32","tag":"FP-implausible","seed":6952,"position":56527,"target":"plantedS1a_44","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"borosh32","tag":"FP-implausible","seed":17546,"position":56694,"target":"plantedS1a_44","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"borosh32","tag":"FP-implausible","seed":21492,"position":13569,"target":"plantedS1a_0","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"borosh32","tag":"FP-implausible","seed":33020,"position":57381,"target":"plantedS1a_0","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"borosh32","tag":"FP-implausible","seed":35298,"position":33266,"target":"plantedS1a_44","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"borosh32","tag":"FP-implausible","seed":50196,"position":8721,"target":"plantedS1a_0","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"S1a","gen":"borosh32","tag":"FP-implausible","seed":54763,"position":41664,"target":"plantedS1a_27","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"S1a","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":13980,"targets":1105}

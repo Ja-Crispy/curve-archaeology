@@ -1,0 +1,4 @@
+{"stage":"RS","gen":"delphi32","tag":"FS","seed":836,"position":19624,"target":"plantedS_48","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"delphi32","tag":"FS","seed":6827,"position":8579,"target":"plantedS_58","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"delphi32","tag":"FS","seed":42460,"position":51264,"target":"plantedS_48","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

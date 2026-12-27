@@ -1,0 +1,6 @@
+{"stage":"RS","gen":"cpython_mt","tag":"FP-implausible","seed":22599,"position":24736,"target":"plantedS_33","off":0,"f":4,"e":0,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"cpython_mt","tag":"FP-implausible","seed":26556,"position":25576,"target":"plantedS_97","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"cpython_mt","tag":"FP-implausible","seed":53408,"position":5038,"target":"plantedS_23","off":0,"f":4,"e":0,"rev":1,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"cpython_mt","tag":"FP-implausible","seed":54542,"position":28055,"target":"plantedS_86","off":0,"f":4,"e":1,"rev":0,"matched_fields":2,"match_bits":64}
+{"stage":"RS","gen":"cpython_mt","tag":"FP-implausible","seed":57628,"position":37215,"target":"plantedS_36","off":0,"f":4,"e":1,"rev":1,"matched_fields":2,"match_bits":64}
+{"summary":"RS","classes":1,"seed_lo":0,"seed_hi":65536,"seeds":65536,"positions":65536,"windows":164196,"targets":1132}

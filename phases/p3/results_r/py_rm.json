@@ -1,0 +1,813 @@
+{
+ "hits": [],
+ "planted": [
+  {
+   "n": 3,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 120,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow10",
+   "R_bits": 190,
+   "q": 877,
+   "T_bits": 189,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 198,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow10",
+   "R_bits": 196,
+   "q": 9,
+   "T_bits": 195,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 240,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow2",
+   "R_bits": 193,
+   "q": 152,
+   "T_bits": 192,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 78,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow10",
+   "R_bits": 190,
+   "q": 199,
+   "T_bits": 190,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 240,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 238,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 80,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 114,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow10",
+   "R_bits": 110,
+   "q": 263,
+   "T_bits": 107,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow10",
+   "R_bits": 74,
+   "q": 48,
+   "T_bits": 68,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow10",
+   "R_bits": 236,
+   "q": 2,
+   "T_bits": 235,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow10",
+   "R_bits": 113,
+   "q": 93,
+   "T_bits": 110,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow10",
+   "R_bits": 233,
+   "q": 91,
+   "T_bits": 232,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 157,
+   "q": 3,
+   "T_bits": 153,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 120,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 236,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 79,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 78,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 237,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 114,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow10",
+   "R_bits": 110,
+   "q": 465,
+   "T_bits": 110,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 199,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 80,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 118,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow10",
+   "R_bits": 196,
+   "q": 2,
+   "T_bits": 192,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 150,
+   "q": 512,
+   "T_bits": 149,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow10",
+   "R_bits": 230,
+   "q": 68,
+   "T_bits": 229,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 238,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 157,
+   "q": 4,
+   "T_bits": 154,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 80,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow10",
+   "R_bits": 74,
+   "q": 37,
+   "T_bits": 71,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow10",
+   "R_bits": 233,
+   "q": 30,
+   "T_bits": 232,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 119,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 79,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 153,
+   "q": 27,
+   "T_bits": 153,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 197,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 75,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 200,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 157,
+   "q": 1,
+   "T_bits": 155,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 77,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 153,
+   "q": 80,
+   "T_bits": 152,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow10",
+   "R_bits": 117,
+   "q": 6,
+   "T_bits": 117,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow2",
+   "R_bits": 193,
+   "q": 8,
+   "T_bits": 192,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 158,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow2",
+   "R_bits": 193,
+   "q": 156,
+   "T_bits": 192,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 235,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 200,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 237,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow10",
+   "R_bits": 230,
+   "q": 560,
+   "T_bits": 229,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 78,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 160,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 80,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow2",
+   "R_bits": 193,
+   "q": 49,
+   "T_bits": 192,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 119,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 157,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 236,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 119,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow10",
+   "R_bits": 190,
+   "q": 722,
+   "T_bits": 190,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 160,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow10",
+   "R_bits": 113,
+   "q": 51,
+   "T_bits": 113,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 199,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 119,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "pow10",
+   "R_bits": 236,
+   "q": 9,
+   "T_bits": 233,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow10",
+   "R_bits": 187,
+   "q": 883,
+   "T_bits": 186,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow10",
+   "R_bits": 196,
+   "q": 3,
+   "T_bits": 196,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 195,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 120,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow10",
+   "R_bits": 113,
+   "q": 95,
+   "T_bits": 113,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 238,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 158,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 153,
+   "q": 41,
+   "T_bits": 153,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 119,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 160,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 150,
+   "q": 72,
+   "T_bits": 150,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow2",
+   "R_bits": 193,
+   "q": 18,
+   "T_bits": 192,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow10",
+   "R_bits": 70,
+   "q": 278,
+   "T_bits": 69,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 79,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 119,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 153,
+   "q": 3,
+   "T_bits": 152,
+   "found": true
+  },
+  {
+   "n": 3,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 119,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow10",
+   "R_bits": 74,
+   "q": 89,
+   "T_bits": 73,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 237,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow2",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 154,
+   "found": true
+  },
+  {
+   "n": 4,
+   "form": "pow10",
+   "R_bits": 153,
+   "q": 6,
+   "T_bits": 153,
+   "found": true
+  },
+  {
+   "n": 5,
+   "form": "pow10",
+   "R_bits": 193,
+   "q": 78,
+   "T_bits": 189,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 6,
+   "form": "none",
+   "R_bits": null,
+   "q": 0,
+   "T_bits": 239,
+   "found": true
+  },
+  {
+   "n": 2,
+   "form": "pow10",
+   "R_bits": 77,
+   "q": 9,
+   "T_bits": 76,
+   "found": true
+  }
+ ],
+ "search_bits": 24.14274527675153,
+ "controls": {
+  "planted_trials": 100,
+  "planted_recovered": 100,
+  "null_trials": 1000,
+  "null_hits": 0
+ },
+ "wall_time_s": 447.0
+}
